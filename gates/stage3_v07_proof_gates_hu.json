@@ -1,0 +1,88 @@
+{
+  "task": "round-027 Hungary stage 3 v0.7 BMJ Open proof set: Gate C + proof writing-gate",
+  "generated_at": "2026-12-29 13:07:27",
+  "gateC": [
+    {
+      "key": "manuscript",
+      "docx": "Manuscript_v0.7_BMJOpen_门A校样.docx",
+      "bytes": 1790287,
+      "sha256": "77325c379f61129fa0834f9bf64166e548d6c32f3b0d494cfe0043f931679457",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_v07_proof_1_20261229.log",
+      "log_sha256": "7130bb9d706f77f296c9919d0248e15ea0f0e4a326e9f390161e03e8d3cc1c3e",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\Manuscript_v0.7_BMJOpen_门A校样.docx（54936 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "strobe",
+      "docx": "STROBE_v6_BMJOpen_门A校样.docx",
+      "bytes": 42906,
+      "sha256": "c4448e75fa1f3735fa63617d07261dfa7964feb8428e4dc557d00d92f36c1d9a",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_v07_proof_2_20261229.log",
+      "log_sha256": "c88ed7af6049441fd97a463fddf118a2c5a160c93c35163398e4f5a5148e496c",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\STROBE_v6_BMJOpen_门A校样.docx（1556 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "af1",
+      "docx": "Additional_file_1_BMJOpen_门A校样.docx",
+      "bytes": 40201,
+      "sha256": "15f24b6d195e208a6333c2c641f5c9ee68665076e027ab747adf5047edc04f17",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_v07_proof_3_20261229.log",
+      "log_sha256": "26ef2fee9c6099be25ad4867adab5a2ec4b8a778c31b80b9e1fa400cb189099d",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\Additional_file_1_BMJOpen_门A校样.docx（1646 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "af2",
+      "docx": "Additional_file_2_BMJOpen_门A校样.docx",
+      "bytes": 46096,
+      "sha256": "0ffdffed3d3c2eae305151445c93537a6a970322980ae777c2a3273644cbce14",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_v07_proof_4_20261229.log",
+      "log_sha256": "3b137930b2d33b694df200c4abf62e6658af22cb4612c83148eea999a0868cf0",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\Additional_file_2_BMJOpen_门A校样.docx（2766 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "af3",
+      "docx": "Additional_file_3_BMJOpen_门A校样.docx",
+      "bytes": 40026,
+      "sha256": "dca0b44d12883762c5f3749db5cd2dcfa540776433acdb6b57eca37ebdd7ce8b",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_v07_proof_5_20261229.log",
+      "log_sha256": "d81645bde881dc73d246aefad444a7ccd4c3235c742f11623a2657517f9bcad7",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\Additional_file_3_BMJOpen_门A校样.docx（2072 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    }
+  ],
+  "writing_gate": {
+    "docx": "Manuscript_v0.7_BMJOpen_门A校样.docx",
+    "returncode": 0,
+    "verdict": "PASS_WITH_WARN",
+    "reason": "存在 4 处警告项，需逐条判断后改写",
+    "ai_score": 31.9,
+    "ai_risk": "low",
+    "ai_under_40": true,
+    "finding_counts": {
+      "limitation_marker": 4,
+      "long_sentence": 50
+    },
+    "passed": true,
+    "log": "v07_writing_gate_proof_Manuscript_20261229.log",
+    "log_sha256": "4c4f08286fedc0d62eb70e1afcbf568fa1176e039802b527e3ec979c2fcad5ac"
+  },
+  "all_pass": true
+}

@@ -1,6 +1,6 @@
 # Additional file 3. Frozen official source manifest and verification record
 
-**Manuscript:** What Hungarian work accident statistics measure: a cross-source measurement audit of the KSH annual series, industry table, yearbook and Eurostat ESAW data, 1990 to 2025 (Manuscript_draft_v0.5.md)
+**Manuscript:** What Hungarian work accident statistics measure: a cross-source measurement audit of the KSH annual series, industry table, yearbook and Eurostat ESAW data, 1990 to 2025 (Manuscript_draft_v0.7.md)
 
 All sources were downloaded and frozen on 29 December 2026. The manuscript analyses this frozen snapshot.
 

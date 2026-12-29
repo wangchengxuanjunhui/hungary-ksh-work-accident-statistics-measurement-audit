@@ -1,0 +1,24 @@
+{
+  "file": "阶段3_v0.7_AI率精修与BMJOpen校样门A门C记录_20261229.md",
+  "bytes": 9902,
+  "sha256": "57d1038541719a13b3476731de41d20e363f7d68e1bf3d877b6c97b3083c8da4",
+  "writing_check": {
+    "returncode": 0,
+    "passed": true,
+    "tail": "分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过"
+  },
+  "gate_text": {
+    "returncode": 0,
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+  },
+  "writing_gate": {
+    "returncode": 0,
+    "verdict": "PASS",
+    "ai_score": 56.4,
+    "risk": "low",
+    "passed": true
+  },
+  "all_pass": true
+}

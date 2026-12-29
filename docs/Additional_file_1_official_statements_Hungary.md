@@ -1,6 +1,6 @@
 # Additional file 1. Verbatim official methodology statements audited
 
-**Manuscript:** What Hungarian work accident statistics measure: a cross-source measurement audit of the KSH annual series, industry table, yearbook and Eurostat ESAW data, 1990 to 2025 (Manuscript_draft_v0.5.md)
+**Manuscript:** What Hungarian work accident statistics measure: a cross-source measurement audit of the KSH annual series, industry table, yearbook and Eurostat ESAW data, 1990 to 2025 (Manuscript_draft_v0.7.md)
 
 All 13 statements below were extracted verbatim from the 11 frozen official source files (SHA-256 digests in Additional file 3) and each was verified to be present in the frozen file. Statements M01 to M04, M07 and M09 to M11 are quoted in Hungarian exactly as published. Statements M05 and M06 are quoted verbatim from the English version of table 4.1.1.46, M08 from the English methodology page, and M12 and M13 from the English-language footnotes printed in the Hungarian Statistical Yearbook PDF. The English gloss column gives the manuscript's working translation.
 

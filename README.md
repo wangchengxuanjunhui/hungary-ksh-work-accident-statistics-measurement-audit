@@ -50,19 +50,19 @@ Accidents at Work (ESAW) tables hsw_n2_01, hsw_n2_02 and hsw_n2_04.
   files (ege0042, ege0043 in Hungarian and English, the 2025 yearbook chapter
   3.4 PDF, two methodology pages and two metadata pages) and three Eurostat
   ESAW API responses.
-- `docs/`: STROBE checklists v1 to v4, Additional files 1 to 3, the number
+- `docs/`: STROBE checklists v1 to v6, Additional files 1 to 3, the number
   traceability file, the stage 3 innovation assessment, target-journal
   recommendation, the three Gate B adversarial review records and the stage 3
-  figure and proof records. Records that contain author-identifying text are
-  excluded.
+  figure, proof and finalisation records (v0.5 to v0.7). Records that contain
+  author-identifying text are excluded.
 - `figures/`: three 600 dpi figures in PNG and TIFF, source CSVs, captions,
   the figure source manifest and the figure verification result.
-- `gates/`: stage 3 input manifest, number reconciliation, doc gate records,
-  Gate A page-inspection inventory, proof gate record, Gate B metadata and fact
-  checks, self-citation verification, comparator result and the quality gate
-  report.
+- `gates/`: stage 3 input manifest, number reconciliation and doc gate records
+  for v0.5 to v0.7, Gate A page-inspection inventories, proof gate records,
+  Gate B metadata and fact checks, self-citation verification, comparator
+  result and the quality gate report.
 - `scripts/`: stage 1, stage 2 and stage 3 analysis, verification, figure
-  generation and gate scripts (96 Python files). Scripts containing
+  generation and gate scripts (118 Python files). Scripts containing
   author-identifying text are excluded.
 
 ## No manuscript copy

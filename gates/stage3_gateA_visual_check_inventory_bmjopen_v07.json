@@ -1,0 +1,183 @@
+{
+  "generated": "2026-12-29 13:07:27",
+  "gate": "A",
+  "scope": "BMJ Open v0.7 proof set (manuscript v0.7 + STROBE v6 + Additional files 1-3), 110 dpi",
+  "docs": {
+    "manuscript": {
+      "pdf": "Manuscript_v0.7_BMJOpen_门A校样.pdf",
+      "pdf_bytes": 853324,
+      "pdf_sha256": "03ed4e6c4770756c8cfda63e0e75b2d9f6da2ce7e0f3a1c553271b5603b1d2b5",
+      "pages": 18,
+      "rendered": 18,
+      "inspected": 18,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "manuscript_sheet01.png",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "bytes": 1422159
+        },
+        {
+          "sheet": "manuscript_sheet02.png",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "bytes": 1299026
+        },
+        {
+          "sheet": "manuscript_sheet03.png",
+          "pages": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "bytes": 887544
+        },
+        {
+          "sheet": "manuscript_sheet04.png",
+          "pages": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "bytes": 1369713
+        },
+        {
+          "sheet": "manuscript_sheet05.png",
+          "pages": [
+            17,
+            18
+          ],
+          "bytes": 716917
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "846aba2c3dbd5e025c53c9a2e5d8bd3368ee425646499dfd7d7b7c35d77b75d4",
+        "2": "330871af4930fb43827eb8a4ff4f30846b02c77ad6fa8a963da826a64e43477a",
+        "3": "2bb6597a261bc752babcc28e038af3a234d0a1a6ff80f5933e132e25b3e9952c",
+        "4": "4c3fdca4b501d6a21073f6754d4140ebf99d52b2a971104479be88289f10f2af",
+        "5": "f378494e3687c5ff1b3e404fcd31badbe1c8e093b13dfaa522fd556cd699dec2",
+        "6": "0f6cedd14ebb918d890abaec30968fceaafacf558e0772b6558bb59c44c47276",
+        "7": "db0649998a1773e7e7904ab74744d1e24d7ebdc9d830107bf8461866dbb0a715",
+        "8": "1f05da07f283024d838c172766d1ccc8f4df20a171f552dfe21286276fbe7326",
+        "9": "e7e500213f4d52d2163aad4b189506c893717db3c20a1252fbd0250cd0abfd28",
+        "10": "061e6ce8de416261e24e73030c6cc5eb0ef057f98263ab7e57c2ed9ea602de7a",
+        "11": "eed99c00ec5ee8645ff3b3b0c77c96a58f17560e048b1853270dbd0cf7e49bf8",
+        "12": "bf6013c9c08bd77fd8470ab3833c5e53b0247caea4d44a514ced7ec55c06f116",
+        "13": "881b050c0ad92b7722ff5f7f86a344b2e73bca1fb95ff2e359d6ad017e4bd4a2",
+        "14": "d401f3d39adbf06f8272d973a56be69e99745101f2110d14511980ca0c37b0af",
+        "15": "6591719c8923004933476c1a9a596a83b2eed3f6d7f7fda06dba5f232b1d32b2",
+        "16": "4b0cd1fc910d7eca9a32e22d05af007fff0e7af88e111835eece74fbdc6f9edb",
+        "17": "6241d911087ecd1b44aae9a3563f1332b2f5ec58cd9c67447e72aa58079b4280",
+        "18": "cf628f23a4a6ef839d15bffb89d29a2356d2a55b24bb61a5c38db283441d7937"
+      }
+    },
+    "strobe": {
+      "pdf": "STROBE_v6_BMJOpen_门A校样.pdf",
+      "pdf_bytes": 140485,
+      "pdf_sha256": "2290eb796d3421928a0e0bfc74f5e24d84709787ece0022b86f68c2034e98e1a",
+      "pages": 2,
+      "rendered": 2,
+      "inspected": 2,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "strobe_sheet01.png",
+          "pages": [
+            1,
+            2
+          ],
+          "bytes": 590476
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "19b898cd157e565ca56a1ec15561d358c83b1eda3cc616c98b3b699d74c5437a",
+        "2": "2eb6aef1205a745622ed41508251258080049bffc675672bb64611b6b96684e3"
+      }
+    },
+    "af1": {
+      "pdf": "Additional_file_1_BMJOpen_门A校样.pdf",
+      "pdf_bytes": 114633,
+      "pdf_sha256": "6ca5b2d1a9d63a56ef9cf6854f07fa0fa45a115be9de6e4c4e037d5df0260d70",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "af1_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 389389
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "b4aff649e9463f82ac6ce8bf376fd2213d8202364c8de86eb281a650643230c3"
+      }
+    },
+    "af2": {
+      "pdf": "Additional_file_2_BMJOpen_门A校样.pdf",
+      "pdf_bytes": 224559,
+      "pdf_sha256": "3dcc97f9dd5987e679457a041a17d97b0683307187f7af043c57b76b3d919160",
+      "pages": 3,
+      "rendered": 3,
+      "inspected": 3,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "af2_sheet01.png",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "bytes": 523252
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "8e7d602988d0fa9bbb77ae7dc9d3f4d18a8df6a40c94f455099e54a5a5ca6aae",
+        "2": "a3754972f3f8d51d77e54ed83bfa1a502ce2c0872c00e69b15c13c3dd4581af3",
+        "3": "48999a35d9b0ad96b7eb93e5ceb320f1a3d7b0d36db69e0e8e73daf88426164b"
+      }
+    },
+    "af3": {
+      "pdf": "Additional_file_3_BMJOpen_门A校样.pdf",
+      "pdf_bytes": 120855,
+      "pdf_sha256": "d7beafcc89d7e5c09347deb929f6eac3f16d0620a2fa8f320ecbcc8a843ad716",
+      "pages": 2,
+      "rendered": 2,
+      "inspected": 2,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "af3_sheet01.png",
+          "pages": [
+            1,
+            2
+          ],
+          "bytes": 341128
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "f96fe3c4ae97544b7d44927dd5d4ef9a871560aed291e6e9f687b2759084533f",
+        "2": "ff721d34f51017cf39c7144b54f752fe25aea5fde0acd632d9b6086a40948d4a"
+      }
+    }
+  },
+  "declared": 26,
+  "rendered": 26,
+  "inspected": 26,
+  "missing": 0,
+  "all_pass": true
+}

@@ -1,0 +1,120 @@
+{
+  "task": "round-027 Hungary v0.7 BMJ Open proof set: AI-rate edit, Gate A, Gate C, writing-gate",
+  "docs": [
+    {
+      "docx": {
+        "file": "Manuscript_v0.7_BMJOpen_门A校样.docx",
+        "bytes": 1790287,
+        "sha256": "77325c379f61129fa0834f9bf64166e548d6c32f3b0d494cfe0043f931679457"
+      },
+      "pdf": {
+        "file": "Manuscript_v0.7_BMJOpen_门A校样.pdf",
+        "bytes": 853324,
+        "sha256": "03ed4e6c4770756c8cfda63e0e75b2d9f6da2ce7e0f3a1c553271b5603b1d2b5"
+      }
+    },
+    {
+      "docx": {
+        "file": "STROBE_v6_BMJOpen_门A校样.docx",
+        "bytes": 42906,
+        "sha256": "c4448e75fa1f3735fa63617d07261dfa7964feb8428e4dc557d00d92f36c1d9a"
+      },
+      "pdf": {
+        "file": "STROBE_v6_BMJOpen_门A校样.pdf",
+        "bytes": 140485,
+        "sha256": "2290eb796d3421928a0e0bfc74f5e24d84709787ece0022b86f68c2034e98e1a"
+      }
+    },
+    {
+      "docx": {
+        "file": "Additional_file_1_BMJOpen_门A校样.docx",
+        "bytes": 40201,
+        "sha256": "15f24b6d195e208a6333c2c641f5c9ee68665076e027ab747adf5047edc04f17"
+      },
+      "pdf": {
+        "file": "Additional_file_1_BMJOpen_门A校样.pdf",
+        "bytes": 114633,
+        "sha256": "6ca5b2d1a9d63a56ef9cf6854f07fa0fa45a115be9de6e4c4e037d5df0260d70"
+      }
+    },
+    {
+      "docx": {
+        "file": "Additional_file_2_BMJOpen_门A校样.docx",
+        "bytes": 46096,
+        "sha256": "0ffdffed3d3c2eae305151445c93537a6a970322980ae777c2a3273644cbce14"
+      },
+      "pdf": {
+        "file": "Additional_file_2_BMJOpen_门A校样.pdf",
+        "bytes": 224559,
+        "sha256": "3dcc97f9dd5987e679457a041a17d97b0683307187f7af043c57b76b3d919160"
+      }
+    },
+    {
+      "docx": {
+        "file": "Additional_file_3_BMJOpen_门A校样.docx",
+        "bytes": 40026,
+        "sha256": "dca0b44d12883762c5f3749db5cd2dcfa540776433acdb6b57eca37ebdd7ce8b"
+      },
+      "pdf": {
+        "file": "Additional_file_3_BMJOpen_门A校样.pdf",
+        "bytes": 120855,
+        "sha256": "d7beafcc89d7e5c09347deb929f6eac3f16d0620a2fa8f320ecbcc8a843ad716"
+      }
+    }
+  ],
+  "record": {
+    "file": "阶段3_v0.7_AI率精修与BMJOpen校样门A门C记录_20261229.md",
+    "bytes": 9902,
+    "sha256": "57d1038541719a13b3476731de41d20e363f7d68e1bf3d877b6c97b3083c8da4",
+    "all_pass": true,
+    "ai_score": 56.4
+  },
+  "all_pass": true,
+  "proof_writing_gate": {
+    "docx": "Manuscript_v0.7_BMJOpen_门A校样.docx",
+    "returncode": 0,
+    "verdict": "PASS_WITH_WARN",
+    "reason": "存在 4 处警告项，需逐条判断后改写",
+    "ai_score": 31.9,
+    "ai_risk": "low",
+    "ai_under_40": true,
+    "finding_counts": {
+      "limitation_marker": 4,
+      "long_sentence": 50
+    },
+    "passed": true,
+    "log": "v07_writing_gate_proof_Manuscript_20261229.log",
+    "log_sha256": "4c4f08286fedc0d62eb70e1afcbf568fa1176e039802b527e3ec979c2fcad5ac"
+  },
+  "gateC_all_ok": true,
+  "gateA_inventory": {
+    "file": "stage3_gateA_visual_check_inventory_bmjopen_v07.json",
+    "bytes": 5751,
+    "sha256": "e90ee7a535efe4440e6f0f15854243359ca9492ee0e90ecd676a8b1b8ee160d0"
+  },
+  "build_meta": {
+    "file": "build_bmjopen_v07_proof_hu_meta.json",
+    "bytes": 7080,
+    "sha256": "687a8094565ecf1f5451f367f11400d11f2399c401f15bd183d3127a5545f8a2"
+  },
+  "portal_retest": {
+    "file": "portal_retest_stage3_v07_20261229.json",
+    "bytes": 1391,
+    "sha256": "e5ae3f2447bbf7714a7b886f18559bb091462f96cbd4c7d0209aa28195f68db0"
+  },
+  "doc_gates": {
+    "file": "stage3_v07_doc_gates_hu.json",
+    "bytes": 6828,
+    "sha256": "ec74b461b1fb0ee807485c868d22f266c12b30df15702f6fa61208f282a07fe2"
+  },
+  "reconciliation": {
+    "file": "stage3_v07_numbers_reconciliation.json",
+    "bytes": 38606,
+    "sha256": "994c5b17982bb42c6f6a01fc5979c0e1499a587133da5a52d75a15facdca7961"
+  },
+  "quality_gate_report": {
+    "file": "Quality_gate_report.md",
+    "bytes": 311,
+    "sha256": "f8127aea40bab7de3f40d8d429c23d89a0ba56374e7b813f546eb955c7d2423b"
+  }
+}

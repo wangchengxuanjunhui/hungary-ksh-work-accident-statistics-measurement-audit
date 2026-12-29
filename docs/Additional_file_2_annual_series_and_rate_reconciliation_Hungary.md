@@ -1,6 +1,6 @@
 # Additional file 2. Annual series, rate reconciliation, industry-level Eurostat comparisons and robustness entries
 
-**Manuscript:** What Hungarian work accident statistics measure: a cross-source measurement audit of the KSH annual series, industry table, yearbook and Eurostat ESAW data, 1990 to 2025 (Manuscript_draft_v0.5.md)
+**Manuscript:** What Hungarian work accident statistics measure: a cross-source measurement audit of the KSH annual series, industry table, yearbook and Eurostat ESAW data, 1990 to 2025 (Manuscript_draft_v0.7.md)
 
 All values are as published in the frozen sources described in Additional file 3. The implied denominator is annual accidents divided by the rate per 1,000 employees times 1,000, rounded to the nearest integer. Because the published rate has one decimal place, the implied denominator is approximate.
 

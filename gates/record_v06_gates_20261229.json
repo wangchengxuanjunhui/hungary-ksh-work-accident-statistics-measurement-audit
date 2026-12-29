@@ -1,0 +1,64 @@
+{
+  "task": "round-027 Hungary v0.6 availability finalisation record gates",
+  "record": {
+    "file": "阶段3_v0.6数据与代码可用性定稿记录_20261229.md",
+    "bytes": 6706,
+    "sha256": "478c31d74342c36ebc25e6cfdff7348d3666f295bdccc1bebcc1b440750c49a1"
+  },
+  "writing_check": {
+    "passed": true,
+    "chars": 4470,
+    "log": {
+      "file": "v06_writing_check_record_20261229.log",
+      "bytes": 137,
+      "sha256": "d733c783a628af2bf92ff44a17ccf60d3b08ad7a1fa77c62d6cdddc1de04411d"
+    }
+  },
+  "gate_text": {
+    "fail": 0,
+    "warn": 0,
+    "log": {
+      "file": "v06_gate_text_record_20261229.log",
+      "bytes": 267,
+      "sha256": "7b1fff0c56c6150edcf6459b3405f9e2aa53e2ed5a728515310f9788b08ea22b"
+    }
+  },
+  "writing_gate": {
+    "verdict": "PASS",
+    "ai_score": 55.7,
+    "risk": "low",
+    "log": {
+      "file": "v06_writing_gate_record_20261229.json",
+      "bytes": 3748,
+      "sha256": "ca236e3d1eb94209384c54616a1aa9b6fc810f0fbd9d67079ea076b296b8c9cd"
+    }
+  },
+  "source_docs": {
+    "manuscript_v06": {
+      "file": "Manuscript_draft_v0.6.md",
+      "bytes": 61064,
+      "sha256": "092deee25997a124f136c4984a2c6d1b5fd2aec479f2224e47128351030f73a8"
+    },
+    "strobe_v05": {
+      "file": "STROBE_checklist_en_v5_Hungary.md",
+      "bytes": 12681,
+      "sha256": "13b8c70d47d48aae7dd9a9339ccc49594ff67bb69c174957dd81b73d9df0e750"
+    },
+    "reconciliation_v06": {
+      "file": "stage3_v06_numbers_reconciliation.json",
+      "bytes": 38151,
+      "sha256": "9e49ce2e4ddc0c33130c2b204014d8cd9a7a8a691b49a7093474c7dda6872b7b"
+    },
+    "doc_gates_v06": {
+      "file": "stage3_v06_doc_gates_hu.json",
+      "bytes": 6828,
+      "sha256": "e91bbbaff49a6b2a5db3a0a2ff8444e1c4fe63eee66ce2000da0bacd45bb2c63"
+    },
+    "portal_retest_v06": {
+      "file": "portal_retest_stage3_v06_20261229.json",
+      "bytes": 1391,
+      "sha256": "a48f177a56eda3e1faaef98baee1b74ff749398b113c5b5d8b790f4302c7bd26"
+    }
+  },
+  "all_pass": true
+}

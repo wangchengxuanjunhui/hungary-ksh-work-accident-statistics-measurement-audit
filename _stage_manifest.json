@@ -207,17 +207,17 @@
  {
   "path": "docs/Additional_file_1_official_statements_Hungary.md",
   "bytes": 6921,
-  "sha256": "9e82338077d1781a6bddfbb933eb8a6bbace025db32ad1a0a271ec1838376c73"
+  "sha256": "a6c4ddb4d27a14464098cfa16cfa3bd10d20b467a3ca73bd484e64d7128a8d90"
  },
  {
   "path": "docs/Additional_file_2_annual_series_and_rate_reconciliation_Hungary.md",
   "bytes": 9875,
-  "sha256": "1a2d7e080de9aa0670738d95b0e86ebd98b099265a77d5dfc64eabf4de4c98b8"
+  "sha256": "c55b26822a9d53616a7086946440a74b63fe1769d0ff78f1b700f2b666136db9"
  },
  {
   "path": "docs/Additional_file_3_frozen_source_manifest_Hungary.md",
   "bytes": 4839,
-  "sha256": "7cdfbf156ab33737e441a10183733e2cb52b883fb76e5a61050aade15c8ce448"
+  "sha256": "7344b47bf9c3ec56fd83bfde0325a853a79d7ca202ed681b48a8cc886784b78f"
  },
  {
   "path": "docs/Numbers_traceability_stage3_v01.md",
@@ -243,6 +243,16 @@
   "path": "docs/STROBE_checklist_en_v4_Hungary.md",
   "bytes": 12681,
   "sha256": "1cc2cdda2323e5b69c5bf72c872d9555dc97a5390d937f0f7c274b3afe6577ec"
+ },
+ {
+  "path": "docs/STROBE_checklist_en_v5_Hungary.md",
+  "bytes": 12681,
+  "sha256": "13b8c70d47d48aae7dd9a9339ccc49594ff67bb69c174957dd81b73d9df0e750"
+ },
+ {
+  "path": "docs/STROBE_checklist_en_v6_Hungary.md",
+  "bytes": 12681,
+  "sha256": "80d7a0dd2d17a99ac42d4945b3efa92688048c6ee0bd8fecda507b2d1eb31657"
  },
  {
   "path": "docs/创新性评估.md",
@@ -273,6 +283,16 @@
   "path": "docs/阶段3_v0.5_Word校样与门A门C记录_20261229.md",
   "bytes": 9417,
   "sha256": "ca0e539b6569a4bd72692eaccc728f7e1f7a051983a9c070b01495b171e6ac0c"
+ },
+ {
+  "path": "docs/阶段3_v0.6数据与代码可用性定稿记录_20261229.md",
+  "bytes": 6706,
+  "sha256": "478c31d74342c36ebc25e6cfdff7348d3666f295bdccc1bebcc1b440750c49a1"
+ },
+ {
+  "path": "docs/阶段3_v0.7_AI率精修与BMJOpen校样门A门C记录_20261229.md",
+  "bytes": 9902,
+  "sha256": "57d1038541719a13b3476731de41d20e363f7d68e1bf3d877b6c97b3083c8da4"
  },
  {
   "path": "docs/阶段3_图件与v0.2嵌图记录_20261229.md",
@@ -385,14 +405,34 @@
   "sha256": "4158e38e39d6da613085857268aef76d6305c75c937b1f847a4e10d5e6911842"
  },
  {
+  "path": "gates/proof_gates_bmjopen_v07_20261229.json",
+  "bytes": 4110,
+  "sha256": "fb4186ac165bbdd2033676ce115e69d7d0a07d593086b207fbcf72260c063163"
+ },
+ {
   "path": "gates/Quality_gate_report.md",
   "bytes": 311,
-  "sha256": "537c130b8d764221a7541747a7c7dde6e25309c59d07524d450bbe4741d01691"
+  "sha256": "6bcb72e7ec88e8da957243075330d7d990806c705b8cd1a82b9bc55ef355afe3"
+ },
+ {
+  "path": "gates/record_v06_gates_20261229.json",
+  "bytes": 2045,
+  "sha256": "44b9cd8871d23f8348803d69980104feffbd2c745be59f54ae3abc03d4fd7e22"
+ },
+ {
+  "path": "gates/record_v07_gates_20261229.json",
+  "bytes": 603,
+  "sha256": "260094e7c87683da46d2bcc46e019b86e56197c92d7e533d7a1b8f72917997b5"
  },
  {
   "path": "gates/stage3_gateA_visual_check_inventory_bmjopen_v05.json",
   "bytes": 5751,
   "sha256": "0bc0c0bdc2812d27869addbaccdfa393e0ae8c2ba63fa9f33144141fa778e707"
+ },
+ {
+  "path": "gates/stage3_gateA_visual_check_inventory_bmjopen_v07.json",
+  "bytes": 5751,
+  "sha256": "e90ee7a535efe4440e6f0f15854243359ca9492ee0e90ecd676a8b1b8ee160d0"
  },
  {
   "path": "gates/stage3_input_manifest.json",
@@ -415,14 +455,39 @@
   "sha256": "135941f09910e39ce615be6c0393baa94a748db1d5a7d63c11cf1db2e38ae288"
  },
  {
+  "path": "gates/stage3_v06_doc_gates_hu.json",
+  "bytes": 6828,
+  "sha256": "e91bbbaff49a6b2a5db3a0a2ff8444e1c4fe63eee66ce2000da0bacd45bb2c63"
+ },
+ {
+  "path": "gates/stage3_v06_numbers_reconciliation.json",
+  "bytes": 38151,
+  "sha256": "9e49ce2e4ddc0c33130c2b204014d8cd9a7a8a691b49a7093474c7dda6872b7b"
+ },
+ {
+  "path": "gates/stage3_v07_doc_gates_hu.json",
+  "bytes": 6828,
+  "sha256": "ec74b461b1fb0ee807485c868d22f266c12b30df15702f6fa61208f282a07fe2"
+ },
+ {
+  "path": "gates/stage3_v07_numbers_reconciliation.json",
+  "bytes": 38606,
+  "sha256": "994c5b17982bb42c6f6a01fc5979c0e1499a587133da5a52d75a15facdca7961"
+ },
+ {
+  "path": "gates/stage3_v07_proof_gates_hu.json",
+  "bytes": 4151,
+  "sha256": "f342f0d9d056c02554335ef32205b23a528d156b016988ec24208b71f9a04b81"
+ },
+ {
   "path": "gates/verify_stage3_setup_result.json",
   "bytes": 9973,
   "sha256": "dab399ddf31716cbfa8c6c8c8682d81b96f84bfe7c5673fbdfd6bbfc811178b2"
  },
  {
   "path": "README.md",
-  "bytes": 6876,
-  "sha256": "3a720fba8f83e5e63d6f23a0423854301accb6144f4b5e127b518c479a2cdcc6"
+  "bytes": 6929,
+  "sha256": "b9eb101c24b5b44943e53b6a410c573c8b4e959f2d8b12b107370bbcbd2d1902"
  },
  {
   "path": "scripts/stage1/append_progress_hu.py",
@@ -615,6 +680,21 @@
   "sha256": "36cc16aaf5e3fb64dd54c9d366468c7fd2d3a7b82d91c7d19434c74a04490288"
  },
  {
+  "path": "scripts/stage3/_make_round_v06_hu.py",
+  "bytes": 4131,
+  "sha256": "f69e4b6f93e1c53eb43cac3a731e5cc4b14370409d8568fbf7bd526714d8b71b"
+ },
+ {
+  "path": "scripts/stage3/_make_round_v07_hu.py",
+  "bytes": 5590,
+  "sha256": "0537d0761ec64444c653458c8c7f3e6ec6db1e587dfc69181d5b49e338d8050d"
+ },
+ {
+  "path": "scripts/stage3/_make_round_v07_proof.py",
+  "bytes": 1476,
+  "sha256": "32971059dbbb2d8dbb9d64b7b24b972c75039463878383013efdaf95c8d0d8ca"
+ },
+ {
   "path": "scripts/stage3/append_progress_hu_stage3.py",
   "bytes": 528,
   "sha256": "66fd39c82c40cfbdee27fc8fd196ecbac0aa7b8bea14e6b092513ad5dc86d80d"
@@ -635,9 +715,19 @@
   "sha256": "30689f5b269ba3fa4643fad3683ba1082c7b16347946a39ceb3b82175d22b632"
  },
  {
+  "path": "scripts/stage3/append_progress_hu_stage3_v07.py",
+  "bytes": 7806,
+  "sha256": "093f50e620db679b0c9a521a5402d476cc468919a5e0ec9d88f47b3803070499"
+ },
+ {
   "path": "scripts/stage3/build_additional_files_hu.py",
   "bytes": 14574,
   "sha256": "914948b39608871e9cbe93a9763824c9b81bca0a5e27e9c936226d6048d20b66"
+ },
+ {
+  "path": "scripts/stage3/build_additional_files_v07_hu.py",
+  "bytes": 1777,
+  "sha256": "fe39f715379a87e98298af36973ed8f010346061fd27542f2f416e9656ac358a"
  },
  {
   "path": "scripts/stage3/build_figure_manifest_hu.py",
@@ -670,6 +760,16 @@
   "sha256": "96569069cf9c238ddc54dbd96059a1666838abd76d258b137c1a83f156c4176a"
  },
  {
+  "path": "scripts/stage3/build_manuscript_v06_hu.py",
+  "bytes": 3241,
+  "sha256": "4fad65d785b2dce4988ab0ddcfd528ce81d82b682fa1cf363f3237154384d5b9"
+ },
+ {
+  "path": "scripts/stage3/build_manuscript_v07_hu.py",
+  "bytes": 3452,
+  "sha256": "5f2d8fd1dbd7920f410153841e8c52fc6c8a2a6f5d3755102619fab52f127453"
+ },
+ {
   "path": "scripts/stage3/build_strobe_v02_hu.py",
   "bytes": 15317,
   "sha256": "982af1a7a517a69ec26a460d9463dc0bbc6734f95325bdccf393d63094f8784f"
@@ -683,6 +783,16 @@
   "path": "scripts/stage3/build_strobe_v04_hu.py",
   "bytes": 6773,
   "sha256": "68530cb3796557dc7a6c2fbb4f443aa81d9d7949da0a6a6764e4734f45eac105"
+ },
+ {
+  "path": "scripts/stage3/build_strobe_v05_hu.py",
+  "bytes": 1913,
+  "sha256": "6f5f500dd14189746defa9b57383f5ea6863961bbbe1bf9eb2bbd49d89e327d6"
+ },
+ {
+  "path": "scripts/stage3/build_strobe_v06_hu.py",
+  "bytes": 1913,
+  "sha256": "c87885ef7c0b5f9d5506f60a5a87833838a107152e30931cf2d8cf35b85678a3"
  },
  {
   "path": "scripts/stage3/check_csv_values.py",
@@ -760,6 +870,11 @@
   "sha256": "3ecf43c6de26009f30cd770886e3b47cdc76a71733c7eab7cc00fbc777aa789e"
  },
  {
+  "path": "scripts/stage3/make_gateA_inventory_bmjopen_v06_hu.py",
+  "bytes": 1998,
+  "sha256": "bdf1ce7802e568d17aa5dbe2bba929cc61a09a7c846461a19459289294c7231c"
+ },
+ {
   "path": "scripts/stage3/portal_retest_stage3_v01_hu.py",
   "bytes": 2444,
   "sha256": "f5621172451035d7f2c153e889daba5e23ed5e6d228fa20e55bfdf0ed7311816"
@@ -778,6 +893,26 @@
   "path": "scripts/stage3/portal_retest_stage3_v04_hu.py",
   "bytes": 2457,
   "sha256": "353e61116df8aba81a88135e5c6a9a3d328ad17e8cec5b7a340020a8b851f72b"
+ },
+ {
+  "path": "scripts/stage3/portal_retest_stage3_v05_hu.py",
+  "bytes": 2456,
+  "sha256": "8a817f324071a9ac327517d98756efec4a839d2b322572f330a680b788a49cf0"
+ },
+ {
+  "path": "scripts/stage3/portal_retest_stage3_v06_hu.py",
+  "bytes": 2517,
+  "sha256": "b60581964940a518b793a41e6089524a00e916e461bb04f4e217f19c9a9cd401"
+ },
+ {
+  "path": "scripts/stage3/portal_retest_stage3_v07_hu.py",
+  "bytes": 2513,
+  "sha256": "40510e1211d4cae951f4cd6207d591f7bca809c3672092818b26b9bbd6ece84a"
+ },
+ {
+  "path": "scripts/stage3/portal_retest_stage3_v08_hu.py",
+  "bytes": 2515,
+  "sha256": "654fe3df6f270ba2861ad03257604c18fbdf28852b2713b85b242862a8f3c7a2"
  },
  {
   "path": "scripts/stage3/probe_submission_portals.py",
@@ -805,9 +940,29 @@
   "sha256": "03c1b0d5346640d24908aad9521824cddfc09fd1486f2fe7c7e3ba01a75156f0"
  },
  {
+  "path": "scripts/stage3/reconcile_stage3_v06_numbers_hu.py",
+  "bytes": 43826,
+  "sha256": "c51fbbcbbdd0627b2f389ab20898e576d8af56f803864989d23aee19a867d7bd"
+ },
+ {
+  "path": "scripts/stage3/reconcile_stage3_v07_numbers_hu.py",
+  "bytes": 44519,
+  "sha256": "6a5fe71e7aaf1f1349d25b2e0b6f6ebd2d3be9723b6ccf99c314cb6fdd2a9461"
+ },
+ {
+  "path": "scripts/stage3/record_v06_gates_and_progress.py",
+  "bytes": 6508,
+  "sha256": "3b658ba948322127e98b79361a73a0ec5c3ef5b7383b7941b2a283f39bb272a2"
+ },
+ {
   "path": "scripts/stage3/render_proof_pages_bmjopen_v05_hu.py",
   "bytes": 2381,
   "sha256": "48e8ccf161bf2dfc3c0b236f981911b34ad3fd9b715457f0e800f0151ed3580c"
+ },
+ {
+  "path": "scripts/stage3/render_proof_pages_bmjopen_v06_hu.py",
+  "bytes": 2440,
+  "sha256": "920c02c61982ff1dbd069439f2f1303d5f729a8d4d8834cc54ae20b41d932b39"
  },
  {
   "path": "scripts/stage3/retest_and_fetch_pages.py",
@@ -865,6 +1020,21 @@
   "sha256": "4508dcca9fbe4cf3b8fda790f1ee79d41b7c8ae89be49c6c6c91ee29b22d4e4c"
  },
  {
+  "path": "scripts/stage3/run_stage3_v06_doc_gates_hu.py",
+  "bytes": 4857,
+  "sha256": "a5fec77c77fca652dcedec8b8720322dc75611f01bdc9bbd347e4865775fec72"
+ },
+ {
+  "path": "scripts/stage3/run_stage3_v07_doc_gates_hu.py",
+  "bytes": 4857,
+  "sha256": "fd23d4fce240c1912a38077e6e72308d5bc7d94b9077da0c65dde39145fa086e"
+ },
+ {
+  "path": "scripts/stage3/run_v07_proof_gates_hu.py",
+  "bytes": 4170,
+  "sha256": "83b948e951560c2536949a481d07a71b619de686912a3c8e02a402087be4da85"
+ },
+ {
   "path": "scripts/stage3/show_results.py",
   "bytes": 1036,
   "sha256": "973ce1c585d70c4610941e5d6fc6353fa475c5a88b4c404d200b152ec72e5c80"
@@ -903,5 +1073,10 @@
   "path": "scripts/stage3/write_steps.py",
   "bytes": 479,
   "sha256": "261f7e40cebf2a6aa76780ce57a221022dab982067b5190237458efc47ac4919"
+ },
+ {
+  "path": "scripts/stage3/write_v07_record_gates_hu.py",
+  "bytes": 2987,
+  "sha256": "aceb72b03edfcc024220fedc9f30300bfc2a5f576548dbf8cfa3bec19a22c278"
  }
 ]
