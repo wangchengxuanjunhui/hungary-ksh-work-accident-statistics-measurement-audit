@@ -1,0 +1,907 @@
+[
+ {
+  "path": "data/panels/annual_ege0042_1990_2025.csv",
+  "bytes": 3029,
+  "sha256": "6b5229c55265ac024f5f4207bf4b19380124324f44453bddc185a19c505062b5"
+ },
+ {
+  "path": "data/panels/annual_ege0043_sector_long.csv",
+  "bytes": 55553,
+  "sha256": "21e9ab30695fd94e66f235a7f8406871c924de4b77331d330253d5d8ea9de1df"
+ },
+ {
+  "path": "data/panels/discontinuity_panel.csv",
+  "bytes": 1222,
+  "sha256": "c2bf5f1cf9dd335ac62fe8745ea24cd06fbbdfadc5b3650a3c6ce977e48d4891"
+ },
+ {
+  "path": "data/panels/external_eurostat_esaw_panel.csv",
+  "bytes": 1351,
+  "sha256": "d4e9b893882ed1e5c08522bfe68d464b707ba19f13d25b173d77823534aa980a"
+ },
+ {
+  "path": "data/panels/industry_closure_residuals.csv",
+  "bytes": 576,
+  "sha256": "2c6cd7def50f4ab9a5a7c0f1595b2d10d818ed4793047d784c4adce07494fbda"
+ },
+ {
+  "path": "data/panels/methodology_text_audit.csv",
+  "bytes": 5906,
+  "sha256": "f7d5380e2f2d7ece2c7e8be47ba59b740020ae15337b72c9b492aa8268c9ed98"
+ },
+ {
+  "path": "data/panels/reconciliation_ege0042_ege0043.csv",
+  "bytes": 1067,
+  "sha256": "cab1cfbf4540d419529afc6560284fe503254b7b5ee12898d8969ea912a5f1f3"
+ },
+ {
+  "path": "data/panels/robustness_panel.csv",
+  "bytes": 1830,
+  "sha256": "71912c6cd454acb89388201b0a229ab0d80b7cc41e27f092cb91bea0658065c0"
+ },
+ {
+  "path": "data/panels/segment_change_panel.csv",
+  "bytes": 523,
+  "sha256": "e71fc1facd9f55e1acac2f90832d09185abb0bebd02ea1e58bf566c0d94a45f7"
+ },
+ {
+  "path": "data/panels/yearbook_3_4_28_vs_ege0042.csv",
+  "bytes": 470,
+  "sha256": "0f6a7f1f81a24ddfc294e477f9eb8366d164e4891769289c82691bf412cd8b7d"
+ },
+ {
+  "path": "data/source_snapshots/eurostat_hsw_n2_01.json",
+  "bytes": 178211,
+  "sha256": "2370da055cc353782a2c8c6bcbeb1efe040d78fac6e7c0c9969fd5b92e539ed0"
+ },
+ {
+  "path": "data/source_snapshots/eurostat_hsw_n2_02.json",
+  "bytes": 47934,
+  "sha256": "37c970552faebfca17c7cd40eb887c5cbbcbad15943995aac20c1310307d42c7"
+ },
+ {
+  "path": "data/source_snapshots/eurostat_hsw_n2_04.json",
+  "bytes": 240988,
+  "sha256": "b05ac508cb8884c14f8461ec397b509b2eff251a2390f4f9c3e2676778b210e4"
+ },
+ {
+  "path": "data/source_snapshots/hu_ege0042.html",
+  "bytes": 30061,
+  "sha256": "1cd737db295ea128317be74c3743a617c9baef01fa18a6d3a5758c008d2f8665"
+ },
+ {
+  "path": "data/source_snapshots/hu_ege0043.html",
+  "bytes": 66885,
+  "sha256": "2d52837cd03b4b969ece7a17be6f6db4aa0f8e163a8b32d71aa0f61b96b65f42"
+ },
+ {
+  "path": "data/source_snapshots/hu_ege0043_en.html",
+  "bytes": 63994,
+  "sha256": "2208ea55309440a1746aaa2b29a79cb4ee0b5a9a18d00f5ee7691b7d57d4fb34"
+ },
+ {
+  "path": "data/source_snapshots/hu_ege_meth.html",
+  "bytes": 44658,
+  "sha256": "f003b97c9c1a1655f28198a9f9d75feb4080821e886d7526b465becbb30affc8"
+ },
+ {
+  "path": "data/source_snapshots/hu_ege_modsz.html",
+  "bytes": 49486,
+  "sha256": "5d684555c837ba75278954cb2df83a4bb1a71993c2f287e262c6c666e61d8cb3"
+ },
+ {
+  "path": "data/source_snapshots/hu_meta_0581.html",
+  "bytes": 4231,
+  "sha256": "d0d5a67a2410ff7b58fadee79cadfa25901c0cec4923a99bec90ddb6554d90c6"
+ },
+ {
+  "path": "data/source_snapshots/hu_meta_ADAC.html",
+  "bytes": 32162,
+  "sha256": "70bd1f932963bd87a65ea8dc0d823693bc0c426ca938e2f5d09ca35960606f79"
+ },
+ {
+  "path": "data/source_snapshots/hu_statevk2025_3_4.pdf",
+  "bytes": 635550,
+  "sha256": "e1becc50f50df53e082b324a7d1f12c866442bfd6ea374c3bb24a97e550ba763"
+ },
+ {
+  "path": "data/stage1/2026-12-29-匈牙利工作事故统计测量审计-阶段1正式查新与可行性简报.md",
+  "bytes": 24074,
+  "sha256": "8ab484c7ab188c64b9b4d110c33973d29e8a9b206d5b9d40aa5952a6a95cbcd1"
+ },
+ {
+  "path": "data/stage1/stage1_hu_analysis.json",
+  "bytes": 9475,
+  "sha256": "92c7dcff0be029807d16ccfb5f45aa6f78aa0d5fe4a670add79546e519b31685"
+ },
+ {
+  "path": "data/stage1/stage1_hu_check.json",
+  "bytes": 36514,
+  "sha256": "bec87e243ef32ab875e62f9a10a717b67a9f2d7a6c644dbd56c266fcdfe03eeb"
+ },
+ {
+  "path": "data/stage1/stage1_hu_gates_log.json",
+  "bytes": 3998,
+  "sha256": "79008a4ad1b820b46a2b468fdb42b1c4a02a09e5356a02f5f4c8a5e282a06731"
+ },
+ {
+  "path": "data/stage1/stage1_hu_lit_search.json",
+  "bytes": 4309,
+  "sha256": "8c6b9736b9810055fbf6ce75a47586a6684972ae363bfacc9a7b2d13c86e5bca"
+ },
+ {
+  "path": "data/stage1/stage1_hu_method_quotes.json",
+  "bytes": 3492,
+  "sha256": "f928693c790b5511777ba2ece1a3cbe930348f3d6e0db27497b96f6eaf14c461"
+ },
+ {
+  "path": "data/stage1/stage1_hu_source_manifest.json",
+  "bytes": 3692,
+  "sha256": "01061925c211f868c690be7c7f073c06bfbf35df0132287e6fb653528a1870ad"
+ },
+ {
+  "path": "data/stage1/stage1_hu_yearbook.json",
+  "bytes": 2280,
+  "sha256": "e8803834615ab34d3683816e19d03ec4df09dbaed201180f6dd882efba1c6fac"
+ },
+ {
+  "path": "data/stage1/创新性评估.md",
+  "bytes": 16171,
+  "sha256": "eabd8cf26d064d726ed055d85f09932670df2b2b1d5310bc2493a84b01c08eb6"
+ },
+ {
+  "path": "data/stage2/build_meta.json",
+  "bytes": 2651,
+  "sha256": "e8f54ffbfe6094f2600796fea47efa8872a6a2194edf51928ff46e9a2e045e64"
+ },
+ {
+  "path": "data/stage2/results_stage2.json",
+  "bytes": 67590,
+  "sha256": "44b47bd1bd908562473be61530e932eaeef18ba0fd5fadf29f55c881cd617abb"
+ },
+ {
+  "path": "data/stage2/stage2_gates_log.json",
+  "bytes": 10504,
+  "sha256": "8ad5dc4c19f979eb1549654e0cb0a49a8a612b3079165f91e4cc4bffbc89a958"
+ },
+ {
+  "path": "data/stage2/stage2_hu_cache_manifest.json",
+  "bytes": 5412,
+  "sha256": "c035ab288f8b5450eb47ba6a90d8df2e511af2b65e9c885525bd3a35adf47f18"
+ },
+ {
+  "path": "data/stage2/stage2_numbers_reconciliation.json",
+  "bytes": 4345,
+  "sha256": "910786731cb2f70bc9ed586d94c75002195edfd8af45d74e1d4388c607e0f15a"
+ },
+ {
+  "path": "data/stage2/verify_stage2_result.json",
+  "bytes": 11190,
+  "sha256": "e1bd22fe34d1ba9548b69129f0788adeed8a6337aed222ec8f39379e5d7a72bc"
+ },
+ {
+  "path": "data/stage2/分析计划.md",
+  "bytes": 12352,
+  "sha256": "68c231b8f3a3a4f247f152a2cdb3ed9378baccbd24fa3b9f6f1c663ac02d2805"
+ },
+ {
+  "path": "data/stage2/数字对账.md",
+  "bytes": 3359,
+  "sha256": "b291ea9a8efc78f498b7df0d503394d5ce63ccbe01c024458e7d5ae4861084cd"
+ },
+ {
+  "path": "data/stage2/数据字典.md",
+  "bytes": 12152,
+  "sha256": "d25c0841fb90b973c7fc2de22a59be36ab03e6873b1989d4fa155112a9e108a0"
+ },
+ {
+  "path": "data/stage2/独立复核记录.md",
+  "bytes": 5208,
+  "sha256": "c242f0738b5eb6d0f236550be45a2a3daeafa82791890bf4d96b5a83bf00f713"
+ },
+ {
+  "path": "data/stage2/结果.md",
+  "bytes": 14192,
+  "sha256": "8ac89c0b6e5fdf5af1da60b0a0661e719cc9604b36bfc28e0c85ba2e44745668"
+ },
+ {
+  "path": "docs/Additional_file_1_official_statements_Hungary.md",
+  "bytes": 6921,
+  "sha256": "9e82338077d1781a6bddfbb933eb8a6bbace025db32ad1a0a271ec1838376c73"
+ },
+ {
+  "path": "docs/Additional_file_2_annual_series_and_rate_reconciliation_Hungary.md",
+  "bytes": 9875,
+  "sha256": "1a2d7e080de9aa0670738d95b0e86ebd98b099265a77d5dfc64eabf4de4c98b8"
+ },
+ {
+  "path": "docs/Additional_file_3_frozen_source_manifest_Hungary.md",
+  "bytes": 4839,
+  "sha256": "7cdfbf156ab33737e441a10183733e2cb52b883fb76e5a61050aade15c8ce448"
+ },
+ {
+  "path": "docs/Numbers_traceability_stage3_v01.md",
+  "bytes": 10052,
+  "sha256": "5a03e52a2d6a75ba3dfaeddc83ca7dcc5b2b0eba459c9cdf0de5a71996f7a27e"
+ },
+ {
+  "path": "docs/STROBE_checklist_en_v1_Hungary.md",
+  "bytes": 11549,
+  "sha256": "795e107db804f1347dd29ec0a3e01849db602874e292085e2a20cd5300972a02"
+ },
+ {
+  "path": "docs/STROBE_checklist_en_v2_Hungary.md",
+  "bytes": 12418,
+  "sha256": "b0982089f9a227f33dec3fb3699d45085ef1a0df5349704b5ee4923ee82329a4"
+ },
+ {
+  "path": "docs/STROBE_checklist_en_v3_Hungary.md",
+  "bytes": 12531,
+  "sha256": "26523679bb7634f47ce050a2dd0f8dfb68f1372601afe9254574a40b355a789d"
+ },
+ {
+  "path": "docs/STROBE_checklist_en_v4_Hungary.md",
+  "bytes": 12681,
+  "sha256": "1cc2cdda2323e5b69c5bf72c872d9555dc97a5390d937f0f7c274b3afe6577ec"
+ },
+ {
+  "path": "docs/创新性评估.md",
+  "bytes": 15189,
+  "sha256": "c7331e53645e82f749f7c3138d3f1629f18223a0989865e4a4df01b78be46dee"
+ },
+ {
+  "path": "docs/对抗自审_BMJOpen_v1.md",
+  "bytes": 16349,
+  "sha256": "632f00e81aa65b44f3a63fe8d8fe89c0a108227c6349c98289532f908325956d"
+ },
+ {
+  "path": "docs/对抗自审_BMJOpen_v2.md",
+  "bytes": 12401,
+  "sha256": "79f206c7c0695dac636ee01168d31aba75d6a87650a945065f9a9609884e14f1"
+ },
+ {
+  "path": "docs/对抗自审_BMJOpen_v3.md",
+  "bytes": 10214,
+  "sha256": "8dc17a91889a9c6a5bfd3eb39fa4cd266ab9ec110c3d1bc80eeda176de15114d"
+ },
+ {
+  "path": "docs/目标刊推荐.md",
+  "bytes": 18025,
+  "sha256": "94276a04e54683ea5ae746bc766d91b5b61d45553ecc9d83f02f77e207ec9dbb"
+ },
+ {
+  "path": "docs/阶段3_v0.5_Word校样与门A门C记录_20261229.md",
+  "bytes": 9417,
+  "sha256": "ca0e539b6569a4bd72692eaccc728f7e1f7a051983a9c070b01495b171e6ac0c"
+ },
+ {
+  "path": "docs/阶段3_图件与v0.2嵌图记录_20261229.md",
+  "bytes": 11022,
+  "sha256": "f46deb2e83b8f4b71aecd64a5442d0fbfe2d11eeaeb1f456234aad20e0848a44"
+ },
+ {
+  "path": "figures/Figure1_Hungary_annual_series_breaks.png",
+  "bytes": 782000,
+  "sha256": "1427b026924ba236fb67a3d4ce9ed79f1805a519fbdf16ffb4565dc308883d9a"
+ },
+ {
+  "path": "figures/Figure1_Hungary_annual_series_breaks.tif",
+  "bytes": 1216460,
+  "sha256": "0778896094a6177e81981a677c6353b59137ffb7a83406d7a72ff4cfec1ee790"
+ },
+ {
+  "path": "figures/Figure1_source.csv",
+  "bytes": 4449,
+  "sha256": "8ac58dbed572e3c9de1929bb224707302d86b5800ed7657a16eac00f13213fb2"
+ },
+ {
+  "path": "figures/Figure2_Hungary_source_reconciliation_closure.png",
+  "bytes": 425558,
+  "sha256": "fd165a81e79bcd50065b3db34a21ffd88d7c421fb150813b608c5033cd5a3587"
+ },
+ {
+  "path": "figures/Figure2_Hungary_source_reconciliation_closure.tif",
+  "bytes": 887684,
+  "sha256": "7d80cc01d685a1cd03567471c9422ac656652efadf6f43ae1bfd4eeed3dde81a"
+ },
+ {
+  "path": "figures/Figure2_source.csv",
+  "bytes": 320,
+  "sha256": "b401e9b96dcf3836f6832a8f2bce4d115f6288acb4f7503798473cc3939f722c"
+ },
+ {
+  "path": "figures/Figure3_Hungary_vs_Eurostat_ESAW.png",
+  "bytes": 748775,
+  "sha256": "59608e1ff64fc20733f60177b1c1b431981acb9c2c17d92c99d2f883afcebbc3"
+ },
+ {
+  "path": "figures/Figure3_Hungary_vs_Eurostat_ESAW.tif",
+  "bytes": 1112956,
+  "sha256": "6db0e912cfee84eb333d107c658b09c2cd0a60b3ea9fb207006823c1329d36b5"
+ },
+ {
+  "path": "figures/Figure3_source.csv",
+  "bytes": 941,
+  "sha256": "51cdff942293b3e66c00bc722dec4779c281c9e96d95e737e6123e86824fe4ad"
+ },
+ {
+  "path": "figures/figure_captions.md",
+  "bytes": 1729,
+  "sha256": "671a394c2da26d74fd4908cc97eced1047069a7ab6983a239926fc8aa6ce41b2"
+ },
+ {
+  "path": "figures/figure_sources.json",
+  "bytes": 3770,
+  "sha256": "6f22fceaeafada65662c0caa754696096aa4c7763e61860a6b8f30fa8eef38a5"
+ },
+ {
+  "path": "figures/verify_figures_hu_result.json",
+  "bytes": 39130,
+  "sha256": "88e601198f67b5f7a4e9528a8460bd08e351d1de2f44d0d6e56fe2aa9020892d"
+ },
+ {
+  "path": "gates/bmjopen_selfcite_verification.json",
+  "bytes": 2285,
+  "sha256": "a2a6150905bad7994e9168abbc0880999f833dc23a85ba08727b4efcc78ede33"
+ },
+ {
+  "path": "gates/gateB_hu_v1_meta.json",
+  "bytes": 5720,
+  "sha256": "4f1148d457750d49c96eb6b729b19e933e26ce74ddfbcb4911a4c6445335eeb1"
+ },
+ {
+  "path": "gates/gateB_hu_v2_meta.json",
+  "bytes": 4623,
+  "sha256": "6054dec475c6011987aa37277e46ef1a861ad064ae1b76d0a7394b6ccf425849"
+ },
+ {
+  "path": "gates/gateB_hu_v3_meta.json",
+  "bytes": 3532,
+  "sha256": "7276b2e588b0e61c73530158cc4efcde6fc7dee9054da9184de504a30db55700"
+ },
+ {
+  "path": "gates/gateB_v1_fact_checks_hu_result.json",
+  "bytes": 8601,
+  "sha256": "b4c3dc44a70ff1931e5190f544a7494ec06a727365d40ff714de35f1dd0a9aad"
+ },
+ {
+  "path": "gates/gateB_v2_fact_checks_hu_result.json",
+  "bytes": 5557,
+  "sha256": "e648c248475e16588200bb739e4f108d051c436d8fd2771f942022056cec1c3e"
+ },
+ {
+  "path": "gates/gateB_v3_fact_checks_hu_result.json",
+  "bytes": 4092,
+  "sha256": "cd82764c6ffc952a48e9193cc91f37fc7d6db0334757f60de332ef03064bcfeb"
+ },
+ {
+  "path": "gates/industry_total_comparator_result.json",
+  "bytes": 44463,
+  "sha256": "f7f9f8fc722e32a5adc50fbf2c84c2de51e5e5b52338a073fedc658f2e1d5309"
+ },
+ {
+  "path": "gates/proof_gates_bmjopen_v05_20261229.json",
+  "bytes": 4355,
+  "sha256": "4158e38e39d6da613085857268aef76d6305c75c937b1f847a4e10d5e6911842"
+ },
+ {
+  "path": "gates/Quality_gate_report.md",
+  "bytes": 311,
+  "sha256": "537c130b8d764221a7541747a7c7dde6e25309c59d07524d450bbe4741d01691"
+ },
+ {
+  "path": "gates/stage3_gateA_visual_check_inventory_bmjopen_v05.json",
+  "bytes": 5751,
+  "sha256": "0bc0c0bdc2812d27869addbaccdfa393e0ae8c2ba63fa9f33144141fa778e707"
+ },
+ {
+  "path": "gates/stage3_input_manifest.json",
+  "bytes": 5409,
+  "sha256": "2034e8e2504b7b7e8101a61013aa1d4abb481f205e9dc138edcbe14f21049466"
+ },
+ {
+  "path": "gates/stage3_setup_gates_hu.json",
+  "bytes": 2491,
+  "sha256": "bcd95f85a86a396486155c84165f82a7bf12a859144ba2b18b3b70b99748f532"
+ },
+ {
+  "path": "gates/stage3_v05_doc_gates_hu.json",
+  "bytes": 6828,
+  "sha256": "d34244906bb0cf4f1716a43779e5650e0b1a378d6c37b752136701d0c2547fd6"
+ },
+ {
+  "path": "gates/stage3_v05_numbers_reconciliation.json",
+  "bytes": 37584,
+  "sha256": "135941f09910e39ce615be6c0393baa94a748db1d5a7d63c11cf1db2e38ae288"
+ },
+ {
+  "path": "gates/verify_stage3_setup_result.json",
+  "bytes": 9973,
+  "sha256": "dab399ddf31716cbfa8c6c8c8682d81b96f84bfe7c5673fbdfd6bbfc811178b2"
+ },
+ {
+  "path": "README.md",
+  "bytes": 6876,
+  "sha256": "3a720fba8f83e5e63d6f23a0423854301accb6144f4b5e127b518c479a2cdcc6"
+ },
+ {
+  "path": "scripts/stage1/append_progress_hu.py",
+  "bytes": 5443,
+  "sha256": "20a07273e60f65f01a3158a5f22d481ea56f29478af12d68195138e0b9db10e7"
+ },
+ {
+  "path": "scripts/stage1/check_e43_styles.py",
+  "bytes": 537,
+  "sha256": "c1e1f8f0a42429153caf5e562a6640796420c5ec6198c288067d6cc6be79fbc4"
+ },
+ {
+  "path": "scripts/stage1/dump_hu_tables.py",
+  "bytes": 1406,
+  "sha256": "82f9a5a8cdaaacdc950afc812cb5a472cd7fecdf294d2f5d36a400ffdae47403"
+ },
+ {
+  "path": "scripts/stage1/fix_signs_hu.py",
+  "bytes": 2429,
+  "sha256": "7f2f5eee43237351e385853e58bdb1ff3e2802f11cfa3adec3ffd2705bf5d4f5"
+ },
+ {
+  "path": "scripts/stage1/hu_method_text.py",
+  "bytes": 1434,
+  "sha256": "983f426d3cecee1739ba983377e1be0ae9c4a17b38366337ebd088e21a268a1e"
+ },
+ {
+  "path": "scripts/stage1/inspect_ege0043.py",
+  "bytes": 1358,
+  "sha256": "6a0542d5bef37651cd3af95f5f1b36d2b0087650792f9e40ab972cef1285d6f1"
+ },
+ {
+  "path": "scripts/stage1/inspect_hu_sources.py",
+  "bytes": 1360,
+  "sha256": "82d8eeffb8379a1e9f9d4cd1b0b36059e9ec9f34ac65ffb03e9b0740b95c1e19"
+ },
+ {
+  "path": "scripts/stage1/list_journal_locks.py",
+  "bytes": 727,
+  "sha256": "fc7ec7c02d6a24aa91edc67893c7f13cb96c03de3dc752a5052fb1e085d96ee1"
+ },
+ {
+  "path": "scripts/stage1/parse_hu_tables.py",
+  "bytes": 4871,
+  "sha256": "cc4f9b080fcf0e1099dc4d1fb5d6280d999dee916ab30867e7253e10fac16507"
+ },
+ {
+  "path": "scripts/stage1/portal_probe_1014.py",
+  "bytes": 1163,
+  "sha256": "a41d64cf0e8d2b3bcdcf327bfbc8adf52fb6eb269c626fa0033c02c755b94aa9"
+ },
+ {
+  "path": "scripts/stage1/run_stage1_gates_hu.py",
+  "bytes": 2253,
+  "sha256": "9e98796794b34fb81309896d6294fde9adf717a57204f5ed17095b0d69eaef86"
+ },
+ {
+  "path": "scripts/stage1/stage1_hu_analysis.py",
+  "bytes": 3279,
+  "sha256": "372a0977e5d0029e3bde754ea783f4a95de41b0e4c9f2eb35ae94cdb8b577ed1"
+ },
+ {
+  "path": "scripts/stage1/stage1_hu_check.py",
+  "bytes": 8456,
+  "sha256": "a5c182d79939d1e9d95c29c0bc91aefa290f7f9ea5f5a8c3b42401a9e383dc9b"
+ },
+ {
+  "path": "scripts/stage1/stage1_hu_fetch.py",
+  "bytes": 3201,
+  "sha256": "d1e09b5ef2f424414d68c2daab77f9dc3c60c79b05d25587a36a901824599876"
+ },
+ {
+  "path": "scripts/stage1/stage1_hu_yearbook_method.py",
+  "bytes": 4672,
+  "sha256": "5153caaac98a855546b7c958cd231f88853ed3fadfab27ad66c7df7baf9ece94"
+ },
+ {
+  "path": "scripts/stage2/append_progress_hu_stage2.py",
+  "bytes": 5844,
+  "sha256": "3b72f3aa7c22c3bcfa9cfcbff1e5353a8d026ba5ad6d6b4a6a04da182ed2603e"
+ },
+ {
+  "path": "scripts/stage2/build_stage2_hu.py",
+  "bytes": 59154,
+  "sha256": "5e4bdb9604c4a61ac25aa0b53eba776db576413d370fd79a92368191472397e3"
+ },
+ {
+  "path": "scripts/stage2/check_e43_sums.py",
+  "bytes": 2821,
+  "sha256": "32931de5e2f61f7d9bfb8a79b154015860f646b3cb1f6941a2bc299f857cff77"
+ },
+ {
+  "path": "scripts/stage2/compare_eurostat_full.py",
+  "bytes": 3869,
+  "sha256": "bf2fcc0fec94ad54de80c25cbbd44d8c9d33e4e991a8f10a38311163b061bf95"
+ },
+ {
+  "path": "scripts/stage2/compare_eurostat_industries.py",
+  "bytes": 2274,
+  "sha256": "76731a8eaf59e99cf95448a7d7ee27beb94db47c6af98145c327194b81fbab20"
+ },
+ {
+  "path": "scripts/stage2/diag_char.py",
+  "bytes": 1293,
+  "sha256": "05e957053bf454b6d8299887d839f3f7c8acca6b9f2f08b330e415114074c42c"
+ },
+ {
+  "path": "scripts/stage2/diag_ege42_text.py",
+  "bytes": 733,
+  "sha256": "b89d2cbee87535c3ca2d9e4c8bec1e76affbf9fe7dfd318fd25e88ab7fb7c1f1"
+ },
+ {
+  "path": "scripts/stage2/dump_ege43_text.py",
+  "bytes": 932,
+  "sha256": "119a0d8897f1d131619225eb964f5b3a3fa7c6e7370c95b244fd40b518660dae"
+ },
+ {
+  "path": "scripts/stage2/extract_eurostat_totals.py",
+  "bytes": 2669,
+  "sha256": "b2c7ad9cd7d4d0c5c276e121833a7f6a298c0252be39a495cedad34f0e058275"
+ },
+ {
+  "path": "scripts/stage2/inspect_eurostat.py",
+  "bytes": 1329,
+  "sha256": "343417ffa04d8b546c6389ac2ee012ceb614ad7c60bc2207f23e118b81e7c5a6"
+ },
+ {
+  "path": "scripts/stage2/inspect_eurostat_all.py",
+  "bytes": 1010,
+  "sha256": "0738b031a587b9600bb5f5adfdffcd5e9dc83be23833fbd1bb60f84cfb382593"
+ },
+ {
+  "path": "scripts/stage2/inspect_stage2_sources.py",
+  "bytes": 2861,
+  "sha256": "13e46c948a2519c72da9695fc031474a92b8a7caf6389272d71a894096502764"
+ },
+ {
+  "path": "scripts/stage2/patch_docs_stage2.py",
+  "bytes": 1113,
+  "sha256": "5dd61113b76c96141de5888dfc2a7ab53cf763e87c2615620596d7d804ea5458"
+ },
+ {
+  "path": "scripts/stage2/probe_eurostat2.py",
+  "bytes": 1159,
+  "sha256": "70c17b786e8108bf12c44c0da832e92b1eb1dd9537b7620b5934fc8913f92f6c"
+ },
+ {
+  "path": "scripts/stage2/probe_external_stage2.py",
+  "bytes": 1725,
+  "sha256": "0ca2aa13cfca7082882de86dc4bcd2da201c5b5b8c3c14d63b1bf51888d4d5b4"
+ },
+ {
+  "path": "scripts/stage2/reconcile_stage2_numbers_hu.py",
+  "bytes": 7152,
+  "sha256": "3db15eff3641495b84fc723976f2b541d58c2675db3a68fe7255ff1db2b013a3"
+ },
+ {
+  "path": "scripts/stage2/run_stage2_gates_hu.py",
+  "bytes": 3054,
+  "sha256": "bd62630cd2837990cb4410e7eb8ed969189f013a8dbfe7da50f1d1cd64759964"
+ },
+ {
+  "path": "scripts/stage2/verify_stage2_hu.py",
+  "bytes": 24667,
+  "sha256": "03dbf9f6738f2695383d9cc4a8e93d9bd994375296b15ea4fb0fe7e5273f651a"
+ },
+ {
+  "path": "scripts/stage3/_check_industry_total_comparator.py",
+  "bytes": 4357,
+  "sha256": "107f0482e852400ccf7d4099ccdd4784522f22457465ae6f394dbed328205e06"
+ },
+ {
+  "path": "scripts/stage3/_make_gates_v05.py",
+  "bytes": 1138,
+  "sha256": "e2844e169b059128cbe887b0b1a3861b72106d88897f437e5c5332961bdc56d1"
+ },
+ {
+  "path": "scripts/stage3/_make_reconcile_v03.py",
+  "bytes": 1776,
+  "sha256": "2c232368d88a63e0b0aab0d82b7a9c74963230e9005542e5127da9fa1232bd5b"
+ },
+ {
+  "path": "scripts/stage3/_make_reconcile_v04.py",
+  "bytes": 5381,
+  "sha256": "9ad11f5ce272383c591348565c8ed2f578964ec2210346757ebbc99f062f8f80"
+ },
+ {
+  "path": "scripts/stage3/_make_reconcile_v05.py",
+  "bytes": 3820,
+  "sha256": "36cc16aaf5e3fb64dd54c9d366468c7fd2d3a7b82d91c7d19434c74a04490288"
+ },
+ {
+  "path": "scripts/stage3/append_progress_hu_stage3.py",
+  "bytes": 528,
+  "sha256": "66fd39c82c40cfbdee27fc8fd196ecbac0aa7b8bea14e6b092513ad5dc86d80d"
+ },
+ {
+  "path": "scripts/stage3/append_progress_hu_stage3_v01.py",
+  "bytes": 5100,
+  "sha256": "861d220ff75ea23cf731f5b9833734f990bd2eddc1674294ad9e9a6cbe8f6167"
+ },
+ {
+  "path": "scripts/stage3/append_progress_hu_stage3_v02.py",
+  "bytes": 7414,
+  "sha256": "cd3b1223b22578838fa039157369cb249634ee3aa9c7fca536a75cc0cede3647"
+ },
+ {
+  "path": "scripts/stage3/append_progress_hu_stage3_v03.py",
+  "bytes": 7527,
+  "sha256": "30689f5b269ba3fa4643fad3683ba1082c7b16347946a39ceb3b82175d22b632"
+ },
+ {
+  "path": "scripts/stage3/build_additional_files_hu.py",
+  "bytes": 14574,
+  "sha256": "914948b39608871e9cbe93a9763824c9b81bca0a5e27e9c936226d6048d20b66"
+ },
+ {
+  "path": "scripts/stage3/build_figure_manifest_hu.py",
+  "bytes": 12072,
+  "sha256": "9e5aef447cf1ea2f753b86a6e1d066284be249113cac7a9cfdf60a4b438fa39a"
+ },
+ {
+  "path": "scripts/stage3/build_manuscript_v01_hu.py",
+  "bytes": 7059,
+  "sha256": "fe8d5f013b8f8b1b14845811ea770e8acb0ab136d04d91c66faa9f661911457f"
+ },
+ {
+  "path": "scripts/stage3/build_manuscript_v02_hu.py",
+  "bytes": 3260,
+  "sha256": "d7bddbad7f9f02b6c300022b6792e82c0dd20ff4a0710d1977659c31dada36ca"
+ },
+ {
+  "path": "scripts/stage3/build_manuscript_v03_hu.py",
+  "bytes": 39771,
+  "sha256": "391fcacb4b7ad2c864a7af07f5b510484af8e674933e78f9cc4c83d95c2f2a14"
+ },
+ {
+  "path": "scripts/stage3/build_manuscript_v04_hu.py",
+  "bytes": 16634,
+  "sha256": "1a735a4c1b4034fb22ba6b6d26a6c9555b9682193fbf2469fd569128854b57ed"
+ },
+ {
+  "path": "scripts/stage3/build_manuscript_v05_hu.py",
+  "bytes": 5041,
+  "sha256": "96569069cf9c238ddc54dbd96059a1666838abd76d258b137c1a83f156c4176a"
+ },
+ {
+  "path": "scripts/stage3/build_strobe_v02_hu.py",
+  "bytes": 15317,
+  "sha256": "982af1a7a517a69ec26a460d9463dc0bbc6734f95325bdccf393d63094f8784f"
+ },
+ {
+  "path": "scripts/stage3/build_strobe_v03_hu.py",
+  "bytes": 5987,
+  "sha256": "82decfa5e1546243fcdfcd1d83dc9b607a2a0768338820a32b2aea79084449d4"
+ },
+ {
+  "path": "scripts/stage3/build_strobe_v04_hu.py",
+  "bytes": 6773,
+  "sha256": "68530cb3796557dc7a6c2fbb4f443aa81d9d7949da0a6a6764e4734f45eac105"
+ },
+ {
+  "path": "scripts/stage3/check_csv_values.py",
+  "bytes": 581,
+  "sha256": "abe409df3416a6ef8bf085e3d4a725a7e7d14311c14d1049c65739ff42c9216e"
+ },
+ {
+  "path": "scripts/stage3/check_external.py",
+  "bytes": 804,
+  "sha256": "f9ba45603aa1cc25cae4f2554266ee881c30165032bc5d53786cfb5155b87026"
+ },
+ {
+  "path": "scripts/stage3/check_progress_tail.py",
+  "bytes": 183,
+  "sha256": "6be896c6d3fc9a533f3babb8b93ffbccc7d33e898b20630bb465ce09dcd1cbcc"
+ },
+ {
+  "path": "scripts/stage3/collect_gateB_hu_v1_meta.py",
+  "bytes": 2781,
+  "sha256": "17fabe0b7b25e6ad6e7e23ac25194e44a2f4cbf3032113e411dabbb18fc2b9d3"
+ },
+ {
+  "path": "scripts/stage3/collect_gateB_hu_v2_meta.py",
+  "bytes": 2725,
+  "sha256": "63b369cb25983681ca3bbef22bebd23caed64aa309afe30f9cb84996a453746a"
+ },
+ {
+  "path": "scripts/stage3/collect_gateB_hu_v3_meta.py",
+  "bytes": 2620,
+  "sha256": "23159c4b2def24cf652fa7a6a2db18f5bc77c180e354afe7721f32960dc3c5cd"
+ },
+ {
+  "path": "scripts/stage3/find_ledger.py",
+  "bytes": 294,
+  "sha256": "7bc7f7e864fc0b32c40c22ea52d4eddd146f4d67f5ad9aac0ade89a0525849fc"
+ },
+ {
+  "path": "scripts/stage3/gateB_v1_fact_checks_hu.py",
+  "bytes": 13569,
+  "sha256": "a761c8d5737b89d7dbd42e1f034fca9b3ea673182a61d61a14c1d79240e7d53d"
+ },
+ {
+  "path": "scripts/stage3/gateB_v2_fact_checks_hu.py",
+  "bytes": 10377,
+  "sha256": "db9092d90e7fd054540500156f75768524b04f3a70d3f8d2bc7a14b65b09b969"
+ },
+ {
+  "path": "scripts/stage3/gateB_v3_fact_checks_hu.py",
+  "bytes": 7816,
+  "sha256": "92784d54863728681785a1f0ccfe87960db3f95dbf5a6f72fbe904987143da7a"
+ },
+ {
+  "path": "scripts/stage3/industry_total_comparator_hu.py",
+  "bytes": 6676,
+  "sha256": "22028f587e230c2533802adf0f29e9ffa38c2517a001332d5c511cb2bf64f11e"
+ },
+ {
+  "path": "scripts/stage3/inspect_results.py",
+  "bytes": 526,
+  "sha256": "73ee411459d3c5ba551522d501769bd03b7d720d53ec4b23577dde78e320168f"
+ },
+ {
+  "path": "scripts/stage3/ledger_snapshot.py",
+  "bytes": 586,
+  "sha256": "4754ffab3f2b5e381e59e9f51fa67a0f0019c744be96aaaba4171ee32e4b08a4"
+ },
+ {
+  "path": "scripts/stage3/make_figures_hu.py",
+  "bytes": 18357,
+  "sha256": "61412e63f695630ba8eaaddfb59507e45c35fa9c0997e05939418215d4733177"
+ },
+ {
+  "path": "scripts/stage3/make_gateA_inventory_bmjopen_v05_hu.py",
+  "bytes": 1941,
+  "sha256": "3ecf43c6de26009f30cd770886e3b47cdc76a71733c7eab7cc00fbc777aa789e"
+ },
+ {
+  "path": "scripts/stage3/portal_retest_stage3_v01_hu.py",
+  "bytes": 2444,
+  "sha256": "f5621172451035d7f2c153e889daba5e23ed5e6d228fa20e55bfdf0ed7311816"
+ },
+ {
+  "path": "scripts/stage3/portal_retest_stage3_v02_hu.py",
+  "bytes": 2449,
+  "sha256": "e20f5c63fe069a20cc63ca220a0d493ec861d6f452259152b90cedd347b33851"
+ },
+ {
+  "path": "scripts/stage3/portal_retest_stage3_v03_hu.py",
+  "bytes": 2456,
+  "sha256": "53a51bd5657bb6513bc520e3ff7f81ee62a1e53f6c8db3e281551d5697967851"
+ },
+ {
+  "path": "scripts/stage3/portal_retest_stage3_v04_hu.py",
+  "bytes": 2457,
+  "sha256": "353e61116df8aba81a88135e5c6a9a3d328ad17e8cec5b7a340020a8b851f72b"
+ },
+ {
+  "path": "scripts/stage3/probe_submission_portals.py",
+  "bytes": 641,
+  "sha256": "60148c53195104078aa1dca0c7bf175f0427ca72dd88dce21f95f2817a1f5fe9"
+ },
+ {
+  "path": "scripts/stage3/reconcile_stage3_v01_numbers_hu.py",
+  "bytes": 31776,
+  "sha256": "11dd3bd3db91a7df7e58204320cd2f4299535bd41e6e7c52c9ec2628731f4415"
+ },
+ {
+  "path": "scripts/stage3/reconcile_stage3_v03_numbers_hu.py",
+  "bytes": 37043,
+  "sha256": "7663d8c5dad4481796d07fdf38dd3492dd7ae9c3bb4a705617243c85d5be54b5"
+ },
+ {
+  "path": "scripts/stage3/reconcile_stage3_v04_numbers_hu.py",
+  "bytes": 41047,
+  "sha256": "8a1b98965d69cf1c8c7dd143817b31490424d9d93859191e94ef45a76353cb17"
+ },
+ {
+  "path": "scripts/stage3/reconcile_stage3_v05_numbers_hu.py",
+  "bytes": 42812,
+  "sha256": "03c1b0d5346640d24908aad9521824cddfc09fd1486f2fe7c7e3ba01a75156f0"
+ },
+ {
+  "path": "scripts/stage3/render_proof_pages_bmjopen_v05_hu.py",
+  "bytes": 2381,
+  "sha256": "48e8ccf161bf2dfc3c0b236f981911b34ad3fd9b715457f0e800f0151ed3580c"
+ },
+ {
+  "path": "scripts/stage3/retest_and_fetch_pages.py",
+  "bytes": 3442,
+  "sha256": "25703f8a70745704b556ac7d22cc9c4e47cb34eaeb3503e090f9cd5f26481fe2"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_hu_v1_all.py",
+  "bytes": 2161,
+  "sha256": "28e6a3f29f907c45886c23c7b60ea2f29ecbd760a324e6cd5c16972f2097c4ee"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_hu_v2_all.py",
+  "bytes": 1586,
+  "sha256": "7c8fe0314be27f2e73970e5c46c098d8849bbed4cb24c09803e0deee0cc978f6"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_hu_v3_all.py",
+  "bytes": 1451,
+  "sha256": "fa878c4e18c6bd8cff12322f09ceca9246c5b93c216f3ea3a0861db5de7299da"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_vendor_hu.py",
+  "bytes": 4022,
+  "sha256": "e1910c2508012cda734b9b53d5b406f6f5d092422385a635cf6f19fa50f589e1"
+ },
+ {
+  "path": "scripts/stage3/run_stage3_setup_gates_hu.py",
+  "bytes": 3999,
+  "sha256": "39eee3ba13080718a9931ec6c6065efb1cc29629b450004e7ba9a06a5a5f6d09"
+ },
+ {
+  "path": "scripts/stage3/run_stage3_v01_doc_gates_hu.py",
+  "bytes": 4678,
+  "sha256": "8451dd9e4d308cb5e9604d0ed5b458fd4884ac4a7ec785d524bd366859952f5d"
+ },
+ {
+  "path": "scripts/stage3/run_stage3_v02_doc_gates_hu.py",
+  "bytes": 4185,
+  "sha256": "c3a9db51b3b81d394b1fc2f6220b68fad33ae1514d8a438d6f8d57b3cdbbcce7"
+ },
+ {
+  "path": "scripts/stage3/run_stage3_v03_doc_gates_hu.py",
+  "bytes": 4439,
+  "sha256": "35b612a1df80d0623d17e0def2609c1c3d76146a17b2fe730b39e9f0affadf5b"
+ },
+ {
+  "path": "scripts/stage3/run_stage3_v04_doc_gates_hu.py",
+  "bytes": 4752,
+  "sha256": "b0056cab35b4edf1592539849928f0313c7168650233bd1bd410f86978ce188d"
+ },
+ {
+  "path": "scripts/stage3/run_stage3_v05_doc_gates_hu.py",
+  "bytes": 4857,
+  "sha256": "4508dcca9fbe4cf3b8fda790f1ee79d41b7c8ae89be49c6c6c91ee29b22d4e4c"
+ },
+ {
+  "path": "scripts/stage3/show_results.py",
+  "bytes": 1036,
+  "sha256": "973ce1c585d70c4610941e5d6fc6353fa475c5a88b4c404d200b152ec72e5c80"
+ },
+ {
+  "path": "scripts/stage3/show_results2.py",
+  "bytes": 1200,
+  "sha256": "6ff98f1a23d28c0a8c30755d97ca58b67786a02617bd9a387ad5f580d11cb91d"
+ },
+ {
+  "path": "scripts/stage3/show_results3.py",
+  "bytes": 959,
+  "sha256": "a6d2a44756013288c2c9b013843d50dd7a325df90ebdafc8c516bf5b873e7f1f"
+ },
+ {
+  "path": "scripts/stage3/snapshot_locks.py",
+  "bytes": 1406,
+  "sha256": "9c7970cb3d39332b829f8c1c7ff9a2f1c6dfcf5ec93adfbbae2f9182c16009c3"
+ },
+ {
+  "path": "scripts/stage3/verify_stage3_setup_hu.py",
+  "bytes": 7724,
+  "sha256": "33a306e6468bd5545554ee7995a1b1a3b520f890017d84e8bab47030fe0ed933"
+ },
+ {
+  "path": "scripts/stage3/write_proof_gates_and_progress_v05.py",
+  "bytes": 7471,
+  "sha256": "8b60d2abf98cc02b0e17494cd04b94040b328c5eda8f928bad34a7f362b26ca6"
+ },
+ {
+  "path": "scripts/stage3/write_selfcite_verification.py",
+  "bytes": 1027,
+  "sha256": "4439acef5b246538121d454ab3b120ec659fc4fe9150a89839c4205d5932d648"
+ },
+ {
+  "path": "scripts/stage3/write_steps.py",
+  "bytes": 479,
+  "sha256": "261f7e40cebf2a6aa76780ce57a221022dab982067b5190237458efc47ac4919"
+ }
+]

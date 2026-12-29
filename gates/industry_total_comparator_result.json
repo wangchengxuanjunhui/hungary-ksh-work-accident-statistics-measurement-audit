@@ -1,0 +1,1987 @@
+{
+  "generated_at": "2026-12-29",
+  "task": "round-027 Hungary like-for-like industry comparison vs Eurostat total (Gate B v2 P1-1 fix)",
+  "source_files": {
+    "eurostat_hsw_n2_01": "2370da055cc353782a2c8c6bcbeb1efe040d78fac6e7c0c9969fd5b92e539ed0",
+    "eurostat_hsw_n2_02": "37c970552faebfca17c7cd40eb887c5cbbcbad15943995aac20c1310307d42c7",
+    "eurostat_hsw_n2_04": "b05ac508cb8884c14f8461ec397b509b2eff251a2390f4f9c3e2676778b210e4",
+    "annual_ege0043_sector_long": "21e9ab30695fd94e66f235a7f8406871c924de4b77331d330253d5d8ea9de1df"
+  },
+  "checks": [
+    {
+      "name": "n4_total_equals_n1_plus_n2_all_industries_17y",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "n2_fatal_equals_n4_FAT_all_industries_17y",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "mismatch_all19_negative_2012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_all19_negative_2013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_all19_negative_2016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_all19_negative_2017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_all19_negative_2020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_all19_negative_2021",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_all19_negative_2022",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_all19_negative_2023",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_all19_negative_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "match_zero_2011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "match_zero_2014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "match_zero_2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "match_zero_2018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "match_zero_2019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "y2010_14_negative_median_-0.23",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatch_medians_expected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "match_medians_0",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "n_checks": 19,
+  "n_failed": 0,
+  "all_pass": true,
+  "by_year": {
+    "2010": {
+      "n": 19,
+      "nonzero": 14,
+      "pos": 0,
+      "neg": 14,
+      "median_pct": -0.23,
+      "min_pct": -2.44,
+      "max_pct": 0.0,
+      "industries": {
+        "A": {
+          "ege0043": 803,
+          "eurostat_total": 815,
+          "diff": -12,
+          "pct": -1.47
+        },
+        "B": {
+          "ege0043": 80,
+          "eurostat_total": 80,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "C": {
+          "ege0043": 6921,
+          "eurostat_total": 6937,
+          "diff": -16,
+          "pct": -0.23
+        },
+        "D": {
+          "ege0043": 219,
+          "eurostat_total": 220,
+          "diff": -1,
+          "pct": -0.45
+        },
+        "E": {
+          "ege0043": 622,
+          "eurostat_total": 623,
+          "diff": -1,
+          "pct": -0.16
+        },
+        "F": {
+          "ege0043": 1040,
+          "eurostat_total": 1066,
+          "diff": -26,
+          "pct": -2.44
+        },
+        "G": {
+          "ege0043": 2549,
+          "eurostat_total": 2555,
+          "diff": -6,
+          "pct": -0.23
+        },
+        "H": {
+          "ege0043": 2475,
+          "eurostat_total": 2494,
+          "diff": -19,
+          "pct": -0.76
+        },
+        "I": {
+          "ege0043": 518,
+          "eurostat_total": 519,
+          "diff": -1,
+          "pct": -0.19
+        },
+        "J": {
+          "ege0043": 130,
+          "eurostat_total": 131,
+          "diff": -1,
+          "pct": -0.76
+        },
+        "K": {
+          "ege0043": 148,
+          "eurostat_total": 148,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "L": {
+          "ege0043": 118,
+          "eurostat_total": 118,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "M": {
+          "ege0043": 209,
+          "eurostat_total": 210,
+          "diff": -1,
+          "pct": -0.48
+        },
+        "N": {
+          "ege0043": 574,
+          "eurostat_total": 579,
+          "diff": -5,
+          "pct": -0.86
+        },
+        "O": {
+          "ege0043": 911,
+          "eurostat_total": 913,
+          "diff": -2,
+          "pct": -0.22
+        },
+        "P": {
+          "ege0043": 997,
+          "eurostat_total": 997,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "Q": {
+          "ege0043": 1330,
+          "eurostat_total": 1332,
+          "diff": -2,
+          "pct": -0.15
+        },
+        "R": {
+          "ege0043": 175,
+          "eurostat_total": 175,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "S": {
+          "ege0043": 170,
+          "eurostat_total": 173,
+          "diff": -3,
+          "pct": -1.73
+        }
+      }
+    },
+    "2011": {
+      "n": 19,
+      "nonzero": 0,
+      "pos": 0,
+      "neg": 0,
+      "median_pct": 0.0,
+      "min_pct": 0.0,
+      "max_pct": 0.0,
+      "industries": {
+        "A": {
+          "ege0043": 658,
+          "eurostat_total": 658,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "B": {
+          "ege0043": 62,
+          "eurostat_total": 62,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "C": {
+          "ege0043": 6249,
+          "eurostat_total": 6249,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "D": {
+          "ege0043": 176,
+          "eurostat_total": 176,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "E": {
+          "ege0043": 480,
+          "eurostat_total": 480,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "F": {
+          "ege0043": 870,
+          "eurostat_total": 870,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "G": {
+          "ege0043": 2284,
+          "eurostat_total": 2284,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "H": {
+          "ege0043": 2096,
+          "eurostat_total": 2096,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "I": {
+          "ege0043": 437,
+          "eurostat_total": 437,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "J": {
+          "ege0043": 86,
+          "eurostat_total": 86,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "K": {
+          "ege0043": 132,
+          "eurostat_total": 132,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "L": {
+          "ege0043": 104,
+          "eurostat_total": 104,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "M": {
+          "ege0043": 187,
+          "eurostat_total": 187,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "N": {
+          "ege0043": 593,
+          "eurostat_total": 593,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "O": {
+          "ege0043": 641,
+          "eurostat_total": 641,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "P": {
+          "ege0043": 883,
+          "eurostat_total": 883,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "Q": {
+          "ege0043": 1143,
+          "eurostat_total": 1143,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "R": {
+          "ege0043": 145,
+          "eurostat_total": 145,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "S": {
+          "ege0043": 157,
+          "eurostat_total": 157,
+          "diff": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "2012": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -16.65,
+      "min_pct": -16.89,
+      "max_pct": -16.0,
+      "industries": {
+        "A": {
+          "ege0043": 745,
+          "eurostat_total": 891,
+          "diff": -146,
+          "pct": -16.39
+        },
+        "B": {
+          "ege0043": 42,
+          "eurostat_total": 50,
+          "diff": -8,
+          "pct": -16.0
+        },
+        "C": {
+          "ege0043": 5994,
+          "eurostat_total": 7191,
+          "diff": -1197,
+          "pct": -16.65
+        },
+        "D": {
+          "ege0043": 180,
+          "eurostat_total": 216,
+          "diff": -36,
+          "pct": -16.67
+        },
+        "E": {
+          "ege0043": 530,
+          "eurostat_total": 636,
+          "diff": -106,
+          "pct": -16.67
+        },
+        "F": {
+          "ege0043": 825,
+          "eurostat_total": 986,
+          "diff": -161,
+          "pct": -16.33
+        },
+        "G": {
+          "ege0043": 2182,
+          "eurostat_total": 2617,
+          "diff": -435,
+          "pct": -16.62
+        },
+        "H": {
+          "ege0043": 2118,
+          "eurostat_total": 2540,
+          "diff": -422,
+          "pct": -16.61
+        },
+        "I": {
+          "ege0043": 440,
+          "eurostat_total": 528,
+          "diff": -88,
+          "pct": -16.67
+        },
+        "J": {
+          "ege0043": 115,
+          "eurostat_total": 138,
+          "diff": -23,
+          "pct": -16.67
+        },
+        "K": {
+          "ege0043": 95,
+          "eurostat_total": 114,
+          "diff": -19,
+          "pct": -16.67
+        },
+        "L": {
+          "ege0043": 123,
+          "eurostat_total": 148,
+          "diff": -25,
+          "pct": -16.89
+        },
+        "M": {
+          "ege0043": 142,
+          "eurostat_total": 170,
+          "diff": -28,
+          "pct": -16.47
+        },
+        "N": {
+          "ege0043": 502,
+          "eurostat_total": 602,
+          "diff": -100,
+          "pct": -16.61
+        },
+        "O": {
+          "ege0043": 910,
+          "eurostat_total": 1091,
+          "diff": -181,
+          "pct": -16.59
+        },
+        "P": {
+          "ege0043": 781,
+          "eurostat_total": 937,
+          "diff": -156,
+          "pct": -16.65
+        },
+        "Q": {
+          "ege0043": 1136,
+          "eurostat_total": 1363,
+          "diff": -227,
+          "pct": -16.65
+        },
+        "R": {
+          "ege0043": 143,
+          "eurostat_total": 172,
+          "diff": -29,
+          "pct": -16.86
+        },
+        "S": {
+          "ege0043": 126,
+          "eurostat_total": 151,
+          "diff": -25,
+          "pct": -16.56
+        }
+      }
+    },
+    "2013": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -9.07,
+      "min_pct": -9.35,
+      "max_pct": -8.82,
+      "industries": {
+        "A": {
+          "ege0043": 634,
+          "eurostat_total": 697,
+          "diff": -63,
+          "pct": -9.04
+        },
+        "B": {
+          "ege0043": 108,
+          "eurostat_total": 119,
+          "diff": -11,
+          "pct": -9.24
+        },
+        "C": {
+          "ege0043": 6246,
+          "eurostat_total": 6870,
+          "diff": -624,
+          "pct": -9.08
+        },
+        "D": {
+          "ege0043": 79,
+          "eurostat_total": 87,
+          "diff": -8,
+          "pct": -9.2
+        },
+        "E": {
+          "ege0043": 533,
+          "eurostat_total": 586,
+          "diff": -53,
+          "pct": -9.04
+        },
+        "F": {
+          "ege0043": 741,
+          "eurostat_total": 813,
+          "diff": -72,
+          "pct": -8.86
+        },
+        "G": {
+          "ege0043": 2075,
+          "eurostat_total": 2282,
+          "diff": -207,
+          "pct": -9.07
+        },
+        "H": {
+          "ege0043": 2204,
+          "eurostat_total": 2424,
+          "diff": -220,
+          "pct": -9.08
+        },
+        "I": {
+          "ege0043": 487,
+          "eurostat_total": 536,
+          "diff": -49,
+          "pct": -9.14
+        },
+        "J": {
+          "ege0043": 92,
+          "eurostat_total": 101,
+          "diff": -9,
+          "pct": -8.91
+        },
+        "K": {
+          "ege0043": 101,
+          "eurostat_total": 111,
+          "diff": -10,
+          "pct": -9.01
+        },
+        "L": {
+          "ege0043": 97,
+          "eurostat_total": 107,
+          "diff": -10,
+          "pct": -9.35
+        },
+        "M": {
+          "ege0043": 129,
+          "eurostat_total": 142,
+          "diff": -13,
+          "pct": -9.15
+        },
+        "N": {
+          "ege0043": 633,
+          "eurostat_total": 696,
+          "diff": -63,
+          "pct": -9.05
+        },
+        "O": {
+          "ege0043": 953,
+          "eurostat_total": 1048,
+          "diff": -95,
+          "pct": -9.06
+        },
+        "P": {
+          "ege0043": 652,
+          "eurostat_total": 717,
+          "diff": -65,
+          "pct": -9.07
+        },
+        "Q": {
+          "ege0043": 1160,
+          "eurostat_total": 1276,
+          "diff": -116,
+          "pct": -9.09
+        },
+        "R": {
+          "ege0043": 188,
+          "eurostat_total": 207,
+          "diff": -19,
+          "pct": -9.18
+        },
+        "S": {
+          "ege0043": 124,
+          "eurostat_total": 136,
+          "diff": -12,
+          "pct": -8.82
+        }
+      }
+    },
+    "2014": {
+      "n": 19,
+      "nonzero": 0,
+      "pos": 0,
+      "neg": 0,
+      "median_pct": 0.0,
+      "min_pct": 0.0,
+      "max_pct": 0.0,
+      "industries": {
+        "A": {
+          "ege0043": 757,
+          "eurostat_total": 757,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "B": {
+          "ege0043": 95,
+          "eurostat_total": 95,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "C": {
+          "ege0043": 7026,
+          "eurostat_total": 7026,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "D": {
+          "ege0043": 92,
+          "eurostat_total": 92,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "E": {
+          "ege0043": 638,
+          "eurostat_total": 638,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "F": {
+          "ege0043": 784,
+          "eurostat_total": 784,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "G": {
+          "ege0043": 2239,
+          "eurostat_total": 2239,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "H": {
+          "ege0043": 2640,
+          "eurostat_total": 2640,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "I": {
+          "ege0043": 593,
+          "eurostat_total": 593,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "J": {
+          "ege0043": 105,
+          "eurostat_total": 105,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "K": {
+          "ege0043": 99,
+          "eurostat_total": 99,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "L": {
+          "ege0043": 83,
+          "eurostat_total": 83,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "M": {
+          "ege0043": 145,
+          "eurostat_total": 145,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "N": {
+          "ege0043": 791,
+          "eurostat_total": 791,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "O": {
+          "ege0043": 1060,
+          "eurostat_total": 1060,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "P": {
+          "ege0043": 760,
+          "eurostat_total": 760,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "Q": {
+          "ege0043": 1337,
+          "eurostat_total": 1337,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "R": {
+          "ege0043": 184,
+          "eurostat_total": 184,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "S": {
+          "ege0043": 142,
+          "eurostat_total": 142,
+          "diff": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "2015": {
+      "n": 19,
+      "nonzero": 0,
+      "pos": 0,
+      "neg": 0,
+      "median_pct": 0.0,
+      "min_pct": 0.0,
+      "max_pct": 0.0,
+      "industries": {
+        "A": {
+          "ege0043": 762,
+          "eurostat_total": 762,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "B": {
+          "ege0043": 44,
+          "eurostat_total": 44,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "C": {
+          "ege0043": 7768,
+          "eurostat_total": 7768,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "D": {
+          "ege0043": 84,
+          "eurostat_total": 84,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "E": {
+          "ege0043": 774,
+          "eurostat_total": 774,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "F": {
+          "ege0043": 800,
+          "eurostat_total": 800,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "G": {
+          "ege0043": 2402,
+          "eurostat_total": 2402,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "H": {
+          "ege0043": 2718,
+          "eurostat_total": 2718,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "I": {
+          "ege0043": 628,
+          "eurostat_total": 628,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "J": {
+          "ege0043": 83,
+          "eurostat_total": 83,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "K": {
+          "ege0043": 97,
+          "eurostat_total": 97,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "L": {
+          "ege0043": 111,
+          "eurostat_total": 111,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "M": {
+          "ege0043": 149,
+          "eurostat_total": 149,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "N": {
+          "ege0043": 718,
+          "eurostat_total": 718,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "O": {
+          "ege0043": 1207,
+          "eurostat_total": 1207,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "P": {
+          "ege0043": 812,
+          "eurostat_total": 812,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "Q": {
+          "ege0043": 1429,
+          "eurostat_total": 1429,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "R": {
+          "ege0043": 209,
+          "eurostat_total": 209,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "S": {
+          "ege0043": 131,
+          "eurostat_total": 131,
+          "diff": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "2016": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -16.66,
+      "min_pct": -16.85,
+      "max_pct": -16.33,
+      "industries": {
+        "A": {
+          "ege0043": 835,
+          "eurostat_total": 998,
+          "diff": -163,
+          "pct": -16.33
+        },
+        "B": {
+          "ege0043": 5,
+          "eurostat_total": 6,
+          "diff": -1,
+          "pct": -16.67
+        },
+        "C": {
+          "ege0043": 8618,
+          "eurostat_total": 10339,
+          "diff": -1721,
+          "pct": -16.65
+        },
+        "D": {
+          "ege0043": 104,
+          "eurostat_total": 125,
+          "diff": -21,
+          "pct": -16.8
+        },
+        "E": {
+          "ege0043": 929,
+          "eurostat_total": 1114,
+          "diff": -185,
+          "pct": -16.61
+        },
+        "F": {
+          "ege0043": 776,
+          "eurostat_total": 928,
+          "diff": -152,
+          "pct": -16.38
+        },
+        "G": {
+          "ege0043": 2626,
+          "eurostat_total": 3151,
+          "diff": -525,
+          "pct": -16.66
+        },
+        "H": {
+          "ege0043": 2923,
+          "eurostat_total": 3505,
+          "diff": -582,
+          "pct": -16.6
+        },
+        "I": {
+          "ege0043": 665,
+          "eurostat_total": 798,
+          "diff": -133,
+          "pct": -16.67
+        },
+        "J": {
+          "ege0043": 116,
+          "eurostat_total": 139,
+          "diff": -23,
+          "pct": -16.55
+        },
+        "K": {
+          "ege0043": 114,
+          "eurostat_total": 137,
+          "diff": -23,
+          "pct": -16.79
+        },
+        "L": {
+          "ege0043": 114,
+          "eurostat_total": 137,
+          "diff": -23,
+          "pct": -16.79
+        },
+        "M": {
+          "ege0043": 165,
+          "eurostat_total": 198,
+          "diff": -33,
+          "pct": -16.67
+        },
+        "N": {
+          "ege0043": 781,
+          "eurostat_total": 936,
+          "diff": -155,
+          "pct": -16.56
+        },
+        "O": {
+          "ege0043": 1348,
+          "eurostat_total": 1616,
+          "diff": -268,
+          "pct": -16.58
+        },
+        "P": {
+          "ege0043": 900,
+          "eurostat_total": 1080,
+          "diff": -180,
+          "pct": -16.67
+        },
+        "Q": {
+          "ege0043": 1563,
+          "eurostat_total": 1875,
+          "diff": -312,
+          "pct": -16.64
+        },
+        "R": {
+          "ege0043": 215,
+          "eurostat_total": 258,
+          "diff": -43,
+          "pct": -16.67
+        },
+        "S": {
+          "ege0043": 148,
+          "eurostat_total": 178,
+          "diff": -30,
+          "pct": -16.85
+        }
+      }
+    },
+    "2017": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -9.05,
+      "min_pct": -16.67,
+      "max_pct": -8.82,
+      "industries": {
+        "A": {
+          "ege0043": 649,
+          "eurostat_total": 713,
+          "diff": -64,
+          "pct": -8.98
+        },
+        "B": {
+          "ege0043": 5,
+          "eurostat_total": 6,
+          "diff": -1,
+          "pct": -16.67
+        },
+        "C": {
+          "ege0043": 8980,
+          "eurostat_total": 9877,
+          "diff": -897,
+          "pct": -9.08
+        },
+        "D": {
+          "ege0043": 124,
+          "eurostat_total": 136,
+          "diff": -12,
+          "pct": -8.82
+        },
+        "E": {
+          "ege0043": 970,
+          "eurostat_total": 1067,
+          "diff": -97,
+          "pct": -9.09
+        },
+        "F": {
+          "ege0043": 813,
+          "eurostat_total": 892,
+          "diff": -79,
+          "pct": -8.86
+        },
+        "G": {
+          "ege0043": 2502,
+          "eurostat_total": 2752,
+          "diff": -250,
+          "pct": -9.08
+        },
+        "H": {
+          "ege0043": 3127,
+          "eurostat_total": 3438,
+          "diff": -311,
+          "pct": -9.05
+        },
+        "I": {
+          "ege0043": 634,
+          "eurostat_total": 697,
+          "diff": -63,
+          "pct": -9.04
+        },
+        "J": {
+          "ege0043": 103,
+          "eurostat_total": 113,
+          "diff": -10,
+          "pct": -8.85
+        },
+        "K": {
+          "ege0043": 110,
+          "eurostat_total": 121,
+          "diff": -11,
+          "pct": -9.09
+        },
+        "L": {
+          "ege0043": 111,
+          "eurostat_total": 122,
+          "diff": -11,
+          "pct": -9.02
+        },
+        "M": {
+          "ege0043": 160,
+          "eurostat_total": 176,
+          "diff": -16,
+          "pct": -9.09
+        },
+        "N": {
+          "ege0043": 755,
+          "eurostat_total": 830,
+          "diff": -75,
+          "pct": -9.04
+        },
+        "O": {
+          "ege0043": 1243,
+          "eurostat_total": 1367,
+          "diff": -124,
+          "pct": -9.07
+        },
+        "P": {
+          "ege0043": 961,
+          "eurostat_total": 1057,
+          "diff": -96,
+          "pct": -9.08
+        },
+        "Q": {
+          "ege0043": 1599,
+          "eurostat_total": 1759,
+          "diff": -160,
+          "pct": -9.1
+        },
+        "R": {
+          "ege0043": 222,
+          "eurostat_total": 244,
+          "diff": -22,
+          "pct": -9.02
+        },
+        "S": {
+          "ege0043": 163,
+          "eurostat_total": 179,
+          "diff": -16,
+          "pct": -8.94
+        }
+      }
+    },
+    "2018": {
+      "n": 19,
+      "nonzero": 0,
+      "pos": 0,
+      "neg": 0,
+      "median_pct": 0.0,
+      "min_pct": 0.0,
+      "max_pct": 0.0,
+      "industries": {
+        "A": {
+          "ege0043": 620,
+          "eurostat_total": 620,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "B": {
+          "ege0043": 8,
+          "eurostat_total": 8,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "C": {
+          "ege0043": 9230,
+          "eurostat_total": 9230,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "D": {
+          "ege0043": 94,
+          "eurostat_total": 94,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "E": {
+          "ege0043": 1013,
+          "eurostat_total": 1013,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "F": {
+          "ege0043": 905,
+          "eurostat_total": 905,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "G": {
+          "ege0043": 2713,
+          "eurostat_total": 2713,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "H": {
+          "ege0043": 3178,
+          "eurostat_total": 3178,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "I": {
+          "ege0043": 676,
+          "eurostat_total": 676,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "J": {
+          "ege0043": 125,
+          "eurostat_total": 125,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "K": {
+          "ege0043": 82,
+          "eurostat_total": 82,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "L": {
+          "ege0043": 124,
+          "eurostat_total": 124,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "M": {
+          "ege0043": 170,
+          "eurostat_total": 170,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "N": {
+          "ege0043": 721,
+          "eurostat_total": 721,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "O": {
+          "ege0043": 999,
+          "eurostat_total": 999,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "P": {
+          "ege0043": 929,
+          "eurostat_total": 929,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "Q": {
+          "ege0043": 1601,
+          "eurostat_total": 1601,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "R": {
+          "ege0043": 229,
+          "eurostat_total": 229,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "S": {
+          "ege0043": 172,
+          "eurostat_total": 172,
+          "diff": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "2019": {
+      "n": 19,
+      "nonzero": 0,
+      "pos": 0,
+      "neg": 0,
+      "median_pct": 0.0,
+      "min_pct": 0.0,
+      "max_pct": 0.0,
+      "industries": {
+        "A": {
+          "ege0043": 673,
+          "eurostat_total": 673,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "B": {
+          "ege0043": 12,
+          "eurostat_total": 12,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "C": {
+          "ege0043": 9096,
+          "eurostat_total": 9096,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "D": {
+          "ege0043": 100,
+          "eurostat_total": 100,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "E": {
+          "ege0043": 1075,
+          "eurostat_total": 1075,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "F": {
+          "ege0043": 1011,
+          "eurostat_total": 1011,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "G": {
+          "ege0043": 2749,
+          "eurostat_total": 2749,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "H": {
+          "ege0043": 3161,
+          "eurostat_total": 3161,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "I": {
+          "ege0043": 763,
+          "eurostat_total": 763,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "J": {
+          "ege0043": 160,
+          "eurostat_total": 160,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "K": {
+          "ege0043": 70,
+          "eurostat_total": 70,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "L": {
+          "ege0043": 99,
+          "eurostat_total": 99,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "M": {
+          "ege0043": 192,
+          "eurostat_total": 192,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "N": {
+          "ege0043": 736,
+          "eurostat_total": 736,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "O": {
+          "ege0043": 925,
+          "eurostat_total": 925,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "P": {
+          "ege0043": 961,
+          "eurostat_total": 961,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "Q": {
+          "ege0043": 1700,
+          "eurostat_total": 1700,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "R": {
+          "ege0043": 223,
+          "eurostat_total": 223,
+          "diff": 0,
+          "pct": 0.0
+        },
+        "S": {
+          "ege0043": 178,
+          "eurostat_total": 178,
+          "diff": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "2020": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -16.67,
+      "min_pct": -16.91,
+      "max_pct": -16.22,
+      "industries": {
+        "A": {
+          "ege0043": 613,
+          "eurostat_total": 734,
+          "diff": -121,
+          "pct": -16.49
+        },
+        "B": {
+          "ege0043": 10,
+          "eurostat_total": 12,
+          "diff": -2,
+          "pct": -16.67
+        },
+        "C": {
+          "ege0043": 7689,
+          "eurostat_total": 9226,
+          "diff": -1537,
+          "pct": -16.66
+        },
+        "D": {
+          "ege0043": 85,
+          "eurostat_total": 102,
+          "diff": -17,
+          "pct": -16.67
+        },
+        "E": {
+          "ege0043": 903,
+          "eurostat_total": 1083,
+          "diff": -180,
+          "pct": -16.62
+        },
+        "F": {
+          "ege0043": 983,
+          "eurostat_total": 1174,
+          "diff": -191,
+          "pct": -16.27
+        },
+        "G": {
+          "ege0043": 2145,
+          "eurostat_total": 2574,
+          "diff": -429,
+          "pct": -16.67
+        },
+        "H": {
+          "ege0043": 2958,
+          "eurostat_total": 3548,
+          "diff": -590,
+          "pct": -16.63
+        },
+        "I": {
+          "ege0043": 459,
+          "eurostat_total": 551,
+          "diff": -92,
+          "pct": -16.7
+        },
+        "J": {
+          "ege0043": 105,
+          "eurostat_total": 126,
+          "diff": -21,
+          "pct": -16.67
+        },
+        "K": {
+          "ege0043": 62,
+          "eurostat_total": 74,
+          "diff": -12,
+          "pct": -16.22
+        },
+        "L": {
+          "ege0043": 113,
+          "eurostat_total": 136,
+          "diff": -23,
+          "pct": -16.91
+        },
+        "M": {
+          "ege0043": 123,
+          "eurostat_total": 148,
+          "diff": -25,
+          "pct": -16.89
+        },
+        "N": {
+          "ege0043": 666,
+          "eurostat_total": 798,
+          "diff": -132,
+          "pct": -16.54
+        },
+        "O": {
+          "ege0043": 778,
+          "eurostat_total": 933,
+          "diff": -155,
+          "pct": -16.61
+        },
+        "P": {
+          "ege0043": 698,
+          "eurostat_total": 838,
+          "diff": -140,
+          "pct": -16.71
+        },
+        "Q": {
+          "ege0043": 1531,
+          "eurostat_total": 1837,
+          "diff": -306,
+          "pct": -16.66
+        },
+        "R": {
+          "ege0043": 194,
+          "eurostat_total": 233,
+          "diff": -39,
+          "pct": -16.74
+        },
+        "S": {
+          "ege0043": 124,
+          "eurostat_total": 149,
+          "diff": -25,
+          "pct": -16.78
+        }
+      }
+    },
+    "2021": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -9.06,
+      "min_pct": -11.11,
+      "max_pct": -8.62,
+      "industries": {
+        "A": {
+          "ege0043": 602,
+          "eurostat_total": 662,
+          "diff": -60,
+          "pct": -9.06
+        },
+        "B": {
+          "ege0043": 8,
+          "eurostat_total": 9,
+          "diff": -1,
+          "pct": -11.11
+        },
+        "C": {
+          "ege0043": 8113,
+          "eurostat_total": 8923,
+          "diff": -810,
+          "pct": -9.08
+        },
+        "D": {
+          "ege0043": 92,
+          "eurostat_total": 101,
+          "diff": -9,
+          "pct": -8.91
+        },
+        "E": {
+          "ege0043": 952,
+          "eurostat_total": 1047,
+          "diff": -95,
+          "pct": -9.07
+        },
+        "F": {
+          "ege0043": 1051,
+          "eurostat_total": 1153,
+          "diff": -102,
+          "pct": -8.85
+        },
+        "G": {
+          "ege0043": 2485,
+          "eurostat_total": 2733,
+          "diff": -248,
+          "pct": -9.07
+        },
+        "H": {
+          "ege0043": 3031,
+          "eurostat_total": 3332,
+          "diff": -301,
+          "pct": -9.03
+        },
+        "I": {
+          "ege0043": 540,
+          "eurostat_total": 594,
+          "diff": -54,
+          "pct": -9.09
+        },
+        "J": {
+          "ege0043": 117,
+          "eurostat_total": 129,
+          "diff": -12,
+          "pct": -9.3
+        },
+        "K": {
+          "ege0043": 53,
+          "eurostat_total": 58,
+          "diff": -5,
+          "pct": -8.62
+        },
+        "L": {
+          "ege0043": 141,
+          "eurostat_total": 155,
+          "diff": -14,
+          "pct": -9.03
+        },
+        "M": {
+          "ege0043": 121,
+          "eurostat_total": 133,
+          "diff": -12,
+          "pct": -9.02
+        },
+        "N": {
+          "ege0043": 659,
+          "eurostat_total": 724,
+          "diff": -65,
+          "pct": -8.98
+        },
+        "O": {
+          "ege0043": 767,
+          "eurostat_total": 844,
+          "diff": -77,
+          "pct": -9.12
+        },
+        "P": {
+          "ege0043": 764,
+          "eurostat_total": 840,
+          "diff": -76,
+          "pct": -9.05
+        },
+        "Q": {
+          "ege0043": 1614,
+          "eurostat_total": 1775,
+          "diff": -161,
+          "pct": -9.07
+        },
+        "R": {
+          "ege0043": 203,
+          "eurostat_total": 223,
+          "diff": -20,
+          "pct": -8.97
+        },
+        "S": {
+          "ege0043": 149,
+          "eurostat_total": 164,
+          "diff": -15,
+          "pct": -9.15
+        }
+      }
+    },
+    "2022": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -16.61,
+      "min_pct": -20.0,
+      "max_pct": -16.09,
+      "industries": {
+        "A": {
+          "ege0043": 566,
+          "eurostat_total": 677,
+          "diff": -111,
+          "pct": -16.4
+        },
+        "B": {
+          "ege0043": 8,
+          "eurostat_total": 10,
+          "diff": -2,
+          "pct": -20.0
+        },
+        "C": {
+          "ege0043": 7873,
+          "eurostat_total": 9446,
+          "diff": -1573,
+          "pct": -16.65
+        },
+        "D": {
+          "ege0043": 87,
+          "eurostat_total": 104,
+          "diff": -17,
+          "pct": -16.35
+        },
+        "E": {
+          "ege0043": 902,
+          "eurostat_total": 1082,
+          "diff": -180,
+          "pct": -16.64
+        },
+        "F": {
+          "ege0043": 1007,
+          "eurostat_total": 1204,
+          "diff": -197,
+          "pct": -16.36
+        },
+        "G": {
+          "ege0043": 2496,
+          "eurostat_total": 2994,
+          "diff": -498,
+          "pct": -16.63
+        },
+        "H": {
+          "ege0043": 2941,
+          "eurostat_total": 3527,
+          "diff": -586,
+          "pct": -16.61
+        },
+        "I": {
+          "ege0043": 648,
+          "eurostat_total": 777,
+          "diff": -129,
+          "pct": -16.6
+        },
+        "J": {
+          "ege0043": 130,
+          "eurostat_total": 156,
+          "diff": -26,
+          "pct": -16.67
+        },
+        "K": {
+          "ege0043": 56,
+          "eurostat_total": 67,
+          "diff": -11,
+          "pct": -16.42
+        },
+        "L": {
+          "ege0043": 114,
+          "eurostat_total": 137,
+          "diff": -23,
+          "pct": -16.79
+        },
+        "M": {
+          "ege0043": 108,
+          "eurostat_total": 129,
+          "diff": -21,
+          "pct": -16.28
+        },
+        "N": {
+          "ege0043": 709,
+          "eurostat_total": 850,
+          "diff": -141,
+          "pct": -16.59
+        },
+        "O": {
+          "ege0043": 792,
+          "eurostat_total": 950,
+          "diff": -158,
+          "pct": -16.63
+        },
+        "P": {
+          "ege0043": 891,
+          "eurostat_total": 1069,
+          "diff": -178,
+          "pct": -16.65
+        },
+        "Q": {
+          "ege0043": 1426,
+          "eurostat_total": 1711,
+          "diff": -285,
+          "pct": -16.66
+        },
+        "R": {
+          "ege0043": 197,
+          "eurostat_total": 236,
+          "diff": -39,
+          "pct": -16.53
+        },
+        "S": {
+          "ege0043": 193,
+          "eurostat_total": 230,
+          "diff": -37,
+          "pct": -16.09
+        }
+      }
+    },
+    "2023": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -16.63,
+      "min_pct": -16.95,
+      "max_pct": -15.79,
+      "industries": {
+        "A": {
+          "ege0043": 600,
+          "eurostat_total": 718,
+          "diff": -118,
+          "pct": -16.43
+        },
+        "B": {
+          "ege0043": 16,
+          "eurostat_total": 19,
+          "diff": -3,
+          "pct": -15.79
+        },
+        "C": {
+          "ege0043": 7477,
+          "eurostat_total": 8971,
+          "diff": -1494,
+          "pct": -16.65
+        },
+        "D": {
+          "ege0043": 100,
+          "eurostat_total": 120,
+          "diff": -20,
+          "pct": -16.67
+        },
+        "E": {
+          "ege0043": 897,
+          "eurostat_total": 1075,
+          "diff": -178,
+          "pct": -16.56
+        },
+        "F": {
+          "ege0043": 942,
+          "eurostat_total": 1127,
+          "diff": -185,
+          "pct": -16.42
+        },
+        "G": {
+          "ege0043": 2370,
+          "eurostat_total": 2843,
+          "diff": -473,
+          "pct": -16.64
+        },
+        "H": {
+          "ege0043": 2941,
+          "eurostat_total": 3527,
+          "diff": -586,
+          "pct": -16.61
+        },
+        "I": {
+          "ege0043": 693,
+          "eurostat_total": 832,
+          "diff": -139,
+          "pct": -16.71
+        },
+        "J": {
+          "ege0043": 106,
+          "eurostat_total": 127,
+          "diff": -21,
+          "pct": -16.54
+        },
+        "K": {
+          "ege0043": 64,
+          "eurostat_total": 77,
+          "diff": -13,
+          "pct": -16.88
+        },
+        "L": {
+          "ege0043": 98,
+          "eurostat_total": 118,
+          "diff": -20,
+          "pct": -16.95
+        },
+        "M": {
+          "ege0043": 137,
+          "eurostat_total": 164,
+          "diff": -27,
+          "pct": -16.46
+        },
+        "N": {
+          "ege0043": 717,
+          "eurostat_total": 860,
+          "diff": -143,
+          "pct": -16.63
+        },
+        "O": {
+          "ege0043": 776,
+          "eurostat_total": 931,
+          "diff": -155,
+          "pct": -16.65
+        },
+        "P": {
+          "ege0043": 835,
+          "eurostat_total": 1002,
+          "diff": -167,
+          "pct": -16.67
+        },
+        "Q": {
+          "ege0043": 1513,
+          "eurostat_total": 1816,
+          "diff": -303,
+          "pct": -16.69
+        },
+        "R": {
+          "ege0043": 216,
+          "eurostat_total": 259,
+          "diff": -43,
+          "pct": -16.6
+        },
+        "S": {
+          "ege0043": 191,
+          "eurostat_total": 229,
+          "diff": -38,
+          "pct": -16.59
+        }
+      }
+    },
+    "2024": {
+      "n": 19,
+      "nonzero": 19,
+      "pos": 0,
+      "neg": 19,
+      "median_pct": -23.03,
+      "min_pct": -23.23,
+      "max_pct": -22.22,
+      "industries": {
+        "A": {
+          "ege0043": 583,
+          "eurostat_total": 755,
+          "diff": -172,
+          "pct": -22.78
+        },
+        "B": {
+          "ege0043": 7,
+          "eurostat_total": 9,
+          "diff": -2,
+          "pct": -22.22
+        },
+        "C": {
+          "ege0043": 6945,
+          "eurostat_total": 9023,
+          "diff": -2078,
+          "pct": -23.03
+        },
+        "D": {
+          "ege0043": 76,
+          "eurostat_total": 99,
+          "diff": -23,
+          "pct": -23.23
+        },
+        "E": {
+          "ege0043": 910,
+          "eurostat_total": 1182,
+          "diff": -272,
+          "pct": -23.01
+        },
+        "F": {
+          "ege0043": 958,
+          "eurostat_total": 1239,
+          "diff": -281,
+          "pct": -22.68
+        },
+        "G": {
+          "ege0043": 2319,
+          "eurostat_total": 3014,
+          "diff": -695,
+          "pct": -23.06
+        },
+        "H": {
+          "ege0043": 2980,
+          "eurostat_total": 3871,
+          "diff": -891,
+          "pct": -23.02
+        },
+        "I": {
+          "ege0043": 704,
+          "eurostat_total": 915,
+          "diff": -211,
+          "pct": -23.06
+        },
+        "J": {
+          "ege0043": 100,
+          "eurostat_total": 130,
+          "diff": -30,
+          "pct": -23.08
+        },
+        "K": {
+          "ege0043": 50,
+          "eurostat_total": 65,
+          "diff": -15,
+          "pct": -23.08
+        },
+        "L": {
+          "ege0043": 117,
+          "eurostat_total": 152,
+          "diff": -35,
+          "pct": -23.03
+        },
+        "M": {
+          "ege0043": 160,
+          "eurostat_total": 208,
+          "diff": -48,
+          "pct": -23.08
+        },
+        "N": {
+          "ege0043": 782,
+          "eurostat_total": 1015,
+          "diff": -233,
+          "pct": -22.96
+        },
+        "O": {
+          "ege0043": 772,
+          "eurostat_total": 1003,
+          "diff": -231,
+          "pct": -23.03
+        },
+        "P": {
+          "ege0043": 782,
+          "eurostat_total": 1016,
+          "diff": -234,
+          "pct": -23.03
+        },
+        "Q": {
+          "ege0043": 1580,
+          "eurostat_total": 2054,
+          "diff": -474,
+          "pct": -23.08
+        },
+        "R": {
+          "ege0043": 212,
+          "eurostat_total": 275,
+          "diff": -63,
+          "pct": -22.91
+        },
+        "S": {
+          "ege0043": 187,
+          "eurostat_total": 243,
+          "diff": -56,
+          "pct": -23.05
+        }
+      }
+    }
+  }
+}

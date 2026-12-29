@@ -1,0 +1,221 @@
+{
+  "task": "round-027 Hungary Gate B v3 deterministic confirmation and v0.5 P2 fixes",
+  "generated_at": "2026-12-29",
+  "n_checks": 41,
+  "n_failed": 0,
+  "all_pass": true,
+  "failed": [],
+  "checks": [
+    {
+      "label": "v04_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v4_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v3_three_vendors_ok",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v3_p0_remains_no_deepseek",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "v3_p0_none_deepseek",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v3_p1_none_deepseek",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v3_p0_remains_no_glm",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "v3_p0_none_glm",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v3_p1_none_glm",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v3_p0_remains_no_seed",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "v3_p0_none_seed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v3_p1_none_seed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "all_36_implied_denominators_recompute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "label": "v4_1996_correct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "comparator_pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_medians_match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_ranges_match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_2010_14_negative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_match_zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "s24_all_23_display_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "s24_counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_table5_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_across_break",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_2008_2009_reason",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_esaw_differ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_ai_scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_r07_label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_strobe_1b",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_strobe_13c_14c",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_abstract_299_287",
+      "pass": true,
+      "detail": [
+        299,
+        287
+      ]
+    },
+    {
+      "label": "v05_lines_301",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_refs_16",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_selfcites_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_five_tables",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_three_figures",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_reconciliation_359",
+      "pass": true,
+      "detail": [
+        359,
+        0
+      ]
+    },
+    {
+      "label": "v05_doc_gates_all_pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v05_reduce_gate_all",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v4_refs_v05",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "af_refs_v05",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

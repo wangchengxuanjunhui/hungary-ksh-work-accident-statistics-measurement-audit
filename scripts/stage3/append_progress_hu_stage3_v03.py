@@ -1,0 +1,66 @@
+# -*- coding: utf-8 -*-
+"""Append the 2026-12-29 12:15 round entry (Hungary Gate B v1-v3 and v0.3-v0.5) to PROGRESS.md."""
+from pathlib import Path
+
+P = Path(r"C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\PROGRESS.md")
+LINE = (
+    "- 2026-12-29 12:15 ｜ 论文流水线轮次（自动事件）A 车道：11:12 本地复测 Springer Nature 六入口"
+    "（submission.springernature.com、submission.nature.com、link.springer.com/journal/10694、www.springernature.com、"
+    "bmcpublichealth.biomedcentral.com、jomtjournal.biomedcentral.com）均 HTTP 503（0.21 至 0.63 秒，外部故障未缓解，"
+    "未多路径空转、未重复推飞书、未投稿、未上锁），Frontiers 期刊页 HTTP 200（1.11 秒），ScholarOne bmjopen、oemed、"
+    "jpubh、sjweh 四入口均 HTTP 200（0.62 至 1.05 秒），存 portal_retest_stage3_v03_20261229.json（1,392 字节 "
+    "SHA-256 760dd0c1…）。按上一轮下一步完成 round-027 候选（匈牙利 KSH 工作事故统计 1990–2025 测量审计）阶段 3 "
+    "门 B v1 至 v3 对抗审稿与主稿 v0.3 至 v0.5 修订，门 B 通过：① 门 B v1：以 v0.2 与 STROBE v1 生成五份独立 prompt"
+    "（88,700 至 90,382 字符，身份串 0 命中），DeepSeek deepseek-v4-pro 292.0 秒 11,172 字符、Moonshot Kimi-K2.6 504.7 秒 "
+    "9,105 字符、智谱 GLM-5.3 721.1 秒 14,565 字符、inclusionAI Ling-flash-2.0 38.6 秒 6,157 字符、阿里巴巴 "
+    "Qwen3.6-35B-A3B 151.3 秒 6,175 字符，五家均 ok 与 stop，P0 全部 none 且 P0_REMAINS 全部 no，合计 20 条 P1 归并为 "
+    "A1 至 A15 并汇总 P2 为 A16，写入 `对抗自审_BMJOpen_v1.md`（writing_check 通过、gate_text FAIL 0 与 WARN 0、"
+    "writing-gate PASS，AI 率 48.2 low），机检 gateB_v1_fact_checks_hu.py 84 项 0 失败。裁决成立项含 1994 至 2008 "
+    "分母不称 LFS、ege0043 总数含致死口径、NACE'842 不能断言语不能解释、dash 107 个只用于致死闭合与事故块无 dash、"
+    "19 行业全负需列范围与基准、摘要与结论反推分母加近似、本刊自引由 5/18 降为 3/16、补 Eurostat 偏离假设段、"
+    "Figure 1C 注记 2013 年 76 与 2020 年 64 错误改 2015 年 86 与 2023 年 62、Discussion 的 8,001 错误改 17,129 至 "
+    "23,886、稳健性 23 项等于 12 加 1 加 10、13 条官方表述进 Additional file 1。② v0.3：50 项定点编辑生成 "
+    "Manuscript_draft_v0.3.md（59,694 字节 301 行 SHA-256 73686703…，摘要 297 词，16 条文献首现顺序 1 至 16，本刊自引 "
+    "3 条占 18.75%），新建 Additional files 1 至 3 与 STROBE_checklist_en_v2_Hungary.md（12,418 字节 b0982089…），"
+    "重绘 Figure 1 PNG 与 TIF 并改图注与 figure_captions.md，图件核验 363 项 0 失败，reconcile_stage3_v03_numbers_hu.py "
+    "313 项 0 失败，三项文档门禁 all_passed true（writing-gate AI 率 43.9 low，gate_text FAIL 0 与 WARN 0）；"
+    "paper_quality_gate 11:38 复跑 PASS 100/100（创新性 40/40、学术性 30/30、论文质量 30/30）。③ 门 B v2：以 v0.3、"
+    "STROBE v2 与 Additional files 1 至 3 生成四份 prompt（100,883 至 102,212 字符），DeepSeek 263.0 秒 9,037 字符、"
+    "GLM-5.3 909.9 秒 13,127 字符、新增 ByteDance Seed-OSS-36B-Instruct 67.7 秒 4,916 字符、Ling 44.1 秒 7,311 字符，"
+    "四家 P0_REMAINS 全部 no，Seed 判 Accept 与 P0 与 P1 均 none。裁决 DeepSeek 行业层比较（含致死的 ege0043 对 Eurostat "
+    "仅为非致死数）成立，DeepSeek 与 GLM 的 Additional file 2 缺 23 项稳健性表成立，GLM 称 1996 年反推分母 2,971,115 "
+    "不成立（实际 2,972,115 且 30,910 ÷ 10.4 × 1000 = 2,972,115.38 正确），Ling 自报 P0 属 Results 近似措辞按 P2 处理，"
+    "Ling 三项 P1 逐条核对与原文不符不采纳，写入 `对抗自审_BMJOpen_v2.md`（writing_check 通过、gate_text FAIL 0 与 WARN 0、"
+    "writing-gate PASS，AI 率 45.2 low），gateB_v2_fact_checks_hu.py 55 项 0 失败。④ v0.4：新建 "
+    "industry_total_comparator_hu.py 以 Eurostat 总口径 hsw_n2_01 加 hsw_n2_02 复算 19 行业，先验证与 hsw_n2_04 TOTAL "
+    "和 FAT 在 2008 至 2024 全部行业 0 失配，19 项检查 0 失败，9 个不匹配年 19 行业全负，中位 −16.65%（2012）至 "
+    "−23.03%（2024），范围逐年更新，匹配年 0.00%，2010 年 14 个负中位 −0.23%；23 项定点编辑生成 Manuscript_draft_v0.4.md"
+    "（60,777 字节 301 行 SHA-256 8eeac8be…，摘要 299 词），Additional file 2 新增表 S2.4 列全 23 项稳健性并换表 S2.3 "
+    "总口径，STROBE_checklist_en_v3_Hungary.md（12,531 字节 26523679…），reconcile_stage3_v04_numbers_hu.py 349 项 0 失败，"
+    "三项门禁 all_passed true（writing-gate AI 率 46.0 low）。⑤ 门 B v3 定向确认：三家独立确认 v0.4，DeepSeek 208.3 秒 "
+    "7,784 字符、GLM-5.3 669.1 秒 12,664 字符、Seed 50.7 秒 3,166 字符，均 P0 none 与 P1 none 与 P0_REMAINS no，"
+    "DeepSeek 判 Minor revision、GLM 判 Minor revision 并复算全部 36 个反推分母与行业新中位 0 失败、Seed 判 Accept，"
+    "共 14 条 P2 逐条裁决，写入 `对抗自审_BMJOpen_v3.md`（writing_check 通过、gate_text FAIL 0 与 WARN 0、writing-gate PASS，"
+    "AI 率 47.7 low），gateB_v3_fact_checks_hu.py 41 项 0 失败。⑥ v0.5：5 项 P2 定点编辑生成 Manuscript_draft_v0.5.md"
+    "（61,141 字节 301 行 SHA-256 cde1fb29…，摘要 299 词含标签与 287 词不含，16 条文献本刊自引 3 条占 18.75%），"
+    "改 Table 5 注统一总口径、After the 1994 break (1994 to 2025)、补 2008 至 2009 Eurostat 只作一致性说明、"
+    "Discussion conflict 改 differ 并补方法学页表范围区分、AI 声明扩为含 review comments；Additional file 2 的 R07 "
+    "显示名改 R07_ege0042_accidents_2010_2024，STROBE_checklist_en_v4_Hungary.md（12,681 字节 1cc2cdda…）修正 1b 摘要"
+    "口径与 13c 与 14c 锚点，reconcile_stage3_v05_numbers_hu.py 359 项 0 失败，三项门禁 all_passed true（writing-gate "
+    "AI 率 45.9 low，STROBE v4 与三份补充文件 PASS 或 PASS_WITH_WARN），paper_quality_gate 12:13 复跑 PASS 100/100。"
+    "未改 Manuscript_draft_v0.1 至 v0.4、STROBE v1 至 v3、阶段 1 与阶段 2 全部冻结源与面板、results_stage2.json、"
+    "其他候选目录与投稿包、公开仓库、投稿锁、投稿台账、看板、PENDING.md、期刊登记表与退稿处理车道文件，未投稿，未上锁，"
+    "未推飞书。下一步：以 v0.5 为定稿做 Word 校样与 PDF，跑门 A 逐页与门 C，建公开 GitHub 仓库并匿名回读一致后回填 "
+    "Data availability 的仓库 URL 与标题页，做 Title Page 与 Cover Letter 与投稿包与提交前检查记录，把 writing-gate 与 "
+    "AI 率压到 40 以下并复查，随后按 BMJ Open ScholarOne 填报表提交并上锁记账。仍每轮复测 Springer Nature 六入口"
+    "（仍全 503），恢复即按既有填报表提交等待中的 Fire Technology v0.5、JOMT v3、BMC Public Health v0.2 或间皮瘤 v0.5。"
+    "无新增硬阻塞。"
+)
+text = P.read_text(encoding="utf-8")
+if LINE[:40] in text:
+    raise SystemExit("line already present")
+if not text.endswith("\n"):
+    text += "\n"
+text += "\n" + LINE + "\n"
+P.write_text(text, encoding="utf-8", newline="\n")
+print("appended; lines now", len(text.splitlines()))

@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-29",
+  "stage": "stage 1",
+  "candidate": "round-027 candidate 1: Hungary KSH work accident statistics 1990-2025 measurement audit",
+  "tools": "paper_search (arXiv, OpenAlex, Crossref, PubMed, Europe PMC); Semantic Scholar rate-limited; no Scopus/Web of Science/Embase/CNKI/Google Scholar",
+  "note": "Stage 1 formal search built on round-027 radar quick search (6 queries, round027_lit_search.json) plus 4 new targeted queries run 2026-12-29. Only titles and snippets were read; no full text read. Semantic Scholar returned rate limited for each query.",
+  "queries": [
+    {
+      "id": "S1",
+      "query": "Hungary work accidents statistics occupational injury rate time series KSH",
+      "sources": ["arxiv", "openalex", "crossref", "europepmc"],
+      "returned": 10,
+      "relevant_hits": [
+        {"title": "A review of methods used across Europe to estimate work-related accidents and illnesses among the self-employed", "authors": "Cockburn et al.", "year": 2010, "doi": "10.2802/39479", "note": "European methods review for self-employed, not a Hungary measurement audit"}
+      ],
+      "direct_measurement_audit_hit": false
+    },
+    {
+      "id": "S2",
+      "query": "Hungarian Labour Force Survey 2021 methodology change employment series backcasting",
+      "sources": ["arxiv", "openalex", "crossref"],
+      "returned": 10,
+      "relevant_hits": [],
+      "direct_measurement_audit_hit": false
+    },
+    {
+      "id": "S3",
+      "query": "Hungarian occupational accidents mortality trends Hungary 1990 2020 occupational epidemiology",
+      "sources": ["arxiv", "openalex", "crossref", "pubmed", "europepmc"],
+      "returned": 10,
+      "relevant_hits": [
+        {"title": "Working conditions and occupational accidents: focus on indicators of non-standard work arrangements in Belgium and Europe", "authors": "Alali", "year": 2017, "url": "https://biblio.ugent.be/publication/8538983", "note": "Belgium and Europe, non-standard work arrangements"}
+      ],
+      "direct_measurement_audit_hit": false
+    },
+    {
+      "id": "S4",
+      "query": "Eurostat ESAW national statistics comparability underreporting occupational accidents measurement",
+      "sources": ["arxiv", "openalex", "crossref", "europepmc"],
+      "returned": 10,
+      "relevant_hits": [
+        {"title": "Economic burden of work injuries and diseases: a framework and application in five European Union countries", "authors": "Tompa et al.", "year": 2021, "doi": "10.1186/s12889-020-10050-7", "note": "economic burden, not statistics measurement audit"},
+        {"title": "Monitoring of occupational safety and health in the European Union: report to the European Agency", "authors": "Smulders", "year": 2002, "url": "https://resolver.tno.nl/uuid:bd9861bc-94a2-4fed-affe-ba5332607340", "note": "EU monitoring systems report, older"}
+      ],
+      "direct_measurement_audit_hit": false
+    }
+  ],
+  "radar_quick_search_ref": "论文流水线/选题雷达/round027_lit_search.json (2026-12-29 09:45, 6 queries Q1-Q6, 4 paper_get confirmations)",
+  "nearest_papers": [
+    {"title": "Variation in Eurostat and national statistics of accidents in agriculture", "authors": "Merisalu E, Leppala J, Jakob MC, Rautiainen RH", "year": 2019, "doi": "10.15159/ar.19.190", "relation": "Eurostat vs national statistics difference in agriculture, single year; not Hungary work-accident series audit"},
+    {"title": "Occupational Accidents Assessment by Field of Activity and Investigation Model for Prevention and Control", "authors": "Ivascu LV, Cioca LI", "year": 2019, "doi": "10.3390/safety5010012", "relation": "EU accident context and prevention model, no audit of Hungarian official tables"},
+    {"title": "Socioeconomic Determinants of Occupational Accidents in OECD Countries", "authors": "Yalcin E", "year": 2026, "doi": "10.33788/rcis.94.1", "relation": "OECD panel macro determinants, no measurement audit"}
+  ],
+  "gap": "Within the queried indexes no peer-reviewed paper was found that audits Hungary's KSH 1990-2025 work accident series, the same-day disagreement between STADAT ege0042 and ege0043 for 2010-2024, the 2025 ESAW switch and the 2021 LFS denominator change. Search limits: Semantic Scholar rate-limited, no Scopus/WoS/Embase/CNKI, abstract-only reading."
+}

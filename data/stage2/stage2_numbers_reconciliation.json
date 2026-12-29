@@ -1,0 +1,239 @@
+{
+  "task": "round-027 Hungary stage 2 numbers reconciliation",
+  "n_checks": 46,
+  "n_failed": 0,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "e2e_1990_denom",
+      "ok": true,
+      "detail": "2491124"
+    },
+    {
+      "name": "e2e_1994_denom_change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_1990_2025_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_2010_2019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "e2e_2019_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "yb_2025_diffs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "yb_2010_rate_diff",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "recon_min_max",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "recon_neg_only_2023",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "recon_fatal_9_nonzero",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "closure_sum_minus18",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "closure_sum_display",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "euro_2012_diff",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "euro_2024_diff",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "euro_2013_diff",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "euro_2022_fatal5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "euro_match5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "euro_mismatch9",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "euro_nonfatal_only_2010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R05",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R06",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R07",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R08",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R09",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R11",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rob_R12",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sens_2025_replace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sens_2010_2025_e43",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sens_euro_2010_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "doc_tokens_结果.md",
+      "ok": true,
+      "detail": "{'missing': []}"
+    },
+    {
+      "name": "doc_tokens_分析计划.md",
+      "ok": true,
+      "detail": "{'missing': []}"
+    },
+    {
+      "name": "doc_tokens_数据字典.md",
+      "ok": true,
+      "detail": "{'missing': []}"
+    },
+    {
+      "name": "doc_tokens_独立复核记录.md",
+      "ok": true,
+      "detail": "{'missing': []}"
+    },
+    {
+      "name": "docs_have_no_placeholder_words",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cross_doc_token_21,235",
+      "ok": true,
+      "detail": "21,235"
+    },
+    {
+      "name": "cross_doc_token_21,252",
+      "ok": true,
+      "detail": "21,252"
+    },
+    {
+      "name": "cross_doc_token_518",
+      "ok": true,
+      "detail": "518"
+    },
+    {
+      "name": "cross_doc_token_-1,718",
+      "ok": true,
+      "detail": "-1,718"
+    },
+    {
+      "name": "cross_doc_token_-6,044",
+      "ok": true,
+      "detail": "-6,044"
+    },
+    {
+      "name": "cross_doc_token_117",
+      "ok": true,
+      "detail": "117"
+    },
+    {
+      "name": "cross_doc_token_78",
+      "ok": true,
+      "detail": "78"
+    }
+  ],
+  "failed_names": []
+}

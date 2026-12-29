@@ -1,0 +1,16 @@
+year,eurostat_nonfatal_n1,eurostat_fatal_n2,eurostat_total_n4,eurostat_nonfatal_rate_rtinc_per_100k,eurostat_fatal_rate_rtinc_per_100k,ege0043_accidents,ege0043_fatal,diff_ege0043_minus_eurostat_total,pct_diff,fatal_diff_ege0043_minus_eurostat,match_class,status_flag_eurostat
+2010,19989,96,20085,542.44,2.61,19989,96,-96,-0.48,0,equals_eurostat_nonfatal_only,
+2011,17303,81,17384,453.46,2.12,17384,81,0,0.0,0,exact_match_eurostat_total,
+2012,20477,65,20542,528.04,1.68,17129,65,-3413,-16.61,0,mismatch,
+2013,18899,55,18954,479.86,1.4,17236,55,-1718,-9.06,0,mismatch,
+2014,19491,81,19572,534.06,2.22,19572,81,0,0.0,0,exact_match_eurostat_total,
+2015,20846,86,20932,555.25,2.29,20932,86,0,0.0,0,exact_match_eurostat_total,
+2016,27434,83,27517,705.46,2.13,22945,83,-4572,-16.62,0,mismatch,
+2017,25470,80,25550,641.24,2.01,23235,80,-2315,-9.06,0,mismatch,
+2018,23510,79,23589,586.2,1.97,23589,79,0,0.0,0,exact_match_eurostat_total,
+2019,23802,84,23886,591.14,2.09,23886,84,0,0.0,0,exact_match_eurostat_total,
+2020,24210,64,24274,615.77,1.63,20239,64,-4035,-16.62,0,mismatch,b
+2021,23518,82,23600,577.36,2.01,21462,82,-2138,-9.06,0,mismatch,
+2022,25289,70,25359,612.48,1.7,21144,75,-4215,-16.62,5,mismatch,
+2023,24756,61,24817,597.17,1.47,20691,61,-4126,-16.63,0,mismatch,
+2024,26190,79,26269,628.22,1.89,20225,79,-6044,-23.01,0,mismatch,

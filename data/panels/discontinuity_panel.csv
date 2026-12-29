@@ -1,0 +1,7 @@
+event_id,year,affected_column,column_index,break_marker,preliminary_flag,official_text_short,source_file,status
+EV01,1991,fires_total,5,1,0,"1990 material-damage fires only, from 1991 all fires (footnote d)",hu_ege0042.html,break_marker_confirmed_by_source
+EV02,1994,rate_per_1000,2,1,0,"until 1993 physical-worker average, from 1994 LFS employee data (footnote e)",hu_ege0042.html,break_marker_confirmed_by_source
+EV03,2009,rate_per_1000,2,1,0,"from 2009 per 2021-01-01 methodology (ege0042 footnote e), from 2010 (yearbook footnote a), border before 2009",hu_ege0042.html;hu_statevk2025_3_4.pdf,official_texts_conflict_2009_vs_2010
+EV04,2025,accidents_total|rate_per_1000|fatal_work,1|2|3,1,1,"blue preliminary values, ESAW from 2025 (footnotes a and b), provisional in following year and final in second year (methodology)",hu_ege0042.html;hu_ege_modsz.html,preliminary_and_break_confirmed
+EV05,2010,ege0043_whole_series_2010_2025,all,0,0,whole ege0043 series ESAW-based and excludes NACE'08 842 organizations (footnote *),hu_ege0043_en.html,series_definition_note
+EV06,2025,ege0043_total_and_all_blocks,all,0,1,blue number Preliminary datum for 2025 in all three blocks,hu_ege0043_en.html,preliminary_confirmed

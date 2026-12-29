@@ -1,0 +1,961 @@
+block,year,sector_code,sector_name,value
+accidents,2010,TOTAL,Total,19989
+accidents,2010,A,"Agriculture, forestry and fishing",803
+accidents,2010,B,Mining and quarrying,80
+accidents,2010,C,Manufacturing,6921
+accidents,2010,D,"Electricity, gas, steam and air conditioning supply",219
+accidents,2010,E,"Water supply; sewerage, waste management and remediation activities",622
+accidents,2010,F,Construction,1040
+accidents,2010,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2549
+accidents,2010,H,Transportation and storage,2475
+accidents,2010,I,Accommodation and food service activities,518
+accidents,2010,J,Information and communication,130
+accidents,2010,K,Financial and insurance activities,148
+accidents,2010,L,Real estate activities,118
+accidents,2010,M,"Professional, scientific and technical activities",209
+accidents,2010,N,Administrative and support service activities,574
+accidents,2010,O,Public administration and defence; compulsory social security,911
+accidents,2010,P,Education,997
+accidents,2010,Q,Human health and social work activities,1330
+accidents,2010,R,"Arts, entertainment and recreation",175
+accidents,2010,S,Other service activities,170
+accidents,2011,TOTAL,Total,17384
+accidents,2011,A,"Agriculture, forestry and fishing",658
+accidents,2011,B,Mining and quarrying,62
+accidents,2011,C,Manufacturing,6249
+accidents,2011,D,"Electricity, gas, steam and air conditioning supply",176
+accidents,2011,E,"Water supply; sewerage, waste management and remediation activities",480
+accidents,2011,F,Construction,870
+accidents,2011,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2284
+accidents,2011,H,Transportation and storage,2096
+accidents,2011,I,Accommodation and food service activities,437
+accidents,2011,J,Information and communication,86
+accidents,2011,K,Financial and insurance activities,132
+accidents,2011,L,Real estate activities,104
+accidents,2011,M,"Professional, scientific and technical activities",187
+accidents,2011,N,Administrative and support service activities,593
+accidents,2011,O,Public administration and defence; compulsory social security,641
+accidents,2011,P,Education,883
+accidents,2011,Q,Human health and social work activities,1143
+accidents,2011,R,"Arts, entertainment and recreation",145
+accidents,2011,S,Other service activities,157
+accidents,2012,TOTAL,Total,17129
+accidents,2012,A,"Agriculture, forestry and fishing",745
+accidents,2012,B,Mining and quarrying,42
+accidents,2012,C,Manufacturing,5994
+accidents,2012,D,"Electricity, gas, steam and air conditioning supply",180
+accidents,2012,E,"Water supply; sewerage, waste management and remediation activities",530
+accidents,2012,F,Construction,825
+accidents,2012,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2182
+accidents,2012,H,Transportation and storage,2118
+accidents,2012,I,Accommodation and food service activities,440
+accidents,2012,J,Information and communication,115
+accidents,2012,K,Financial and insurance activities,95
+accidents,2012,L,Real estate activities,123
+accidents,2012,M,"Professional, scientific and technical activities",142
+accidents,2012,N,Administrative and support service activities,502
+accidents,2012,O,Public administration and defence; compulsory social security,910
+accidents,2012,P,Education,781
+accidents,2012,Q,Human health and social work activities,1136
+accidents,2012,R,"Arts, entertainment and recreation",143
+accidents,2012,S,Other service activities,126
+accidents,2013,TOTAL,Total,17236
+accidents,2013,A,"Agriculture, forestry and fishing",634
+accidents,2013,B,Mining and quarrying,108
+accidents,2013,C,Manufacturing,6246
+accidents,2013,D,"Electricity, gas, steam and air conditioning supply",79
+accidents,2013,E,"Water supply; sewerage, waste management and remediation activities",533
+accidents,2013,F,Construction,741
+accidents,2013,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2075
+accidents,2013,H,Transportation and storage,2204
+accidents,2013,I,Accommodation and food service activities,487
+accidents,2013,J,Information and communication,92
+accidents,2013,K,Financial and insurance activities,101
+accidents,2013,L,Real estate activities,97
+accidents,2013,M,"Professional, scientific and technical activities",129
+accidents,2013,N,Administrative and support service activities,633
+accidents,2013,O,Public administration and defence; compulsory social security,953
+accidents,2013,P,Education,652
+accidents,2013,Q,Human health and social work activities,1160
+accidents,2013,R,"Arts, entertainment and recreation",188
+accidents,2013,S,Other service activities,124
+accidents,2014,TOTAL,Total,19572
+accidents,2014,A,"Agriculture, forestry and fishing",757
+accidents,2014,B,Mining and quarrying,95
+accidents,2014,C,Manufacturing,7026
+accidents,2014,D,"Electricity, gas, steam and air conditioning supply",92
+accidents,2014,E,"Water supply; sewerage, waste management and remediation activities",638
+accidents,2014,F,Construction,784
+accidents,2014,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2239
+accidents,2014,H,Transportation and storage,2640
+accidents,2014,I,Accommodation and food service activities,593
+accidents,2014,J,Information and communication,105
+accidents,2014,K,Financial and insurance activities,99
+accidents,2014,L,Real estate activities,83
+accidents,2014,M,"Professional, scientific and technical activities",145
+accidents,2014,N,Administrative and support service activities,791
+accidents,2014,O,Public administration and defence; compulsory social security,1060
+accidents,2014,P,Education,760
+accidents,2014,Q,Human health and social work activities,1337
+accidents,2014,R,"Arts, entertainment and recreation",184
+accidents,2014,S,Other service activities,142
+accidents,2015,TOTAL,Total,20932
+accidents,2015,A,"Agriculture, forestry and fishing",762
+accidents,2015,B,Mining and quarrying,44
+accidents,2015,C,Manufacturing,7768
+accidents,2015,D,"Electricity, gas, steam and air conditioning supply",84
+accidents,2015,E,"Water supply; sewerage, waste management and remediation activities",774
+accidents,2015,F,Construction,800
+accidents,2015,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2402
+accidents,2015,H,Transportation and storage,2718
+accidents,2015,I,Accommodation and food service activities,628
+accidents,2015,J,Information and communication,83
+accidents,2015,K,Financial and insurance activities,97
+accidents,2015,L,Real estate activities,111
+accidents,2015,M,"Professional, scientific and technical activities",149
+accidents,2015,N,Administrative and support service activities,718
+accidents,2015,O,Public administration and defence; compulsory social security,1207
+accidents,2015,P,Education,812
+accidents,2015,Q,Human health and social work activities,1429
+accidents,2015,R,"Arts, entertainment and recreation",209
+accidents,2015,S,Other service activities,131
+accidents,2016,TOTAL,Total,22945
+accidents,2016,A,"Agriculture, forestry and fishing",835
+accidents,2016,B,Mining and quarrying,5
+accidents,2016,C,Manufacturing,8618
+accidents,2016,D,"Electricity, gas, steam and air conditioning supply",104
+accidents,2016,E,"Water supply; sewerage, waste management and remediation activities",929
+accidents,2016,F,Construction,776
+accidents,2016,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2626
+accidents,2016,H,Transportation and storage,2923
+accidents,2016,I,Accommodation and food service activities,665
+accidents,2016,J,Information and communication,116
+accidents,2016,K,Financial and insurance activities,114
+accidents,2016,L,Real estate activities,114
+accidents,2016,M,"Professional, scientific and technical activities",165
+accidents,2016,N,Administrative and support service activities,781
+accidents,2016,O,Public administration and defence; compulsory social security,1348
+accidents,2016,P,Education,900
+accidents,2016,Q,Human health and social work activities,1563
+accidents,2016,R,"Arts, entertainment and recreation",215
+accidents,2016,S,Other service activities,148
+accidents,2017,TOTAL,Total,23235
+accidents,2017,A,"Agriculture, forestry and fishing",649
+accidents,2017,B,Mining and quarrying,5
+accidents,2017,C,Manufacturing,8980
+accidents,2017,D,"Electricity, gas, steam and air conditioning supply",124
+accidents,2017,E,"Water supply; sewerage, waste management and remediation activities",970
+accidents,2017,F,Construction,813
+accidents,2017,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2502
+accidents,2017,H,Transportation and storage,3127
+accidents,2017,I,Accommodation and food service activities,634
+accidents,2017,J,Information and communication,103
+accidents,2017,K,Financial and insurance activities,110
+accidents,2017,L,Real estate activities,111
+accidents,2017,M,"Professional, scientific and technical activities",160
+accidents,2017,N,Administrative and support service activities,755
+accidents,2017,O,Public administration and defence; compulsory social security,1243
+accidents,2017,P,Education,961
+accidents,2017,Q,Human health and social work activities,1599
+accidents,2017,R,"Arts, entertainment and recreation",222
+accidents,2017,S,Other service activities,163
+accidents,2018,TOTAL,Total,23589
+accidents,2018,A,"Agriculture, forestry and fishing",620
+accidents,2018,B,Mining and quarrying,8
+accidents,2018,C,Manufacturing,9230
+accidents,2018,D,"Electricity, gas, steam and air conditioning supply",94
+accidents,2018,E,"Water supply; sewerage, waste management and remediation activities",1013
+accidents,2018,F,Construction,905
+accidents,2018,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2713
+accidents,2018,H,Transportation and storage,3178
+accidents,2018,I,Accommodation and food service activities,676
+accidents,2018,J,Information and communication,125
+accidents,2018,K,Financial and insurance activities,82
+accidents,2018,L,Real estate activities,124
+accidents,2018,M,"Professional, scientific and technical activities",170
+accidents,2018,N,Administrative and support service activities,721
+accidents,2018,O,Public administration and defence; compulsory social security,999
+accidents,2018,P,Education,929
+accidents,2018,Q,Human health and social work activities,1601
+accidents,2018,R,"Arts, entertainment and recreation",229
+accidents,2018,S,Other service activities,172
+accidents,2019,TOTAL,Total,23886
+accidents,2019,A,"Agriculture, forestry and fishing",673
+accidents,2019,B,Mining and quarrying,12
+accidents,2019,C,Manufacturing,9096
+accidents,2019,D,"Electricity, gas, steam and air conditioning supply",100
+accidents,2019,E,"Water supply; sewerage, waste management and remediation activities",1075
+accidents,2019,F,Construction,1011
+accidents,2019,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2749
+accidents,2019,H,Transportation and storage,3161
+accidents,2019,I,Accommodation and food service activities,763
+accidents,2019,J,Information and communication,160
+accidents,2019,K,Financial and insurance activities,70
+accidents,2019,L,Real estate activities,99
+accidents,2019,M,"Professional, scientific and technical activities",192
+accidents,2019,N,Administrative and support service activities,736
+accidents,2019,O,Public administration and defence; compulsory social security,925
+accidents,2019,P,Education,961
+accidents,2019,Q,Human health and social work activities,1700
+accidents,2019,R,"Arts, entertainment and recreation",223
+accidents,2019,S,Other service activities,178
+accidents,2020,TOTAL,Total,20239
+accidents,2020,A,"Agriculture, forestry and fishing",613
+accidents,2020,B,Mining and quarrying,10
+accidents,2020,C,Manufacturing,7689
+accidents,2020,D,"Electricity, gas, steam and air conditioning supply",85
+accidents,2020,E,"Water supply; sewerage, waste management and remediation activities",903
+accidents,2020,F,Construction,983
+accidents,2020,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2145
+accidents,2020,H,Transportation and storage,2958
+accidents,2020,I,Accommodation and food service activities,459
+accidents,2020,J,Information and communication,105
+accidents,2020,K,Financial and insurance activities,62
+accidents,2020,L,Real estate activities,113
+accidents,2020,M,"Professional, scientific and technical activities",123
+accidents,2020,N,Administrative and support service activities,666
+accidents,2020,O,Public administration and defence; compulsory social security,778
+accidents,2020,P,Education,698
+accidents,2020,Q,Human health and social work activities,1531
+accidents,2020,R,"Arts, entertainment and recreation",194
+accidents,2020,S,Other service activities,124
+accidents,2021,TOTAL,Total,21462
+accidents,2021,A,"Agriculture, forestry and fishing",602
+accidents,2021,B,Mining and quarrying,8
+accidents,2021,C,Manufacturing,8113
+accidents,2021,D,"Electricity, gas, steam and air conditioning supply",92
+accidents,2021,E,"Water supply; sewerage, waste management and remediation activities",952
+accidents,2021,F,Construction,1051
+accidents,2021,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2485
+accidents,2021,H,Transportation and storage,3031
+accidents,2021,I,Accommodation and food service activities,540
+accidents,2021,J,Information and communication,117
+accidents,2021,K,Financial and insurance activities,53
+accidents,2021,L,Real estate activities,141
+accidents,2021,M,"Professional, scientific and technical activities",121
+accidents,2021,N,Administrative and support service activities,659
+accidents,2021,O,Public administration and defence; compulsory social security,767
+accidents,2021,P,Education,764
+accidents,2021,Q,Human health and social work activities,1614
+accidents,2021,R,"Arts, entertainment and recreation",203
+accidents,2021,S,Other service activities,149
+accidents,2022,TOTAL,Total,21144
+accidents,2022,A,"Agriculture, forestry and fishing",566
+accidents,2022,B,Mining and quarrying,8
+accidents,2022,C,Manufacturing,7873
+accidents,2022,D,"Electricity, gas, steam and air conditioning supply",87
+accidents,2022,E,"Water supply; sewerage, waste management and remediation activities",902
+accidents,2022,F,Construction,1007
+accidents,2022,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2496
+accidents,2022,H,Transportation and storage,2941
+accidents,2022,I,Accommodation and food service activities,648
+accidents,2022,J,Information and communication,130
+accidents,2022,K,Financial and insurance activities,56
+accidents,2022,L,Real estate activities,114
+accidents,2022,M,"Professional, scientific and technical activities",108
+accidents,2022,N,Administrative and support service activities,709
+accidents,2022,O,Public administration and defence; compulsory social security,792
+accidents,2022,P,Education,891
+accidents,2022,Q,Human health and social work activities,1426
+accidents,2022,R,"Arts, entertainment and recreation",197
+accidents,2022,S,Other service activities,193
+accidents,2023,TOTAL,Total,20691
+accidents,2023,A,"Agriculture, forestry and fishing",600
+accidents,2023,B,Mining and quarrying,16
+accidents,2023,C,Manufacturing,7477
+accidents,2023,D,"Electricity, gas, steam and air conditioning supply",100
+accidents,2023,E,"Water supply; sewerage, waste management and remediation activities",897
+accidents,2023,F,Construction,942
+accidents,2023,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2370
+accidents,2023,H,Transportation and storage,2941
+accidents,2023,I,Accommodation and food service activities,693
+accidents,2023,J,Information and communication,106
+accidents,2023,K,Financial and insurance activities,64
+accidents,2023,L,Real estate activities,98
+accidents,2023,M,"Professional, scientific and technical activities",137
+accidents,2023,N,Administrative and support service activities,717
+accidents,2023,O,Public administration and defence; compulsory social security,776
+accidents,2023,P,Education,835
+accidents,2023,Q,Human health and social work activities,1513
+accidents,2023,R,"Arts, entertainment and recreation",216
+accidents,2023,S,Other service activities,191
+accidents,2024,TOTAL,Total,20225
+accidents,2024,A,"Agriculture, forestry and fishing",583
+accidents,2024,B,Mining and quarrying,7
+accidents,2024,C,Manufacturing,6945
+accidents,2024,D,"Electricity, gas, steam and air conditioning supply",76
+accidents,2024,E,"Water supply; sewerage, waste management and remediation activities",910
+accidents,2024,F,Construction,958
+accidents,2024,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2319
+accidents,2024,H,Transportation and storage,2980
+accidents,2024,I,Accommodation and food service activities,704
+accidents,2024,J,Information and communication,100
+accidents,2024,K,Financial and insurance activities,50
+accidents,2024,L,Real estate activities,117
+accidents,2024,M,"Professional, scientific and technical activities",160
+accidents,2024,N,Administrative and support service activities,782
+accidents,2024,O,Public administration and defence; compulsory social security,772
+accidents,2024,P,Education,782
+accidents,2024,Q,Human health and social work activities,1580
+accidents,2024,R,"Arts, entertainment and recreation",212
+accidents,2024,S,Other service activities,187
+accidents,2025,TOTAL,Total,21235
+accidents,2025,A,"Agriculture, forestry and fishing",594
+accidents,2025,B,Mining and quarrying,12
+accidents,2025,C,Manufacturing,7162
+accidents,2025,D,"Electricity, gas, steam and air conditioning supply",125
+accidents,2025,E,"Water supply; sewerage, waste management and remediation activities",915
+accidents,2025,F,Construction,926
+accidents,2025,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2504
+accidents,2025,H,Transportation and storage,3240
+accidents,2025,I,Accommodation and food service activities,731
+accidents,2025,J,Information and communication,82
+accidents,2025,K,Financial and insurance activities,58
+accidents,2025,L,Real estate activities,121
+accidents,2025,M,"Professional, scientific and technical activities",141
+accidents,2025,N,Administrative and support service activities,865
+accidents,2025,O,Public administration and defence; compulsory social security,812
+accidents,2025,P,Education,871
+accidents,2025,Q,Human health and social work activities,1612
+accidents,2025,R,"Arts, entertainment and recreation",252
+accidents,2025,S,Other service activities,212
+fatal,2010,TOTAL,Total,96
+fatal,2010,A,"Agriculture, forestry and fishing",12
+fatal,2010,B,Mining and quarrying,
+fatal,2010,C,Manufacturing,16
+fatal,2010,D,"Electricity, gas, steam and air conditioning supply",1
+fatal,2010,E,"Water supply; sewerage, waste management and remediation activities",1
+fatal,2010,F,Construction,26
+fatal,2010,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,6
+fatal,2010,H,Transportation and storage,19
+fatal,2010,I,Accommodation and food service activities,1
+fatal,2010,J,Information and communication,1
+fatal,2010,K,Financial and insurance activities,
+fatal,2010,L,Real estate activities,
+fatal,2010,M,"Professional, scientific and technical activities",1
+fatal,2010,N,Administrative and support service activities,5
+fatal,2010,O,Public administration and defence; compulsory social security,2
+fatal,2010,P,Education,
+fatal,2010,Q,Human health and social work activities,2
+fatal,2010,R,"Arts, entertainment and recreation",
+fatal,2010,S,Other service activities,3
+fatal,2011,TOTAL,Total,81
+fatal,2011,A,"Agriculture, forestry and fishing",14
+fatal,2011,B,Mining and quarrying,
+fatal,2011,C,Manufacturing,14
+fatal,2011,D,"Electricity, gas, steam and air conditioning supply",3
+fatal,2011,E,"Water supply; sewerage, waste management and remediation activities",2
+fatal,2011,F,Construction,18
+fatal,2011,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,6
+fatal,2011,H,Transportation and storage,11
+fatal,2011,I,Accommodation and food service activities,1
+fatal,2011,J,Information and communication,
+fatal,2011,K,Financial and insurance activities,1
+fatal,2011,L,Real estate activities,
+fatal,2011,M,"Professional, scientific and technical activities",1
+fatal,2011,N,Administrative and support service activities,4
+fatal,2011,O,Public administration and defence; compulsory social security,1
+fatal,2011,P,Education,1
+fatal,2011,Q,Human health and social work activities,1
+fatal,2011,R,"Arts, entertainment and recreation",1
+fatal,2011,S,Other service activities,2
+fatal,2012,TOTAL,Total,65
+fatal,2012,A,"Agriculture, forestry and fishing",13
+fatal,2012,B,Mining and quarrying,1
+fatal,2012,C,Manufacturing,8
+fatal,2012,D,"Electricity, gas, steam and air conditioning supply",2
+fatal,2012,E,"Water supply; sewerage, waste management and remediation activities",
+fatal,2012,F,Construction,18
+fatal,2012,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,5
+fatal,2012,H,Transportation and storage,10
+fatal,2012,I,Accommodation and food service activities,
+fatal,2012,J,Information and communication,2
+fatal,2012,K,Financial and insurance activities,
+fatal,2012,L,Real estate activities,
+fatal,2012,M,"Professional, scientific and technical activities",1
+fatal,2012,N,Administrative and support service activities,1
+fatal,2012,O,Public administration and defence; compulsory social security,4
+fatal,2012,P,Education,
+fatal,2012,Q,Human health and social work activities,
+fatal,2012,R,"Arts, entertainment and recreation",
+fatal,2012,S,Other service activities,
+fatal,2013,TOTAL,Total,55
+fatal,2013,A,"Agriculture, forestry and fishing",9
+fatal,2013,B,Mining and quarrying,1
+fatal,2013,C,Manufacturing,5
+fatal,2013,D,"Electricity, gas, steam and air conditioning supply",
+fatal,2013,E,"Water supply; sewerage, waste management and remediation activities",1
+fatal,2013,F,Construction,18
+fatal,2013,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,4
+fatal,2013,H,Transportation and storage,8
+fatal,2013,I,Accommodation and food service activities,1
+fatal,2013,J,Information and communication,
+fatal,2013,K,Financial and insurance activities,
+fatal,2013,L,Real estate activities,
+fatal,2013,M,"Professional, scientific and technical activities",
+fatal,2013,N,Administrative and support service activities,4
+fatal,2013,O,Public administration and defence; compulsory social security,1
+fatal,2013,P,Education,
+fatal,2013,Q,Human health and social work activities,
+fatal,2013,R,"Arts, entertainment and recreation",3
+fatal,2013,S,Other service activities,
+fatal,2014,TOTAL,Total,81
+fatal,2014,A,"Agriculture, forestry and fishing",6
+fatal,2014,B,Mining and quarrying,2
+fatal,2014,C,Manufacturing,15
+fatal,2014,D,"Electricity, gas, steam and air conditioning supply",1
+fatal,2014,E,"Water supply; sewerage, waste management and remediation activities",3
+fatal,2014,F,Construction,19
+fatal,2014,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,7
+fatal,2014,H,Transportation and storage,13
+fatal,2014,I,Accommodation and food service activities,2
+fatal,2014,J,Information and communication,1
+fatal,2014,K,Financial and insurance activities,
+fatal,2014,L,Real estate activities,
+fatal,2014,M,"Professional, scientific and technical activities",1
+fatal,2014,N,Administrative and support service activities,6
+fatal,2014,O,Public administration and defence; compulsory social security,4
+fatal,2014,P,Education,
+fatal,2014,Q,Human health and social work activities,
+fatal,2014,R,"Arts, entertainment and recreation",1
+fatal,2014,S,Other service activities,
+fatal,2015,TOTAL,Total,86
+fatal,2015,A,"Agriculture, forestry and fishing",5
+fatal,2015,B,Mining and quarrying,
+fatal,2015,C,Manufacturing,12
+fatal,2015,D,"Electricity, gas, steam and air conditioning supply",
+fatal,2015,E,"Water supply; sewerage, waste management and remediation activities",6
+fatal,2015,F,Construction,24
+fatal,2015,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,7
+fatal,2015,H,Transportation and storage,21
+fatal,2015,I,Accommodation and food service activities,1
+fatal,2015,J,Information and communication,
+fatal,2015,K,Financial and insurance activities,1
+fatal,2015,L,Real estate activities,
+fatal,2015,M,"Professional, scientific and technical activities",
+fatal,2015,N,Administrative and support service activities,4
+fatal,2015,O,Public administration and defence; compulsory social security,4
+fatal,2015,P,Education,
+fatal,2015,Q,Human health and social work activities,
+fatal,2015,R,"Arts, entertainment and recreation",
+fatal,2015,S,Other service activities,1
+fatal,2016,TOTAL,Total,83
+fatal,2016,A,"Agriculture, forestry and fishing",19
+fatal,2016,B,Mining and quarrying,
+fatal,2016,C,Manufacturing,12
+fatal,2016,D,"Electricity, gas, steam and air conditioning supply",
+fatal,2016,E,"Water supply; sewerage, waste management and remediation activities",3
+fatal,2016,F,Construction,16
+fatal,2016,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,3
+fatal,2016,H,Transportation and storage,13
+fatal,2016,I,Accommodation and food service activities,2
+fatal,2016,J,Information and communication,1
+fatal,2016,K,Financial and insurance activities,
+fatal,2016,L,Real estate activities,1
+fatal,2016,M,"Professional, scientific and technical activities",1
+fatal,2016,N,Administrative and support service activities,4
+fatal,2016,O,Public administration and defence; compulsory social security,6
+fatal,2016,P,Education,
+fatal,2016,Q,Human health and social work activities,2
+fatal,2016,R,"Arts, entertainment and recreation",
+fatal,2016,S,Other service activities,
+fatal,2017,TOTAL,Total,80
+fatal,2017,A,"Agriculture, forestry and fishing",12
+fatal,2017,B,Mining and quarrying,
+fatal,2017,C,Manufacturing,15
+fatal,2017,D,"Electricity, gas, steam and air conditioning supply",
+fatal,2017,E,"Water supply; sewerage, waste management and remediation activities",2
+fatal,2017,F,Construction,22
+fatal,2017,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,4
+fatal,2017,H,Transportation and storage,15
+fatal,2017,I,Accommodation and food service activities,1
+fatal,2017,J,Information and communication,2
+fatal,2017,K,Financial and insurance activities,
+fatal,2017,L,Real estate activities,
+fatal,2017,M,"Professional, scientific and technical activities",
+fatal,2017,N,Administrative and support service activities,3
+fatal,2017,O,Public administration and defence; compulsory social security,3
+fatal,2017,P,Education,
+fatal,2017,Q,Human health and social work activities,
+fatal,2017,R,"Arts, entertainment and recreation",1
+fatal,2017,S,Other service activities,
+fatal,2018,TOTAL,Total,79
+fatal,2018,A,"Agriculture, forestry and fishing",11
+fatal,2018,B,Mining and quarrying,
+fatal,2018,C,Manufacturing,12
+fatal,2018,D,"Electricity, gas, steam and air conditioning supply",1
+fatal,2018,E,"Water supply; sewerage, waste management and remediation activities",3
+fatal,2018,F,Construction,22
+fatal,2018,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,4
+fatal,2018,H,Transportation and storage,11
+fatal,2018,I,Accommodation and food service activities,2
+fatal,2018,J,Information and communication,
+fatal,2018,K,Financial and insurance activities,
+fatal,2018,L,Real estate activities,2
+fatal,2018,M,"Professional, scientific and technical activities",1
+fatal,2018,N,Administrative and support service activities,2
+fatal,2018,O,Public administration and defence; compulsory social security,2
+fatal,2018,P,Education,
+fatal,2018,Q,Human health and social work activities,5
+fatal,2018,R,"Arts, entertainment and recreation",
+fatal,2018,S,Other service activities,1
+fatal,2019,TOTAL,Total,84
+fatal,2019,A,"Agriculture, forestry and fishing",8
+fatal,2019,B,Mining and quarrying,
+fatal,2019,C,Manufacturing,12
+fatal,2019,D,"Electricity, gas, steam and air conditioning supply",2
+fatal,2019,E,"Water supply; sewerage, waste management and remediation activities",2
+fatal,2019,F,Construction,29
+fatal,2019,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,11
+fatal,2019,H,Transportation and storage,11
+fatal,2019,I,Accommodation and food service activities,
+fatal,2019,J,Information and communication,1
+fatal,2019,K,Financial and insurance activities,
+fatal,2019,L,Real estate activities,
+fatal,2019,M,"Professional, scientific and technical activities",1
+fatal,2019,N,Administrative and support service activities,2
+fatal,2019,O,Public administration and defence; compulsory social security,1
+fatal,2019,P,Education,
+fatal,2019,Q,Human health and social work activities,2
+fatal,2019,R,"Arts, entertainment and recreation",
+fatal,2019,S,Other service activities,2
+fatal,2020,TOTAL,Total,64
+fatal,2020,A,"Agriculture, forestry and fishing",7
+fatal,2020,B,Mining and quarrying,
+fatal,2020,C,Manufacturing,6
+fatal,2020,D,"Electricity, gas, steam and air conditioning supply",1
+fatal,2020,E,"Water supply; sewerage, waste management and remediation activities",3
+fatal,2020,F,Construction,26
+fatal,2020,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,1
+fatal,2020,H,Transportation and storage,10
+fatal,2020,I,Accommodation and food service activities,
+fatal,2020,J,Information and communication,
+fatal,2020,K,Financial and insurance activities,
+fatal,2020,L,Real estate activities,
+fatal,2020,M,"Professional, scientific and technical activities",
+fatal,2020,N,Administrative and support service activities,8
+fatal,2020,O,Public administration and defence; compulsory social security,1
+fatal,2020,P,Education,
+fatal,2020,Q,Human health and social work activities,
+fatal,2020,R,"Arts, entertainment and recreation",
+fatal,2020,S,Other service activities,1
+fatal,2021,TOTAL,Total,82
+fatal,2021,A,"Agriculture, forestry and fishing",6
+fatal,2021,B,Mining and quarrying,
+fatal,2021,C,Manufacturing,14
+fatal,2021,D,"Electricity, gas, steam and air conditioning supply",
+fatal,2021,E,"Water supply; sewerage, waste management and remediation activities",6
+fatal,2021,F,Construction,28
+fatal,2021,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,
+fatal,2021,H,Transportation and storage,19
+fatal,2021,I,Accommodation and food service activities,
+fatal,2021,J,Information and communication,1
+fatal,2021,K,Financial and insurance activities,
+fatal,2021,L,Real estate activities,
+fatal,2021,M,"Professional, scientific and technical activities",
+fatal,2021,N,Administrative and support service activities,5
+fatal,2021,O,Public administration and defence; compulsory social security,2
+fatal,2021,P,Education,
+fatal,2021,Q,Human health and social work activities,1
+fatal,2021,R,"Arts, entertainment and recreation",
+fatal,2021,S,Other service activities,
+fatal,2022,TOTAL,Total,75
+fatal,2022,A,"Agriculture, forestry and fishing",9
+fatal,2022,B,Mining and quarrying,
+fatal,2022,C,Manufacturing,10
+fatal,2022,D,"Electricity, gas, steam and air conditioning supply",
+fatal,2022,E,"Water supply; sewerage, waste management and remediation activities",2
+fatal,2022,F,Construction,21
+fatal,2022,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,5
+fatal,2022,H,Transportation and storage,9
+fatal,2022,I,Accommodation and food service activities,1
+fatal,2022,J,Information and communication,1
+fatal,2022,K,Financial and insurance activities,
+fatal,2022,L,Real estate activities,
+fatal,2022,M,"Professional, scientific and technical activities",1
+fatal,2022,N,Administrative and support service activities,11
+fatal,2022,O,Public administration and defence; compulsory social security,1
+fatal,2022,P,Education,1
+fatal,2022,Q,Human health and social work activities,2
+fatal,2022,R,"Arts, entertainment and recreation",
+fatal,2022,S,Other service activities,1
+fatal,2023,TOTAL,Total,61
+fatal,2023,A,"Agriculture, forestry and fishing",10
+fatal,2023,B,Mining and quarrying,
+fatal,2023,C,Manufacturing,6
+fatal,2023,D,"Electricity, gas, steam and air conditioning supply",1
+fatal,2023,E,"Water supply; sewerage, waste management and remediation activities",5
+fatal,2023,F,Construction,18
+fatal,2023,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,3
+fatal,2023,H,Transportation and storage,13
+fatal,2023,I,Accommodation and food service activities,
+fatal,2023,J,Information and communication,
+fatal,2023,K,Financial and insurance activities,
+fatal,2023,L,Real estate activities,
+fatal,2023,M,"Professional, scientific and technical activities",1
+fatal,2023,N,Administrative and support service activities,2
+fatal,2023,O,Public administration and defence; compulsory social security,2
+fatal,2023,P,Education,
+fatal,2023,Q,Human health and social work activities,
+fatal,2023,R,"Arts, entertainment and recreation",
+fatal,2023,S,Other service activities,
+fatal,2024,TOTAL,Total,79
+fatal,2024,A,"Agriculture, forestry and fishing",9
+fatal,2024,B,Mining and quarrying,
+fatal,2024,C,Manufacturing,17
+fatal,2024,D,"Electricity, gas, steam and air conditioning supply",
+fatal,2024,E,"Water supply; sewerage, waste management and remediation activities",4
+fatal,2024,F,Construction,22
+fatal,2024,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,4
+fatal,2024,H,Transportation and storage,11
+fatal,2024,I,Accommodation and food service activities,1
+fatal,2024,J,Information and communication,1
+fatal,2024,K,Financial and insurance activities,
+fatal,2024,L,Real estate activities,
+fatal,2024,M,"Professional, scientific and technical activities",1
+fatal,2024,N,Administrative and support service activities,5
+fatal,2024,O,Public administration and defence; compulsory social security,1
+fatal,2024,P,Education,1
+fatal,2024,Q,Human health and social work activities,1
+fatal,2024,R,"Arts, entertainment and recreation",1
+fatal,2024,S,Other service activities,
+fatal,2025,TOTAL,Total,70
+fatal,2025,A,"Agriculture, forestry and fishing",10
+fatal,2025,B,Mining and quarrying,
+fatal,2025,C,Manufacturing,9
+fatal,2025,D,"Electricity, gas, steam and air conditioning supply",2
+fatal,2025,E,"Water supply; sewerage, waste management and remediation activities",2
+fatal,2025,F,Construction,18
+fatal,2025,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,8
+fatal,2025,H,Transportation and storage,13
+fatal,2025,I,Accommodation and food service activities,
+fatal,2025,J,Information and communication,
+fatal,2025,K,Financial and insurance activities,
+fatal,2025,L,Real estate activities,2
+fatal,2025,M,"Professional, scientific and technical activities",1
+fatal,2025,N,Administrative and support service activities,3
+fatal,2025,O,Public administration and defence; compulsory social security,
+fatal,2025,P,Education,1
+fatal,2025,Q,Human health and social work activities,1
+fatal,2025,R,"Arts, entertainment and recreation",
+fatal,2025,S,Other service activities,
+rate_per_10000,2010,TOTAL,Total,63.0
+rate_per_10000,2010,A,"Agriculture, forestry and fishing",69.8
+rate_per_10000,2010,B,Mining and quarrying,72.6
+rate_per_10000,2010,C,Manufacturing,94.1
+rate_per_10000,2010,D,"Electricity, gas, steam and air conditioning supply",59.4
+rate_per_10000,2010,E,"Water supply; sewerage, waste management and remediation activities",134.4
+rate_per_10000,2010,F,Construction,48.2
+rate_per_10000,2010,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,58.2
+rate_per_10000,2010,H,Transportation and storage,107.0
+rate_per_10000,2010,I,Accommodation and food service activities,41.4
+rate_per_10000,2010,J,Information and communication,16.6
+rate_per_10000,2010,K,Financial and insurance activities,18.7
+rate_per_10000,2010,L,Real estate activities,76.2
+rate_per_10000,2010,M,"Professional, scientific and technical activities",23.2
+rate_per_10000,2010,N,Administrative and support service activities,60.9
+rate_per_10000,2010,O,Public administration and defence; compulsory social security,41.3
+rate_per_10000,2010,P,Education,32.3
+rate_per_10000,2010,Q,Human health and social work activities,56.7
+rate_per_10000,2010,R,"Arts, entertainment and recreation",37.1
+rate_per_10000,2010,S,Other service activities,34.4
+rate_per_10000,2011,TOTAL,Total,54.4
+rate_per_10000,2011,A,"Agriculture, forestry and fishing",51.2
+rate_per_10000,2011,B,Mining and quarrying,58.6
+rate_per_10000,2011,C,Manufacturing,82.1
+rate_per_10000,2011,D,"Electricity, gas, steam and air conditioning supply",46.7
+rate_per_10000,2011,E,"Water supply; sewerage, waste management and remediation activities",95.2
+rate_per_10000,2011,F,Construction,42.7
+rate_per_10000,2011,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,51.2
+rate_per_10000,2011,H,Transportation and storage,91.6
+rate_per_10000,2011,I,Accommodation and food service activities,32.7
+rate_per_10000,2011,J,Information and communication,11.6
+rate_per_10000,2011,K,Financial and insurance activities,16.9
+rate_per_10000,2011,L,Real estate activities,62.6
+rate_per_10000,2011,M,"Professional, scientific and technical activities",22.1
+rate_per_10000,2011,N,Administrative and support service activities,61.6
+rate_per_10000,2011,O,Public administration and defence; compulsory social security,32.1
+rate_per_10000,2011,P,Education,28.4
+rate_per_10000,2011,Q,Human health and social work activities,48.6
+rate_per_10000,2011,R,"Arts, entertainment and recreation",29.2
+rate_per_10000,2011,S,Other service activities,32.7
+rate_per_10000,2012,TOTAL,Total,52.3
+rate_per_10000,2012,A,"Agriculture, forestry and fishing",57.3
+rate_per_10000,2012,B,Mining and quarrying,51.0
+rate_per_10000,2012,C,Manufacturing,79.5
+rate_per_10000,2012,D,"Electricity, gas, steam and air conditioning supply",50.6
+rate_per_10000,2012,E,"Water supply; sewerage, waste management and remediation activities",85.0
+rate_per_10000,2012,F,Construction,43.1
+rate_per_10000,2012,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,48.9
+rate_per_10000,2012,H,Transportation and storage,90.3
+rate_per_10000,2012,I,Accommodation and food service activities,31.7
+rate_per_10000,2012,J,Information and communication,13.5
+rate_per_10000,2012,K,Financial and insurance activities,11.8
+rate_per_10000,2012,L,Real estate activities,68.5
+rate_per_10000,2012,M,"Professional, scientific and technical activities",16.0
+rate_per_10000,2012,N,Administrative and support service activities,43.7
+rate_per_10000,2012,O,Public administration and defence; compulsory social security,41.4
+rate_per_10000,2012,P,Education,25.1
+rate_per_10000,2012,Q,Human health and social work activities,45.8
+rate_per_10000,2012,R,"Arts, entertainment and recreation",27.5
+rate_per_10000,2012,S,Other service activities,23.7
+rate_per_10000,2013,TOTAL,Total,51.4
+rate_per_10000,2013,A,"Agriculture, forestry and fishing",51.7
+rate_per_10000,2013,B,Mining and quarrying,147.0
+rate_per_10000,2013,C,Manufacturing,80.1
+rate_per_10000,2013,D,"Electricity, gas, steam and air conditioning supply",25.7
+rate_per_10000,2013,E,"Water supply; sewerage, waste management and remediation activities",88.6
+rate_per_10000,2013,F,Construction,37.6
+rate_per_10000,2013,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,46.9
+rate_per_10000,2013,H,Transportation and storage,92.7
+rate_per_10000,2013,I,Accommodation and food service activities,35.3
+rate_per_10000,2013,J,Information and communication,10.2
+rate_per_10000,2013,K,Financial and insurance activities,11.8
+rate_per_10000,2013,L,Real estate activities,58.2
+rate_per_10000,2013,M,"Professional, scientific and technical activities",12.9
+rate_per_10000,2013,N,Administrative and support service activities,51.4
+rate_per_10000,2013,O,Public administration and defence; compulsory social security,36.0
+rate_per_10000,2013,P,Education,21.5
+rate_per_10000,2013,Q,Human health and social work activities,46.9
+rate_per_10000,2013,R,"Arts, entertainment and recreation",40.8
+rate_per_10000,2013,S,Other service activities,23.1
+rate_per_10000,2014,TOTAL,Total,55.4
+rate_per_10000,2014,A,"Agriculture, forestry and fishing",60.2
+rate_per_10000,2014,B,Mining and quarrying,103.7
+rate_per_10000,2014,C,Manufacturing,82.8
+rate_per_10000,2014,D,"Electricity, gas, steam and air conditioning supply",25.1
+rate_per_10000,2014,E,"Water supply; sewerage, waste management and remediation activities",118.0
+rate_per_10000,2014,F,Construction,37.7
+rate_per_10000,2014,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,48.5
+rate_per_10000,2014,H,Transportation and storage,110.7
+rate_per_10000,2014,I,Accommodation and food service activities,40.1
+rate_per_10000,2014,J,Information and communication,12.0
+rate_per_10000,2014,K,Financial and insurance activities,11.9
+rate_per_10000,2014,L,Real estate activities,54.5
+rate_per_10000,2014,M,"Professional, scientific and technical activities",14.5
+rate_per_10000,2014,N,Administrative and support service activities,61.0
+rate_per_10000,2014,O,Public administration and defence; compulsory social security,36.0
+rate_per_10000,2014,P,Education,24.0
+rate_per_10000,2014,Q,Human health and social work activities,52.7
+rate_per_10000,2014,R,"Arts, entertainment and recreation",33.7
+rate_per_10000,2014,S,Other service activities,23.7
+rate_per_10000,2015,TOTAL,Total,57.6
+rate_per_10000,2015,A,"Agriculture, forestry and fishing",55.4
+rate_per_10000,2015,B,Mining and quarrying,48.9
+rate_per_10000,2015,C,Manufacturing,90.3
+rate_per_10000,2015,D,"Electricity, gas, steam and air conditioning supply",24.6
+rate_per_10000,2015,E,"Water supply; sewerage, waste management and remediation activities",140.6
+rate_per_10000,2015,F,Construction,36.7
+rate_per_10000,2015,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,52.2
+rate_per_10000,2015,H,Transportation and storage,110.8
+rate_per_10000,2015,I,Accommodation and food service activities,38.4
+rate_per_10000,2015,J,Information and communication,9.3
+rate_per_10000,2015,K,Financial and insurance activities,12.6
+rate_per_10000,2015,L,Real estate activities,68.1
+rate_per_10000,2015,M,"Professional, scientific and technical activities",14.8
+rate_per_10000,2015,N,Administrative and support service activities,52.8
+rate_per_10000,2015,O,Public administration and defence; compulsory social security,36.3
+rate_per_10000,2015,P,Education,26.1
+rate_per_10000,2015,Q,Human health and social work activities,56.1
+rate_per_10000,2015,R,"Arts, entertainment and recreation",30.2
+rate_per_10000,2015,S,Other service activities,22.1
+rate_per_10000,2016,TOTAL,Total,60.9
+rate_per_10000,2016,A,"Agriculture, forestry and fishing",57.2
+rate_per_10000,2016,B,Mining and quarrying,6.4
+rate_per_10000,2016,C,Manufacturing,96.3
+rate_per_10000,2016,D,"Electricity, gas, steam and air conditioning supply",30.9
+rate_per_10000,2016,E,"Water supply; sewerage, waste management and remediation activities",157.2
+rate_per_10000,2016,F,Construction,34.7
+rate_per_10000,2016,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,56.4
+rate_per_10000,2016,H,Transportation and storage,114.2
+rate_per_10000,2016,I,Accommodation and food service activities,38.8
+rate_per_10000,2016,J,Information and communication,11.6
+rate_per_10000,2016,K,Financial and insurance activities,13.4
+rate_per_10000,2016,L,Real estate activities,64.1
+rate_per_10000,2016,M,"Professional, scientific and technical activities",17.0
+rate_per_10000,2016,N,Administrative and support service activities,54.5
+rate_per_10000,2016,O,Public administration and defence; compulsory social security,38.0
+rate_per_10000,2016,P,Education,28.5
+rate_per_10000,2016,Q,Human health and social work activities,59.4
+rate_per_10000,2016,R,"Arts, entertainment and recreation",32.0
+rate_per_10000,2016,S,Other service activities,25.9
+rate_per_10000,2017,TOTAL,Total,60.3
+rate_per_10000,2017,A,"Agriculture, forestry and fishing",43.2
+rate_per_10000,2017,B,Mining and quarrying,5.8
+rate_per_10000,2017,C,Manufacturing,95.0
+rate_per_10000,2017,D,"Electricity, gas, steam and air conditioning supply",36.3
+rate_per_10000,2017,E,"Water supply; sewerage, waste management and remediation activities",178.5
+rate_per_10000,2017,F,Construction,33.3
+rate_per_10000,2017,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,52.4
+rate_per_10000,2017,H,Transportation and storage,114.9
+rate_per_10000,2017,I,Accommodation and food service activities,37.6
+rate_per_10000,2017,J,Information and communication,10.6
+rate_per_10000,2017,K,Financial and insurance activities,13.0
+rate_per_10000,2017,L,Real estate activities,58.8
+rate_per_10000,2017,M,"Professional, scientific and technical activities",15.8
+rate_per_10000,2017,N,Administrative and support service activities,55.2
+rate_per_10000,2017,O,Public administration and defence; compulsory social security,36.0
+rate_per_10000,2017,P,Education,30.1
+rate_per_10000,2017,Q,Human health and social work activities,59.5
+rate_per_10000,2017,R,"Arts, entertainment and recreation",35.4
+rate_per_10000,2017,S,Other service activities,29.9
+rate_per_10000,2018,TOTAL,Total,59.0
+rate_per_10000,2018,A,"Agriculture, forestry and fishing",42.9
+rate_per_10000,2018,B,Mining and quarrying,7.8
+rate_per_10000,2018,C,Manufacturing,95.7
+rate_per_10000,2018,D,"Electricity, gas, steam and air conditioning supply",23.2
+rate_per_10000,2018,E,"Water supply; sewerage, waste management and remediation activities",175.4
+rate_per_10000,2018,F,Construction,33.8
+rate_per_10000,2018,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,56.9
+rate_per_10000,2018,H,Transportation and storage,117.5
+rate_per_10000,2018,I,Accommodation and food service activities,40.7
+rate_per_10000,2018,J,Information and communication,12.8
+rate_per_10000,2018,K,Financial and insurance activities,10.3
+rate_per_10000,2018,L,Real estate activities,64.3
+rate_per_10000,2018,M,"Professional, scientific and technical activities",16.6
+rate_per_10000,2018,N,Administrative and support service activities,55.0
+rate_per_10000,2018,O,Public administration and defence; compulsory social security,23.6
+rate_per_10000,2018,P,Education,27.7
+rate_per_10000,2018,Q,Human health and social work activities,56.0
+rate_per_10000,2018,R,"Arts, entertainment and recreation",34.0
+rate_per_10000,2018,S,Other service activities,29.3
+rate_per_10000,2019,TOTAL,Total,57.7
+rate_per_10000,2019,A,"Agriculture, forestry and fishing",46.3
+rate_per_10000,2019,B,Mining and quarrying,10.5
+rate_per_10000,2019,C,Manufacturing,92.4
+rate_per_10000,2019,D,"Electricity, gas, steam and air conditioning supply",28.6
+rate_per_10000,2019,E,"Water supply; sewerage, waste management and remediation activities",186.2
+rate_per_10000,2019,F,Construction,36.9
+rate_per_10000,2019,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,52.9
+rate_per_10000,2019,H,Transportation and storage,110.2
+rate_per_10000,2019,I,Accommodation and food service activities,42.8
+rate_per_10000,2019,J,Information and communication,14.5
+rate_per_10000,2019,K,Financial and insurance activities,10.2
+rate_per_10000,2019,L,Real estate activities,51.9
+rate_per_10000,2019,M,"Professional, scientific and technical activities",16.3
+rate_per_10000,2019,N,Administrative and support service activities,58.4
+rate_per_10000,2019,O,Public administration and defence; compulsory social security,22.1
+rate_per_10000,2019,P,Education,27.8
+rate_per_10000,2019,Q,Human health and social work activities,54.9
+rate_per_10000,2019,R,"Arts, entertainment and recreation",31.9
+rate_per_10000,2019,S,Other service activities,29.8
+rate_per_10000,2020,TOTAL,Total,49.9
+rate_per_10000,2020,A,"Agriculture, forestry and fishing",41.1
+rate_per_10000,2020,B,Mining and quarrying,11.7
+rate_per_10000,2020,C,Manufacturing,81.1
+rate_per_10000,2020,D,"Electricity, gas, steam and air conditioning supply",24.7
+rate_per_10000,2020,E,"Water supply; sewerage, waste management and remediation activities",168.6
+rate_per_10000,2020,F,Construction,34.6
+rate_per_10000,2020,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,41.8
+rate_per_10000,2020,H,Transportation and storage,114.9
+rate_per_10000,2020,I,Accommodation and food service activities,28.7
+rate_per_10000,2020,J,Information and communication,8.8
+rate_per_10000,2020,K,Financial and insurance activities,7.9
+rate_per_10000,2020,L,Real estate activities,58.6
+rate_per_10000,2020,M,"Professional, scientific and technical activities",9.2
+rate_per_10000,2020,N,Administrative and support service activities,54.3
+rate_per_10000,2020,O,Public administration and defence; compulsory social security,19.3
+rate_per_10000,2020,P,Education,21.0
+rate_per_10000,2020,Q,Human health and social work activities,48.8
+rate_per_10000,2020,R,"Arts, entertainment and recreation",29.7
+rate_per_10000,2020,S,Other service activities,21.0
+rate_per_10000,2021,TOTAL,Total,52.9
+rate_per_10000,2021,A,"Agriculture, forestry and fishing",44.2
+rate_per_10000,2021,B,Mining and quarrying,16.7
+rate_per_10000,2021,C,Manufacturing,86.7
+rate_per_10000,2021,D,"Electricity, gas, steam and air conditioning supply",24.1
+rate_per_10000,2021,E,"Water supply; sewerage, waste management and remediation activities",185.6
+rate_per_10000,2021,F,Construction,37.0
+rate_per_10000,2021,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,50.8
+rate_per_10000,2021,H,Transportation and storage,114.9
+rate_per_10000,2021,I,Accommodation and food service activities,35.8
+rate_per_10000,2021,J,Information and communication,8.4
+rate_per_10000,2021,K,Financial and insurance activities,6.5
+rate_per_10000,2021,L,Real estate activities,60.5
+rate_per_10000,2021,M,"Professional, scientific and technical activities",8.2
+rate_per_10000,2021,N,Administrative and support service activities,55.0
+rate_per_10000,2021,O,Public administration and defence; compulsory social security,18.1
+rate_per_10000,2021,P,Education,21.5
+rate_per_10000,2021,Q,Human health and social work activities,54.9
+rate_per_10000,2021,R,"Arts, entertainment and recreation",31.4
+rate_per_10000,2021,S,Other service activities,27.2
+rate_per_10000,2022,TOTAL,Total,51.5
+rate_per_10000,2022,A,"Agriculture, forestry and fishing",44.4
+rate_per_10000,2022,B,Mining and quarrying,15.2
+rate_per_10000,2022,C,Manufacturing,83.7
+rate_per_10000,2022,D,"Electricity, gas, steam and air conditioning supply",21.3
+rate_per_10000,2022,E,"Water supply; sewerage, waste management and remediation activities",169.5
+rate_per_10000,2022,F,Construction,34.7
+rate_per_10000,2022,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,49.1
+rate_per_10000,2022,H,Transportation and storage,110.4
+rate_per_10000,2022,I,Accommodation and food service activities,40.3
+rate_per_10000,2022,J,Information and communication,9.4
+rate_per_10000,2022,K,Financial and insurance activities,6.3
+rate_per_10000,2022,L,Real estate activities,41.9
+rate_per_10000,2022,M,"Professional, scientific and technical activities",7.0
+rate_per_10000,2022,N,Administrative and support service activities,63.6
+rate_per_10000,2022,O,Public administration and defence; compulsory social security,18.6
+rate_per_10000,2022,P,Education,25.7
+rate_per_10000,2022,Q,Human health and social work activities,49.2
+rate_per_10000,2022,R,"Arts, entertainment and recreation",29.1
+rate_per_10000,2022,S,Other service activities,31.9
+rate_per_10000,2023,TOTAL,Total,50.2
+rate_per_10000,2023,A,"Agriculture, forestry and fishing",45.2
+rate_per_10000,2023,B,Mining and quarrying,22.1
+rate_per_10000,2023,C,Manufacturing,79.6
+rate_per_10000,2023,D,"Electricity, gas, steam and air conditioning supply",27.3
+rate_per_10000,2023,E,"Water supply; sewerage, waste management and remediation activities",202.5
+rate_per_10000,2023,F,Construction,31.7
+rate_per_10000,2023,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,45.3
+rate_per_10000,2023,H,Transportation and storage,107.2
+rate_per_10000,2023,I,Accommodation and food service activities,42.4
+rate_per_10000,2023,J,Information and communication,7.2
+rate_per_10000,2023,K,Financial and insurance activities,6.9
+rate_per_10000,2023,L,Real estate activities,45.7
+rate_per_10000,2023,M,"Professional, scientific and technical activities",9.2
+rate_per_10000,2023,N,Administrative and support service activities,58.6
+rate_per_10000,2023,O,Public administration and defence; compulsory social security,19.8
+rate_per_10000,2023,P,Education,23.6
+rate_per_10000,2023,Q,Human health and social work activities,51.6
+rate_per_10000,2023,R,"Arts, entertainment and recreation",30.7
+rate_per_10000,2023,S,Other service activities,33.2
+rate_per_10000,2024,TOTAL,Total,48.7
+rate_per_10000,2024,A,"Agriculture, forestry and fishing",45.5
+rate_per_10000,2024,B,Mining and quarrying,8.0
+rate_per_10000,2024,C,Manufacturing,75.4
+rate_per_10000,2024,D,"Electricity, gas, steam and air conditioning supply",20.5
+rate_per_10000,2024,E,"Water supply; sewerage, waste management and remediation activities",176.2
+rate_per_10000,2024,F,Construction,32.7
+rate_per_10000,2024,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,47.0
+rate_per_10000,2024,H,Transportation and storage,110.5
+rate_per_10000,2024,I,Accommodation and food service activities,43.6
+rate_per_10000,2024,J,Information and communication,6.3
+rate_per_10000,2024,K,Financial and insurance activities,4.9
+rate_per_10000,2024,L,Real estate activities,48.8
+rate_per_10000,2024,M,"Professional, scientific and technical activities",9.8
+rate_per_10000,2024,N,Administrative and support service activities,52.4
+rate_per_10000,2024,O,Public administration and defence; compulsory social security,20.4
+rate_per_10000,2024,P,Education,22.1
+rate_per_10000,2024,Q,Human health and social work activities,49.9
+rate_per_10000,2024,R,"Arts, entertainment and recreation",27.4
+rate_per_10000,2024,S,Other service activities,31.2
+rate_per_10000,2025,TOTAL,Total,51.9
+rate_per_10000,2025,A,"Agriculture, forestry and fishing",46.2
+rate_per_10000,2025,B,Mining and quarrying,10.3
+rate_per_10000,2025,C,Manufacturing,81.5
+rate_per_10000,2025,D,"Electricity, gas, steam and air conditioning supply",37.5
+rate_per_10000,2025,E,"Water supply; sewerage, waste management and remediation activities",160.8
+rate_per_10000,2025,F,Construction,33.4
+rate_per_10000,2025,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,48.9
+rate_per_10000,2025,H,Transportation and storage,121.4
+rate_per_10000,2025,I,Accommodation and food service activities,47.4
+rate_per_10000,2025,J,Information and communication,5.8
+rate_per_10000,2025,K,Financial and insurance activities,5.5
+rate_per_10000,2025,L,Real estate activities,55.0
+rate_per_10000,2025,M,"Professional, scientific and technical activities",8.8
+rate_per_10000,2025,N,Administrative and support service activities,64.2
+rate_per_10000,2025,O,Public administration and defence; compulsory social security,20.3
+rate_per_10000,2025,P,Education,24.3
+rate_per_10000,2025,Q,Human health and social work activities,49.6
+rate_per_10000,2025,R,"Arts, entertainment and recreation",38.2
+rate_per_10000,2025,S,Other service activities,35.7

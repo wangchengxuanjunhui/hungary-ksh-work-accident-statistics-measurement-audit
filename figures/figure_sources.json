@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-29",
+  "dpi": 600,
+  "script": "_src/round027_hungary/stage3/make_figures_hu.py",
+  "generated_script_sha256": "61412e63f695630ba8eaaddfb59507e45c35fa9c0997e05939418215d4733177",
+  "source_results": "阶段2-B-匈牙利工作事故统计测量审计/results_stage2.json",
+  "source_results_sha256": "44b47bd1bd908562473be61530e932eaeef18ba0fd5fadf29f55c881cd617abb",
+  "captions_file": "figure_captions.md",
+  "captions_sha256": "671a394c2da26d74fd4908cc97eced1047069a7ab6983a239926fc8aa6ce41b2",
+  "captions_bytes": 1729,
+  "figures": {
+    "Figure1": {
+      "png": {
+        "file": "Figure1_Hungary_annual_series_breaks.png",
+        "bytes": 782000,
+        "sha256": "1427b026924ba236fb67a3d4ce9ed79f1805a519fbdf16ffb4565dc308883d9a",
+        "width_px": 4016,
+        "height_px": 5520,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure1_Hungary_annual_series_breaks.tif",
+        "bytes": 1216460,
+        "sha256": "0778896094a6177e81981a677c6353b59137ffb7a83406d7a72ff4cfec1ee790",
+        "width_px": 4016,
+        "height_px": 5520,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure1_source.csv",
+      "source_csv_bytes": 4449,
+      "source_csv_sha256": "8ac58dbed572e3c9de1929bb224707302d86b5800ed7657a16eac00f13213fb2",
+      "source_csv_rows": 144,
+      "source_panels": [
+        "annual_ege0042_1990_2025.csv"
+      ],
+      "panels": "A accidents, B rate and implied denominator, C fatal"
+    },
+    "Figure2": {
+      "png": {
+        "file": "Figure2_Hungary_source_reconciliation_closure.png",
+        "bytes": 425558,
+        "sha256": "fd165a81e79bcd50065b3db34a21ffd88d7c421fb150813b608c5033cd5a3587",
+        "width_px": 4016,
+        "height_px": 4920,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure2_Hungary_source_reconciliation_closure.tif",
+        "bytes": 887684,
+        "sha256": "7d80cc01d685a1cd03567471c9422ac656652efadf6f43ae1bfd4eeed3dde81a",
+        "width_px": 4016,
+        "height_px": 4920,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure2_source.csv",
+      "source_csv_bytes": 320,
+      "source_csv_sha256": "b401e9b96dcf3836f6832a8f2bce4d115f6288acb4f7503798473cc3939f722c",
+      "source_csv_rows": 16,
+      "source_panels": [
+        "reconciliation_ege0042_ege0043.csv",
+        "industry_closure_residuals.csv"
+      ],
+      "panels": "A accident difference ege0042 - ege0043, B fatal difference, C industry closure residual"
+    },
+    "Figure3": {
+      "png": {
+        "file": "Figure3_Hungary_vs_Eurostat_ESAW.png",
+        "bytes": 748775,
+        "sha256": "59608e1ff64fc20733f60177b1c1b431981acb9c2c17d92c99d2f883afcebbc3",
+        "width_px": 4016,
+        "height_px": 5280,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure3_Hungary_vs_Eurostat_ESAW.tif",
+        "bytes": 1112956,
+        "sha256": "6db0e912cfee84eb333d107c658b09c2cd0a60b3ea9fb207006823c1329d36b5",
+        "width_px": 4016,
+        "height_px": 5280,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure3_source.csv",
+      "source_csv_bytes": 941,
+      "source_csv_sha256": "51cdff942293b3e66c00bc722dec4779c281c9e96d95e737e6123e86824fe4ad",
+      "source_csv_rows": 15,
+      "source_panels": [
+        "external_eurostat_esaw_panel.csv"
+      ],
+      "panels": "A totals, B percentage difference, C fatal counts"
+    }
+  }
+}

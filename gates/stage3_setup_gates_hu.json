@@ -1,0 +1,63 @@
+{
+  "task": "round-027 Hungary stage 3 setup docs",
+  "generated_at": "2026-12-29 10:53:10",
+  "docs": {
+    "创新性评估.md": {
+      "bytes": 15189,
+      "sha256": "c7331e53645e82f749f7c3138d3f1629f18223a0989865e4a4df01b78be46dee",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 6670\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true,
+        "log": "writing_check_创新性评估_20261229.log"
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\创新性评估.md（7747 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+        "log": "gate_text_创新性评估_20261229.log"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "reason": "无阻断项、无警告项",
+        "ai_score": 46.1,
+        "ai_risk": "low",
+        "passed": true,
+        "log": "writing_gate_创新性评估_20261229.log"
+      },
+      "all_pass": true
+    },
+    "目标刊推荐.md": {
+      "bytes": 18025,
+      "sha256": "94276a04e54683ea5ae746bc766d91b5b61d45553ecc9d83f02f77e207ec9dbb",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 10106\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true,
+        "log": "writing_check_目标刊推荐_20261229.log"
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\目标刊推荐.md（11612 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+        "log": "gate_text_目标刊推荐_20261229.log"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "reason": "无阻断项、无警告项",
+        "ai_score": 53.6,
+        "ai_risk": "low",
+        "passed": true,
+        "log": "writing_gate_目标刊推荐_20261229.log"
+      },
+      "all_pass": true
+    }
+  },
+  "all_passed": true
+}

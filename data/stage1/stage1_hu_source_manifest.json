@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-29 10:03:07",
+  "files": [
+    {
+      "name": "hu_ege0042.html",
+      "url": "https://www.ksh.hu/stadat_files/ege/hu/ege0042.html",
+      "title": "STADAT 4.1.1.45 Munkabalesetek, otthoni balesetek és tűzesetek",
+      "status": 200,
+      "bytes": 30061,
+      "sha256": "1cd737db295ea128317be74c3743a617c9baef01fa18a6d3a5758c008d2f8665",
+      "elapsed": 1.42,
+      "radar_cache_bytes": 30526,
+      "radar_cache_sha256": "814fb395891aa860dfd4816a92a7116059096eaba2052e182175eeac677aa86b",
+      "identical_to_radar_cache": false
+    },
+    {
+      "name": "hu_ege0043.html",
+      "url": "https://www.ksh.hu/stadat_files/ege/hu/ege0043.html",
+      "title": "STADAT 4.1.1.46 A munkabalesetek száma nemzetgazdasági ágak szerint",
+      "status": 200,
+      "bytes": 66885,
+      "sha256": "2d52837cd03b4b969ece7a17be6f6db4aa0f8e163a8b32d71aa0f61b96b65f42",
+      "elapsed": 1.24,
+      "radar_cache_bytes": 67563,
+      "radar_cache_sha256": "bb6b59785de5b9d2cfb8f737172f6c8a359ce54e90ee9ed59b85378352c699d3",
+      "identical_to_radar_cache": false
+    },
+    {
+      "name": "hu_ege0043_en.html",
+      "url": "https://www.ksh.hu/stadat_files/ege/en/ege0043.html",
+      "title": "STADAT 4.1.1.46 EN",
+      "status": 200,
+      "bytes": 63994,
+      "sha256": "2208ea55309440a1746aaa2b29a79cb4ee0b5a9a18d00f5ee7691b7d57d4fb34",
+      "elapsed": 1.68,
+      "radar_cache_bytes": 63997,
+      "radar_cache_sha256": "c6b75be9cc3f923a911779f1c33554fe9bf6b6ebe38ef291eee8f0763e0033b4",
+      "identical_to_radar_cache": false
+    },
+    {
+      "name": "hu_statevk2025_3_4.pdf",
+      "url": "https://www.ksh.hu/evkonyvek/2025/magyar-statisztikai-evkonyv-2025/pdf/statevk2025_3_4.pdf",
+      "title": "Magyar statisztikai évkönyv 2025 fejezet 3.4",
+      "status": 200,
+      "bytes": 635550,
+      "sha256": "e1becc50f50df53e082b324a7d1f12c866442bfd6ea374c3bb24a97e550ba763",
+      "elapsed": 8.13,
+      "radar_cache_bytes": 635550,
+      "radar_cache_sha256": "e1becc50f50df53e082b324a7d1f12c866442bfd6ea374c3bb24a97e550ba763",
+      "identical_to_radar_cache": true
+    },
+    {
+      "name": "hu_ege_modsz.html",
+      "url": "https://www.ksh.hu/docs/hun/modsz/ege_modsz.html",
+      "title": "KSH Egészségügy, balesetek módszertan (HU)",
+      "status": 200,
+      "bytes": 49486,
+      "sha256": "5d684555c837ba75278954cb2df83a4bb1a71993c2f287e262c6c666e61d8cb3",
+      "elapsed": 1.36,
+      "identical_to_radar_cache": null
+    },
+    {
+      "name": "hu_ege_meth.html",
+      "url": "https://www.ksh.hu/docs/eng/modsz/ege_meth.html",
+      "title": "KSH Health, accidents methodology (EN)",
+      "status": 200,
+      "bytes": 44658,
+      "sha256": "f003b97c9c1a1655f28198a9f9d75feb4080821e886d7526b465becbb30affc8",
+      "elapsed": 1.39,
+      "identical_to_radar_cache": null
+    },
+    {
+      "name": "hu_meta_ADAC.html",
+      "url": "https://www.ksh.hu/apps/meta.objektum?p_lang=HU&p_menu_id=110&p_ot_id=100&p_obj_id=ADAC",
+      "title": "KSH meta ADAC (Balesetek)",
+      "status": 200,
+      "bytes": 32162,
+      "sha256": "70bd1f932963bd87a65ea8dc0d823693bc0c426ca938e2f5d09ca35960606f79",
+      "elapsed": 1.48,
+      "identical_to_radar_cache": null
+    },
+    {
+      "name": "hu_meta_0581.html",
+      "url": "https://www.ksh.hu/apps/meta.objektum?p_lang=HU&p_menu_id=310&p_ot_id=300&p_obj_id=0581",
+      "title": "KSH meta 0581",
+      "status": 200,
+      "bytes": 4231,
+      "sha256": "d0d5a67a2410ff7b58fadee79cadfa25901c0cec4923a99bec90ddb6554d90c6",
+      "elapsed": 1.1,
+      "identical_to_radar_cache": null
+    }
+  ]
+}

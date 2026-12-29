@@ -1,0 +1,1943 @@
+{
+  "source_sha": {
+    "hu_ege0042.html": "1cd737db295ea128317be74c3743a617c9baef01fa18a6d3a5758c008d2f8665",
+    "hu_ege0043_en.html": "2208ea55309440a1746aaa2b29a79cb4ee0b5a9a18d00f5ee7691b7d57d4fb34",
+    "hu_statevk2025_3_4.pdf": "e1becc50f50df53e082b324a7d1f12c866442bfd6ea374c3bb24a97e550ba763"
+  },
+  "ege0042": [
+    {
+      "year": 1990,
+      "accidents_total": 88684,
+      "rate_per_1000": 35.6,
+      "fatal_work": 428,
+      "fatal_home": 4241,
+      "fires_total": 13224,
+      "fires_dead": null,
+      "fires_injured": null,
+      "raw": [
+        "1990",
+        "88 684",
+        "35,6",
+        "428",
+        "4 241",
+        "13 224",
+        "..",
+        ".."
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 1991,
+      "accidents_total": 76325,
+      "rate_per_1000": 33.3,
+      "fatal_work": 362,
+      "fatal_home": 4251,
+      "fires_total": 17450,
+      "fires_dead": null,
+      "fires_injured": null,
+      "raw": [
+        "1991",
+        "76 325",
+        "33,3",
+        "362",
+        "4 251",
+        "17 450",
+        "..",
+        ".."
+      ],
+      "blue_cols": [],
+      "top_cols": [
+        5
+      ]
+    },
+    {
+      "year": 1992,
+      "accidents_total": 55223,
+      "rate_per_1000": 29.6,
+      "fatal_work": 292,
+      "fatal_home": 4297,
+      "fires_total": 29636,
+      "fires_dead": null,
+      "fires_injured": null,
+      "raw": [
+        "1992",
+        "55 223",
+        "29,6",
+        "292",
+        "4 297",
+        "29 636",
+        "..",
+        ".."
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 1993,
+      "accidents_total": 50554,
+      "rate_per_1000": 30.6,
+      "fatal_work": 243,
+      "fatal_home": 4462,
+      "fires_total": 22139,
+      "fires_dead": null,
+      "fires_injured": null,
+      "raw": [
+        "1993",
+        "50 554",
+        "30,6",
+        "243",
+        "4 462",
+        "22 139",
+        "..",
+        ".."
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 1994,
+      "accidents_total": 35919,
+      "rate_per_1000": 11.8,
+      "fatal_work": 151,
+      "fatal_home": 4180,
+      "fires_total": 21409,
+      "fires_dead": 221,
+      "fires_injured": 426,
+      "raw": [
+        "1994",
+        "35 919",
+        "11,8",
+        "151",
+        "4 180",
+        "21 409",
+        "221",
+        "426"
+      ],
+      "blue_cols": [],
+      "top_cols": [
+        2
+      ]
+    },
+    {
+      "year": 1995,
+      "accidents_total": 33471,
+      "rate_per_1000": 11.2,
+      "fatal_work": 176,
+      "fatal_home": 4042,
+      "fires_total": 22254,
+      "fires_dead": 197,
+      "fires_injured": 461,
+      "raw": [
+        "1995",
+        "33 471",
+        "11,2",
+        "176",
+        "4 042",
+        "22 254",
+        "197",
+        "461"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 1996,
+      "accidents_total": 30910,
+      "rate_per_1000": 10.4,
+      "fatal_work": 151,
+      "fatal_home": 3743,
+      "fires_total": 19912,
+      "fires_dead": 177,
+      "fires_injured": 502,
+      "raw": [
+        "1996",
+        "30 910",
+        "10,4",
+        "151",
+        "3 743",
+        "19 912",
+        "177",
+        "502"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 1997,
+      "accidents_total": 28896,
+      "rate_per_1000": 9.7,
+      "fatal_work": 149,
+      "fatal_home": 3509,
+      "fires_total": 26728,
+      "fires_dead": 177,
+      "fires_injured": 576,
+      "raw": [
+        "1997",
+        "28 896",
+        "9,7",
+        "149",
+        "3 509",
+        "26 728",
+        "177",
+        "576"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 1998,
+      "accidents_total": 28688,
+      "rate_per_1000": 9.3,
+      "fatal_work": 168,
+      "fatal_home": 3517,
+      "fires_total": 27453,
+      "fires_dead": 170,
+      "fires_injured": 638,
+      "raw": [
+        "1998",
+        "28 688",
+        "9,3",
+        "168",
+        "3 517",
+        "27 453",
+        "170",
+        "638"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 1999,
+      "accidents_total": 28116,
+      "rate_per_1000": 8.7,
+      "fatal_work": 161,
+      "fatal_home": 3500,
+      "fires_total": 16059,
+      "fires_dead": 145,
+      "fires_injured": 538,
+      "raw": [
+        "1999",
+        "28 116",
+        "8,7",
+        "161",
+        "3 500",
+        "16 059",
+        "145",
+        "538"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2000,
+      "accidents_total": 28220,
+      "rate_per_1000": 8.6,
+      "fatal_work": 153,
+      "fatal_home": 3059,
+      "fires_total": 28427,
+      "fires_dead": 135,
+      "fires_injured": 646,
+      "raw": [
+        "2000",
+        "28 220",
+        "8,6",
+        "153",
+        "3 059",
+        "28 427",
+        "135",
+        "646"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2001,
+      "accidents_total": 26369,
+      "rate_per_1000": 8.0,
+      "fatal_work": 128,
+      "fatal_home": 2916,
+      "fires_total": 21425,
+      "fires_dead": 149,
+      "fires_injured": 520,
+      "raw": [
+        "2001",
+        "26 369",
+        "8,0",
+        "128",
+        "2 916",
+        "21 425",
+        "149",
+        "520"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2002,
+      "accidents_total": 26072,
+      "rate_per_1000": 7.8,
+      "fatal_work": 170,
+      "fatal_home": 2932,
+      "fires_total": 27707,
+      "fires_dead": 136,
+      "fires_injured": 563,
+      "raw": [
+        "2002",
+        "26 072",
+        "7,8",
+        "170",
+        "2 932",
+        "27 707",
+        "136",
+        "563"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2003,
+      "accidents_total": 26392,
+      "rate_per_1000": 7.8,
+      "fatal_work": 135,
+      "fatal_home": 2993,
+      "fires_total": 27311,
+      "fires_dead": 164,
+      "fires_injured": 627,
+      "raw": [
+        "2003",
+        "26 392",
+        "7,8",
+        "135",
+        "2 993",
+        "27 311",
+        "164",
+        "627"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2004,
+      "accidents_total": 24355,
+      "rate_per_1000": 7.3,
+      "fatal_work": 163,
+      "fatal_home": 2845,
+      "fires_total": 18757,
+      "fires_dead": 157,
+      "fires_injured": 24,
+      "raw": [
+        "2004",
+        "24 355",
+        "7,3",
+        "163",
+        "2 845",
+        "18 757",
+        "157",
+        "24"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2005,
+      "accidents_total": 24346,
+      "rate_per_1000": 7.2,
+      "fatal_work": 130,
+      "fatal_home": 2098,
+      "fires_total": 21458,
+      "fires_dead": 152,
+      "fires_injured": 604,
+      "raw": [
+        "2005",
+        "24 346",
+        "7,2",
+        "130",
+        "2 098",
+        "21 458",
+        "152",
+        "604"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2006,
+      "accidents_total": 23038,
+      "rate_per_1000": 6.7,
+      "fatal_work": 125,
+      "fatal_home": 1845,
+      "fires_total": 21834,
+      "fires_dead": 32,
+      "fires_injured": 208,
+      "raw": [
+        "2006",
+        "23 038",
+        "6,7",
+        "125",
+        "1 845",
+        "21 834",
+        "32",
+        "208"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2007,
+      "accidents_total": 21154,
+      "rate_per_1000": 6.2,
+      "fatal_work": 119,
+      "fatal_home": 1825,
+      "fires_total": 19138,
+      "fires_dead": 108,
+      "fires_injured": 641,
+      "raw": [
+        "2007",
+        "21 154",
+        "6,2",
+        "119",
+        "1 825",
+        "19 138",
+        "108",
+        "641"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2008,
+      "accidents_total": 22458,
+      "rate_per_1000": 6.7,
+      "fatal_work": 118,
+      "fatal_home": 2005,
+      "fires_total": 15855,
+      "fires_dead": 140,
+      "fires_injured": 492,
+      "raw": [
+        "2008",
+        "22 458",
+        "6,7",
+        "118",
+        "2 005",
+        "15 855",
+        "140",
+        "492"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2009,
+      "accidents_total": 18693,
+      "rate_per_1000": 5.7,
+      "fatal_work": 100,
+      "fatal_home": 2033,
+      "fires_total": 25315,
+      "fires_dead": 125,
+      "fires_injured": 609,
+      "raw": [
+        "2009",
+        "18 693",
+        "5,7",
+        "100",
+        "2 033",
+        "25 315",
+        "125",
+        "609"
+      ],
+      "blue_cols": [],
+      "top_cols": [
+        2
+      ]
+    },
+    {
+      "year": 2010,
+      "accidents_total": 20123,
+      "rate_per_1000": 6.2,
+      "fatal_work": 96,
+      "fatal_home": 2051,
+      "fires_total": 16757,
+      "fires_dead": 119,
+      "fires_injured": 638,
+      "raw": [
+        "2010",
+        "20 123",
+        "6,2",
+        "96",
+        "2 051",
+        "16 757",
+        "119",
+        "638"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2011,
+      "accidents_total": 17448,
+      "rate_per_1000": 5.3,
+      "fatal_work": 81,
+      "fatal_home": 1838,
+      "fires_total": 38509,
+      "fires_dead": 122,
+      "fires_injured": 850,
+      "raw": [
+        "2011",
+        "17 448",
+        "5,3",
+        "81",
+        "1 838",
+        "38 509",
+        "122",
+        "850"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2012,
+      "accidents_total": 17164,
+      "rate_per_1000": 5.1,
+      "fatal_work": 66,
+      "fatal_home": 1871,
+      "fires_total": 45725,
+      "fires_dead": 140,
+      "fires_injured": 1022,
+      "raw": [
+        "2012",
+        "17 164",
+        "5,1",
+        "66",
+        "1 871",
+        "45 725",
+        "140",
+        "1 022"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2013,
+      "accidents_total": 17361,
+      "rate_per_1000": 5.0,
+      "fatal_work": 76,
+      "fatal_home": 1760,
+      "fires_total": 27263,
+      "fires_dead": 112,
+      "fires_injured": 774,
+      "raw": [
+        "2013",
+        "17 361",
+        "5,0",
+        "76",
+        "1 760",
+        "27 263",
+        "112",
+        "774"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2014,
+      "accidents_total": 19787,
+      "rate_per_1000": 5.5,
+      "fatal_work": 81,
+      "fatal_home": 1726,
+      "fires_total": 26656,
+      "fires_dead": 94,
+      "fires_injured": 729,
+      "raw": [
+        "2014",
+        "19 787",
+        "5,5",
+        "81",
+        "1 726",
+        "26 656",
+        "94",
+        "729"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2015,
+      "accidents_total": 21165,
+      "rate_per_1000": 5.7,
+      "fatal_work": 86,
+      "fatal_home": 1759,
+      "fires_total": 28781,
+      "fires_dead": 108,
+      "fires_injured": 836,
+      "raw": [
+        "2015",
+        "21 165",
+        "5,7",
+        "86",
+        "1 759",
+        "28 781",
+        "108",
+        "836"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2016,
+      "accidents_total": 23027,
+      "rate_per_1000": 5.9,
+      "fatal_work": 80,
+      "fatal_home": 1704,
+      "fires_total": 32982,
+      "fires_dead": 115,
+      "fires_injured": 811,
+      "raw": [
+        "2016",
+        "23 027",
+        "5,9",
+        "80",
+        "1 704",
+        "32 982",
+        "115",
+        "811"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2017,
+      "accidents_total": 23387,
+      "rate_per_1000": 5.9,
+      "fatal_work": 79,
+      "fatal_home": 1788,
+      "fires_total": 25725,
+      "fires_dead": 121,
+      "fires_injured": 898,
+      "raw": [
+        "2017",
+        "23 387",
+        "5,9",
+        "79",
+        "1 788",
+        "25 725",
+        "121",
+        "898"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2018,
+      "accidents_total": 23738,
+      "rate_per_1000": 5.9,
+      "fatal_work": 79,
+      "fatal_home": 1733,
+      "fires_total": 32534,
+      "fires_dead": 103,
+      "fires_injured": 831,
+      "raw": [
+        "2018",
+        "23 738",
+        "5,9",
+        "79",
+        "1 733",
+        "32 534",
+        "103",
+        "831"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2019,
+      "accidents_total": 24055,
+      "rate_per_1000": 5.8,
+      "fatal_work": 83,
+      "fatal_home": 1683,
+      "fires_total": 38876,
+      "fires_dead": 113,
+      "fires_injured": 758,
+      "raw": [
+        "2019",
+        "24 055",
+        "5,8",
+        "83",
+        "1 683",
+        "38 876",
+        "113",
+        "758"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2020,
+      "accidents_total": 20366,
+      "rate_per_1000": 5.0,
+      "fatal_work": 64,
+      "fatal_home": 1557,
+      "fires_total": 35611,
+      "fires_dead": 107,
+      "fires_injured": 755,
+      "raw": [
+        "2020",
+        "20 366",
+        "5,0",
+        "64",
+        "1 557",
+        "35 611",
+        "107",
+        "755"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2021,
+      "accidents_total": 21591,
+      "rate_per_1000": 5.3,
+      "fatal_work": 84,
+      "fatal_home": 1606,
+      "fires_total": 36209,
+      "fires_dead": 106,
+      "fires_injured": 814,
+      "raw": [
+        "2021",
+        "21 591",
+        "5,3",
+        "84",
+        "1 606",
+        "36 209",
+        "106",
+        "814"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2022,
+      "accidents_total": 21273,
+      "rate_per_1000": 5.2,
+      "fatal_work": 68,
+      "fatal_home": 1611,
+      "fires_total": 45602,
+      "fires_dead": 112,
+      "fires_injured": 923,
+      "raw": [
+        "2022",
+        "21 273",
+        "5,2",
+        "68",
+        "1 611",
+        "45 602",
+        "112",
+        "923"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2023,
+      "accidents_total": 20658,
+      "rate_per_1000": 5.0,
+      "fatal_work": 62,
+      "fatal_home": 1548,
+      "fires_total": 34736,
+      "fires_dead": 96,
+      "fires_injured": 792,
+      "raw": [
+        "2023",
+        "20 658",
+        "5,0",
+        "62",
+        "1 548",
+        "34 736",
+        "96",
+        "792"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2024,
+      "accidents_total": 20240,
+      "rate_per_1000": 4.9,
+      "fatal_work": 75,
+      "fatal_home": 1419,
+      "fires_total": 36863,
+      "fires_dead": 96,
+      "fires_injured": 669,
+      "raw": [
+        "2024",
+        "20 240",
+        "4,9",
+        "75",
+        "1 419",
+        "36 863",
+        "96",
+        "669"
+      ],
+      "blue_cols": [],
+      "top_cols": []
+    },
+    {
+      "year": 2025,
+      "accidents_total": 21235,
+      "rate_per_1000": 5.2,
+      "fatal_work": 70,
+      "fatal_home": 1384,
+      "fires_total": 38869,
+      "fires_dead": 127,
+      "fires_injured": 1034,
+      "raw": [
+        "2025",
+        "21 235",
+        "5,2",
+        "70",
+        "1 384",
+        "38 869",
+        "127",
+        "1 034"
+      ],
+      "blue_cols": [
+        1,
+        2,
+        3
+      ],
+      "top_cols": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "ege0043_years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "ege0043_sections": [
+    "Number of accidents",
+    "Of which: fatal accidents",
+    "Accidents per ten thousand employeesa"
+  ],
+  "ege0043_acc_total": [
+    19989,
+    17384,
+    17129,
+    17236,
+    19572,
+    20932,
+    22945,
+    23235,
+    23589,
+    23886,
+    20239,
+    21462,
+    21144,
+    20691,
+    20225,
+    21235
+  ],
+  "ege0043_fatal_total": [
+    96,
+    81,
+    65,
+    55,
+    81,
+    86,
+    83,
+    80,
+    79,
+    84,
+    64,
+    82,
+    75,
+    61,
+    79,
+    70
+  ],
+  "ege0043_rate_per_10000": [
+    63.0,
+    54.4,
+    52.3,
+    51.4,
+    55.4,
+    57.6,
+    60.9,
+    60.3,
+    59.0,
+    57.7,
+    49.9,
+    52.9,
+    51.5,
+    50.2,
+    48.7,
+    51.9
+  ],
+  "ege0043_industries_acc": {
+    "A": {
+      "name": "Agriculture, forestry and fishing",
+      "vals": [
+        803,
+        658,
+        745,
+        634,
+        757,
+        762,
+        835,
+        649,
+        620,
+        673,
+        613,
+        602,
+        566,
+        600,
+        583,
+        594
+      ]
+    },
+    "B": {
+      "name": "Mining and quarrying",
+      "vals": [
+        80,
+        62,
+        42,
+        108,
+        95,
+        44,
+        5,
+        5,
+        8,
+        12,
+        10,
+        8,
+        8,
+        16,
+        7,
+        12
+      ]
+    },
+    "C": {
+      "name": "Manufacturing",
+      "vals": [
+        6921,
+        6249,
+        5994,
+        6246,
+        7026,
+        7768,
+        8618,
+        8980,
+        9230,
+        9096,
+        7689,
+        8113,
+        7873,
+        7477,
+        6945,
+        7162
+      ]
+    },
+    "D": {
+      "name": "Electricity, gas, steam and air conditioning supply",
+      "vals": [
+        219,
+        176,
+        180,
+        79,
+        92,
+        84,
+        104,
+        124,
+        94,
+        100,
+        85,
+        92,
+        87,
+        100,
+        76,
+        125
+      ]
+    },
+    "E": {
+      "name": "Water supply; sewerage, waste management and remediation activities",
+      "vals": [
+        622,
+        480,
+        530,
+        533,
+        638,
+        774,
+        929,
+        970,
+        1013,
+        1075,
+        903,
+        952,
+        902,
+        897,
+        910,
+        915
+      ]
+    },
+    "F": {
+      "name": "Construction",
+      "vals": [
+        1040,
+        870,
+        825,
+        741,
+        784,
+        800,
+        776,
+        813,
+        905,
+        1011,
+        983,
+        1051,
+        1007,
+        942,
+        958,
+        926
+      ]
+    },
+    "G": {
+      "name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+      "vals": [
+        2549,
+        2284,
+        2182,
+        2075,
+        2239,
+        2402,
+        2626,
+        2502,
+        2713,
+        2749,
+        2145,
+        2485,
+        2496,
+        2370,
+        2319,
+        2504
+      ]
+    },
+    "H": {
+      "name": "Transportation and storage",
+      "vals": [
+        2475,
+        2096,
+        2118,
+        2204,
+        2640,
+        2718,
+        2923,
+        3127,
+        3178,
+        3161,
+        2958,
+        3031,
+        2941,
+        2941,
+        2980,
+        3240
+      ]
+    },
+    "I": {
+      "name": "Accommodation and food service activities",
+      "vals": [
+        518,
+        437,
+        440,
+        487,
+        593,
+        628,
+        665,
+        634,
+        676,
+        763,
+        459,
+        540,
+        648,
+        693,
+        704,
+        731
+      ]
+    },
+    "J": {
+      "name": "Information and communication",
+      "vals": [
+        130,
+        86,
+        115,
+        92,
+        105,
+        83,
+        116,
+        103,
+        125,
+        160,
+        105,
+        117,
+        130,
+        106,
+        100,
+        82
+      ]
+    },
+    "K": {
+      "name": "Financial and insurance activities",
+      "vals": [
+        148,
+        132,
+        95,
+        101,
+        99,
+        97,
+        114,
+        110,
+        82,
+        70,
+        62,
+        53,
+        56,
+        64,
+        50,
+        58
+      ]
+    },
+    "L": {
+      "name": "Real estate activities",
+      "vals": [
+        118,
+        104,
+        123,
+        97,
+        83,
+        111,
+        114,
+        111,
+        124,
+        99,
+        113,
+        141,
+        114,
+        98,
+        117,
+        121
+      ]
+    },
+    "M": {
+      "name": "Professional, scientific and technical activities",
+      "vals": [
+        209,
+        187,
+        142,
+        129,
+        145,
+        149,
+        165,
+        160,
+        170,
+        192,
+        123,
+        121,
+        108,
+        137,
+        160,
+        141
+      ]
+    },
+    "N": {
+      "name": "Administrative and support service activities",
+      "vals": [
+        574,
+        593,
+        502,
+        633,
+        791,
+        718,
+        781,
+        755,
+        721,
+        736,
+        666,
+        659,
+        709,
+        717,
+        782,
+        865
+      ]
+    },
+    "O": {
+      "name": "Public administration and defence; compulsory social security",
+      "vals": [
+        911,
+        641,
+        910,
+        953,
+        1060,
+        1207,
+        1348,
+        1243,
+        999,
+        925,
+        778,
+        767,
+        792,
+        776,
+        772,
+        812
+      ]
+    },
+    "P": {
+      "name": "Education",
+      "vals": [
+        997,
+        883,
+        781,
+        652,
+        760,
+        812,
+        900,
+        961,
+        929,
+        961,
+        698,
+        764,
+        891,
+        835,
+        782,
+        871
+      ]
+    },
+    "Q": {
+      "name": "Human health and social work activities",
+      "vals": [
+        1330,
+        1143,
+        1136,
+        1160,
+        1337,
+        1429,
+        1563,
+        1599,
+        1601,
+        1700,
+        1531,
+        1614,
+        1426,
+        1513,
+        1580,
+        1612
+      ]
+    },
+    "R": {
+      "name": "Arts, entertainment and recreation",
+      "vals": [
+        175,
+        145,
+        143,
+        188,
+        184,
+        209,
+        215,
+        222,
+        229,
+        223,
+        194,
+        203,
+        197,
+        216,
+        212,
+        252
+      ]
+    },
+    "S": {
+      "name": "Other service activities",
+      "vals": [
+        170,
+        157,
+        126,
+        124,
+        142,
+        131,
+        148,
+        163,
+        172,
+        178,
+        124,
+        149,
+        193,
+        191,
+        187,
+        212
+      ]
+    }
+  },
+  "compare_by_year": {
+    "2010": {
+      "ege0042_total": 20123,
+      "ege0043_acc_total": 19989,
+      "diff_42_minus_43": 134,
+      "ege0042_fatal": 96,
+      "ege0043_fatal_total": 96,
+      "fatal_diff_42_minus_43": 0,
+      "ege0042_rate_per_1000": 6.2
+    },
+    "2011": {
+      "ege0042_total": 17448,
+      "ege0043_acc_total": 17384,
+      "diff_42_minus_43": 64,
+      "ege0042_fatal": 81,
+      "ege0043_fatal_total": 81,
+      "fatal_diff_42_minus_43": 0,
+      "ege0042_rate_per_1000": 5.3
+    },
+    "2012": {
+      "ege0042_total": 17164,
+      "ege0043_acc_total": 17129,
+      "diff_42_minus_43": 35,
+      "ege0042_fatal": 66,
+      "ege0043_fatal_total": 65,
+      "fatal_diff_42_minus_43": 1,
+      "ege0042_rate_per_1000": 5.1
+    },
+    "2013": {
+      "ege0042_total": 17361,
+      "ege0043_acc_total": 17236,
+      "diff_42_minus_43": 125,
+      "ege0042_fatal": 76,
+      "ege0043_fatal_total": 55,
+      "fatal_diff_42_minus_43": 21,
+      "ege0042_rate_per_1000": 5.0
+    },
+    "2014": {
+      "ege0042_total": 19787,
+      "ege0043_acc_total": 19572,
+      "diff_42_minus_43": 215,
+      "ege0042_fatal": 81,
+      "ege0043_fatal_total": 81,
+      "fatal_diff_42_minus_43": 0,
+      "ege0042_rate_per_1000": 5.5
+    },
+    "2015": {
+      "ege0042_total": 21165,
+      "ege0043_acc_total": 20932,
+      "diff_42_minus_43": 233,
+      "ege0042_fatal": 86,
+      "ege0043_fatal_total": 86,
+      "fatal_diff_42_minus_43": 0,
+      "ege0042_rate_per_1000": 5.7
+    },
+    "2016": {
+      "ege0042_total": 23027,
+      "ege0043_acc_total": 22945,
+      "diff_42_minus_43": 82,
+      "ege0042_fatal": 80,
+      "ege0043_fatal_total": 83,
+      "fatal_diff_42_minus_43": -3,
+      "ege0042_rate_per_1000": 5.9
+    },
+    "2017": {
+      "ege0042_total": 23387,
+      "ege0043_acc_total": 23235,
+      "diff_42_minus_43": 152,
+      "ege0042_fatal": 79,
+      "ege0043_fatal_total": 80,
+      "fatal_diff_42_minus_43": -1,
+      "ege0042_rate_per_1000": 5.9
+    },
+    "2018": {
+      "ege0042_total": 23738,
+      "ege0043_acc_total": 23589,
+      "diff_42_minus_43": 149,
+      "ege0042_fatal": 79,
+      "ege0043_fatal_total": 79,
+      "fatal_diff_42_minus_43": 0,
+      "ege0042_rate_per_1000": 5.9
+    },
+    "2019": {
+      "ege0042_total": 24055,
+      "ege0043_acc_total": 23886,
+      "diff_42_minus_43": 169,
+      "ege0042_fatal": 83,
+      "ege0043_fatal_total": 84,
+      "fatal_diff_42_minus_43": -1,
+      "ege0042_rate_per_1000": 5.8
+    },
+    "2020": {
+      "ege0042_total": 20366,
+      "ege0043_acc_total": 20239,
+      "diff_42_minus_43": 127,
+      "ege0042_fatal": 64,
+      "ege0043_fatal_total": 64,
+      "fatal_diff_42_minus_43": 0,
+      "ege0042_rate_per_1000": 5.0
+    },
+    "2021": {
+      "ege0042_total": 21591,
+      "ege0043_acc_total": 21462,
+      "diff_42_minus_43": 129,
+      "ege0042_fatal": 84,
+      "ege0043_fatal_total": 82,
+      "fatal_diff_42_minus_43": 2,
+      "ege0042_rate_per_1000": 5.3
+    },
+    "2022": {
+      "ege0042_total": 21273,
+      "ege0043_acc_total": 21144,
+      "diff_42_minus_43": 129,
+      "ege0042_fatal": 68,
+      "ege0043_fatal_total": 75,
+      "fatal_diff_42_minus_43": -7,
+      "ege0042_rate_per_1000": 5.2
+    },
+    "2023": {
+      "ege0042_total": 20658,
+      "ege0043_acc_total": 20691,
+      "diff_42_minus_43": -33,
+      "ege0042_fatal": 62,
+      "ege0043_fatal_total": 61,
+      "fatal_diff_42_minus_43": 1,
+      "ege0042_rate_per_1000": 5.0
+    },
+    "2024": {
+      "ege0042_total": 20240,
+      "ege0043_acc_total": 20225,
+      "diff_42_minus_43": 15,
+      "ege0042_fatal": 75,
+      "ege0043_fatal_total": 79,
+      "fatal_diff_42_minus_43": -4,
+      "ege0042_rate_per_1000": 4.9
+    },
+    "2025": {
+      "ege0042_total": 21235,
+      "ege0043_acc_total": 21235,
+      "diff_42_minus_43": 0,
+      "ege0042_fatal": 70,
+      "ege0043_fatal_total": 70,
+      "fatal_diff_42_minus_43": 0,
+      "ege0042_rate_per_1000": 5.2
+    }
+  },
+  "industry_closure": {
+    "2010": {
+      "sum_industries": 19989,
+      "total": 19989,
+      "diff": 0
+    },
+    "2011": {
+      "sum_industries": 17383,
+      "total": 17384,
+      "diff": -1
+    },
+    "2012": {
+      "sum_industries": 17129,
+      "total": 17129,
+      "diff": 0
+    },
+    "2013": {
+      "sum_industries": 17236,
+      "total": 17236,
+      "diff": 0
+    },
+    "2014": {
+      "sum_industries": 19570,
+      "total": 19572,
+      "diff": -2
+    },
+    "2015": {
+      "sum_industries": 20926,
+      "total": 20932,
+      "diff": -6
+    },
+    "2016": {
+      "sum_industries": 22945,
+      "total": 22945,
+      "diff": 0
+    },
+    "2017": {
+      "sum_industries": 23231,
+      "total": 23235,
+      "diff": -4
+    },
+    "2018": {
+      "sum_industries": 23589,
+      "total": 23589,
+      "diff": 0
+    },
+    "2019": {
+      "sum_industries": 23884,
+      "total": 23886,
+      "diff": -2
+    },
+    "2020": {
+      "sum_industries": 20239,
+      "total": 20239,
+      "diff": 0
+    },
+    "2021": {
+      "sum_industries": 21462,
+      "total": 21462,
+      "diff": 0
+    },
+    "2022": {
+      "sum_industries": 21144,
+      "total": 21144,
+      "diff": 0
+    },
+    "2023": {
+      "sum_industries": 20689,
+      "total": 20691,
+      "diff": -2
+    },
+    "2024": {
+      "sum_industries": 20224,
+      "total": 20225,
+      "diff": -1
+    },
+    "2025": {
+      "sum_industries": 21235,
+      "total": 21235,
+      "diff": 0
+    }
+  },
+  "derived": {
+    "change_1994_1993_accidents_pct": -28.95,
+    "change_1994_1993_rate_pct": -61.44,
+    "rate_1993": 30.6,
+    "rate_1994": 11.8,
+    "change_2025_vs_2024_accidents_pct": 4.92,
+    "change_2025_vs_2024_fatal_pct": -6.67,
+    "ege0043_acc_total": [
+      19989,
+      17384,
+      17129,
+      17236,
+      19572,
+      20932,
+      22945,
+      23235,
+      23589,
+      23886,
+      20239,
+      21462,
+      21144,
+      20691,
+      20225,
+      21235
+    ],
+    "ege0043_fatal_total": [
+      96,
+      81,
+      65,
+      55,
+      81,
+      86,
+      83,
+      80,
+      79,
+      84,
+      64,
+      82,
+      75,
+      61,
+      79,
+      70
+    ],
+    "ege0043_rate_per_10000": [
+      63.0,
+      54.4,
+      52.3,
+      51.4,
+      55.4,
+      57.6,
+      60.9,
+      60.3,
+      59.0,
+      57.7,
+      49.9,
+      52.9,
+      51.5,
+      50.2,
+      48.7,
+      51.9
+    ],
+    "ege0043_mining_B": [
+      80,
+      62,
+      42,
+      108,
+      95,
+      44,
+      5,
+      5,
+      8,
+      12,
+      10,
+      8,
+      8,
+      16,
+      7,
+      12
+    ]
+  },
+  "checks": [
+    {
+      "name": "ege0042_36_years_1990_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ege0042_break_rows",
+      "ok": true,
+      "detail": [
+        1991,
+        1994,
+        2009,
+        2025
+      ]
+    },
+    {
+      "name": "ege0042_blue_rows",
+      "ok": true,
+      "detail": [
+        2025
+      ]
+    },
+    {
+      "name": "break_cols_1991",
+      "ok": true,
+      "detail": {
+        "top_cols": [
+          5
+        ],
+        "raw": [
+          "1991",
+          "76 325",
+          "33,3",
+          "362",
+          "4 251",
+          "17 450",
+          "..",
+          ".."
+        ],
+        "blue_cols": []
+      }
+    },
+    {
+      "name": "break_cols_1994",
+      "ok": true,
+      "detail": {
+        "top_cols": [
+          2
+        ],
+        "raw": [
+          "1994",
+          "35 919",
+          "11,8",
+          "151",
+          "4 180",
+          "21 409",
+          "221",
+          "426"
+        ],
+        "blue_cols": []
+      }
+    },
+    {
+      "name": "break_cols_2009",
+      "ok": true,
+      "detail": {
+        "top_cols": [
+          2
+        ],
+        "raw": [
+          "2009",
+          "18 693",
+          "5,7",
+          "100",
+          "2 033",
+          "25 315",
+          "125",
+          "609"
+        ],
+        "blue_cols": []
+      }
+    },
+    {
+      "name": "break_cols_2025",
+      "ok": true,
+      "detail": {
+        "top_cols": [
+          1,
+          2,
+          3
+        ],
+        "raw": [
+          "2025",
+          "21 235",
+          "5,2",
+          "70",
+          "1 384",
+          "38 869",
+          "127",
+          "1 034"
+        ],
+        "blue_cols": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "ege0042_2010_total_20123",
+      "ok": true,
+      "detail": 20123
+    },
+    {
+      "name": "ege0042_2010_rate_6_2",
+      "ok": true,
+      "detail": 6.2
+    },
+    {
+      "name": "ege0042_2010_fatal_96",
+      "ok": true,
+      "detail": 96
+    },
+    {
+      "name": "ege0042_2025_preliminary_21235_70_5_2",
+      "ok": true,
+      "detail": [
+        "2025",
+        "21 235",
+        "5,2",
+        "70",
+        "1 384",
+        "38 869",
+        "127",
+        "1 034"
+      ]
+    },
+    {
+      "name": "ege0043_total_equals_ege0042_2025",
+      "ok": true,
+      "detail": {
+        "ege0042_total": 21235,
+        "ege0043_acc_total": 21235,
+        "diff_42_minus_43": 0,
+        "ege0042_fatal": 70,
+        "ege0043_fatal_total": 70,
+        "fatal_diff_42_minus_43": 0,
+        "ege0042_rate_per_1000": 5.2
+      }
+    },
+    {
+      "name": "ege0042_neq_ege0043_2010_2024_15_years",
+      "ok": true,
+      "detail": [
+        134,
+        64,
+        35,
+        125,
+        215,
+        233,
+        82,
+        152,
+        149,
+        169,
+        127,
+        129,
+        129,
+        -33,
+        15
+      ]
+    },
+    {
+      "name": "fatal_ege0042_neq_ege0043_2010_2024_recorded",
+      "ok": true,
+      "detail": {
+        "2010": 0,
+        "2011": 0,
+        "2012": 1,
+        "2013": 21,
+        "2014": 0,
+        "2015": 0,
+        "2016": -3,
+        "2017": -1,
+        "2018": 0,
+        "2019": -1,
+        "2020": 0,
+        "2021": 2,
+        "2022": -7,
+        "2023": 1,
+        "2024": -4,
+        "2025": 0
+      }
+    },
+    {
+      "name": "fatal_diff_nonzero_years",
+      "ok": true,
+      "detail": [
+        2012,
+        2013,
+        2016,
+        2017,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "name": "diff_range",
+      "ok": true,
+      "detail": {
+        "min": -33,
+        "max": 233,
+        "min_year": 2023,
+        "max_year": 2015
+      }
+    },
+    {
+      "name": "industry_closure_recorded",
+      "ok": true,
+      "detail": {
+        "2010": 0,
+        "2011": -1,
+        "2012": 0,
+        "2013": 0,
+        "2014": -2,
+        "2015": -6,
+        "2016": 0,
+        "2017": -4,
+        "2018": 0,
+        "2019": -2,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": -2,
+        "2024": -1,
+        "2025": 0
+      }
+    },
+    {
+      "name": "industry_closure_gap_years",
+      "ok": true,
+      "detail": [
+        2011,
+        2014,
+        2015,
+        2017,
+        2019,
+        2023,
+        2024
+      ]
+    },
+    {
+      "name": "mining_B_2010_80_2016_5_2025_12",
+      "ok": true,
+      "detail": [
+        80,
+        62,
+        42,
+        108,
+        95,
+        44,
+        5,
+        5,
+        8,
+        12,
+        10,
+        8,
+        8,
+        16,
+        7,
+        12
+      ]
+    },
+    {
+      "name": "row_1992",
+      "ok": true,
+      "detail": {
+        "accidents": 55223,
+        "rate": 29.6,
+        "fatal": 292
+      }
+    },
+    {
+      "name": "row_1993",
+      "ok": true,
+      "detail": {
+        "accidents": 50554,
+        "rate": 30.6,
+        "fatal": 243
+      }
+    },
+    {
+      "name": "row_1994",
+      "ok": true,
+      "detail": {
+        "accidents": 35919,
+        "rate": 11.8,
+        "fatal": 151
+      }
+    },
+    {
+      "name": "row_1995",
+      "ok": true,
+      "detail": {
+        "accidents": 33471,
+        "rate": 11.2,
+        "fatal": 176
+      }
+    },
+    {
+      "name": "row_2008",
+      "ok": true,
+      "detail": {
+        "accidents": 22458,
+        "rate": 6.7,
+        "fatal": 118
+      }
+    },
+    {
+      "name": "row_2009",
+      "ok": true,
+      "detail": {
+        "accidents": 18693,
+        "rate": 5.7,
+        "fatal": 100
+      }
+    },
+    {
+      "name": "row_2010",
+      "ok": true,
+      "detail": {
+        "accidents": 20123,
+        "rate": 6.2,
+        "fatal": 96
+      }
+    }
+  ],
+  "n_checks": 26,
+  "n_failed": 0
+}

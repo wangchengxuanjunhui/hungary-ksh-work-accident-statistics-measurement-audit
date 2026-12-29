@@ -1,0 +1,147 @@
+{
+  "task": "round-027 Hungary stage 3 v0.5 manuscript, STROBE v3 and Additional files",
+  "generated_at": "2026-12-29 12:12:05",
+  "docs": {
+    "Manuscript_draft_v0.5.md": {
+      "bytes": 61141,
+      "sha256": "cde1fb2930b12b2b37a83c5434faf935397b2585ad6691ca722f472d32e08ca6",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 51268\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true,
+        "log": "v05_writing_check_Manuscript_draft_v0.5_20261229.log"
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\Manuscript_draft_v0.5.md（61131 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+        "log": "v05_gate_text_Manuscript_draft_v0.5_20261229.log"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS_WITH_WARN",
+        "reason": "存在 4 处警告项，需逐条判断后改写",
+        "ai_score": 45.9,
+        "ai_risk": "low",
+        "passed": true,
+        "log": "v05_writing_gate_Manuscript_draft_v0.5_20261229.log"
+      },
+      "all_pass": true
+    },
+    "STROBE_checklist_en_v4_Hungary.md": {
+      "bytes": 12681,
+      "sha256": "1cc2cdda2323e5b69c5bf72c872d9555dc97a5390d937f0f7c274b3afe6577ec",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 10748\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true,
+        "log": "v05_writing_check_STROBE_checklist_en_v4_Hungary_20261229.log"
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\STROBE_checklist_en_v4_Hungary.md（12680 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+        "log": "v05_gate_text_STROBE_checklist_en_v4_Hungary_20261229.log"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS_WITH_WARN",
+        "reason": "AI 率 61.7 偏高（警告阈值 60）",
+        "ai_score": 61.7,
+        "ai_risk": "low",
+        "passed": true,
+        "log": "v05_writing_gate_STROBE_checklist_en_v4_Hungary_20261229.log"
+      },
+      "all_pass": true
+    },
+    "Additional_file_1_official_statements_Hungary.md": {
+      "bytes": 6921,
+      "sha256": "9e82338077d1781a6bddfbb933eb8a6bbace025db32ad1a0a271ec1838376c73",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 5721\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true,
+        "log": "v05_writing_check_Additional_file_1_official_statements_Hungary_20261229.log"
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\Additional_file_1_official_statements_Hungary.md（6739 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+        "log": "v05_gate_text_Additional_file_1_official_statements_Hungary_20261229.log"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "reason": "无阻断项、无警告项",
+        "ai_score": 59.9,
+        "ai_risk": "low",
+        "passed": true,
+        "log": "v05_writing_gate_Additional_file_1_official_statements_Hungary_20261229.log"
+      },
+      "all_pass": true
+    },
+    "Additional_file_2_annual_series_and_rate_reconciliation_Hungary.md": {
+      "bytes": 9875,
+      "sha256": "1a2d7e080de9aa0670738d95b0e86ebd98b099265a77d5dfc64eabf4de4c98b8",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 7738\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true,
+        "log": "v05_writing_check_Additional_file_2_annual_series_and_rate_reconciliation_Hungary_20261229.log"
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\Additional_file_2_annual_series_and_rate_reconciliation_Hungary.md（9875 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+        "log": "v05_gate_text_Additional_file_2_annual_series_and_rate_reconciliation_Hungary_20261229.log"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "reason": "无阻断项、无警告项",
+        "ai_score": 56.2,
+        "ai_risk": "low",
+        "passed": true,
+        "log": "v05_writing_gate_Additional_file_2_annual_series_and_rate_reconciliation_Hungary_20261229.log"
+      },
+      "all_pass": true
+    },
+    "Additional_file_3_frozen_source_manifest_Hungary.md": {
+      "bytes": 4839,
+      "sha256": "7cdfbf156ab33737e441a10183733e2cb52b883fb76e5a61050aade15c8ce448",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 4295\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true,
+        "log": "v05_writing_check_Additional_file_3_frozen_source_manifest_Hungary_20261229.log"
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-匈牙利工作事故统计测量审计\\Additional_file_3_frozen_source_manifest_Hungary.md（4828 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+        "log": "v05_gate_text_Additional_file_3_frozen_source_manifest_Hungary_20261229.log"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "reason": "无阻断项、无警告项",
+        "ai_score": 19.1,
+        "ai_risk": "low",
+        "passed": true,
+        "log": "v05_writing_gate_Additional_file_3_frozen_source_manifest_Hungary_20261229.log"
+      },
+      "all_pass": true
+    }
+  },
+  "all_passed": true
+}

@@ -1,0 +1,20 @@
+{
+  "hu_modsz_key_paragraphs": [
+    "Munkabaleset az a 3 napon túl gyógyuló, bejelentett baleset, amely a munkát végző személyt a szervezett munkavégzés során vagy azzal összefüggésben érte, függetlenül a baleset helyétől és időpontjától.",
+    "– Halálos munkabaleset: az a munkabaleset, amelynek bekövetkezésétől számított 1 éven belül a sérült – az orvosi szakvélemény szerint a balesettel összefüggésben – életét vesztette.",
+    "Módszertani változás a 2025. tárgyévtől: a munkabaleseti adatokat tartalmazó táblák az ESAW módszertana alapján számított előzetes adatokkal kerülnek publikálásra a tárgyévet követő évben. A végleges adatok a tárgyévet követő második évben jelennek meg. A nemzetgazdasági ágak szerinti tábla teljes idősora az ESAW módszertanán alapul. Ehhez igazodik a 2025. tárgyévtől a területi bontás szerinti, illetve a halálos otthoni balesetekkel és tűzesetekkel közös táblában szereplő munkabaleseti statisztika is."
+  ],
+  "en_meth_key_paragraphs": [
+    "Data on accidents at work according to the European Statistics on Accident at Work (ESAW): data from harmonised data collection of the European Union on accidents at work. Under the terms of the Commission Regulation (EU) No 349/2011 of 11 April 2011 Member States shall transmit microdata on persons who had an accident in the course of work during the reference period and the associated metadata according to the methodology of European Statistics on Accident at Work.",
+    "Methodological change from reference year 2025: the tables on accidents at work are published as provisional data according to the ESAW methodology in the year following the reference year. The final data are released in the second year following the reference year. The complete time series of the table by NACE sectors are based on the ESAW methodology. From reference year 2025 statistics on accidents at work by regional breakdown as well as statistics on accidents at work included in the same table with fatal home accidents and fire cases align with this."
+  ],
+  "meta_ADAC_key_paragraphs": [
+    "OSAP 2482 Munkabaleseti táppénzes esetek - Magyar Államkincstár",
+    "Az adatfelvételek követik a vonatkozó jogszabályi változásokat. Módszertani változás esetén visszamenőlegesen a már megjelent adatokat nem revideáljuk, az időbeli összehasonlíthatóság korlátait a felhasználók felé jelezzük az adatsorok vonallal történő elválasztásával, vagy módszertani megjegyzéssel.",
+    "A munkabaleseti statisztikát 1990 óta veszi át a KSH a területért felelős hatóságtól, 2010-től az Európai Munkabaleseti Statisztika (ESAW) módszertan szerint. 2001-től folyik az adatgyűjtés európai uniós harmonizációja, 2004-től küldjük meg a munkabaleseti adatokat az Eurostat részére. Az adatátadás az Európai Parlament és a Tanács 1338/2008/EK rendelete, illetve a Bizottság 349/2011/EU rendelete szerint 2013-tól kötelező.",
+    "Munkabaleseti táppénzes esetek adatait 2014-től veszi át a KSH az ESAW adatszolgáltatás teljesítéséhez, 2018-tól a Magyar Államkincstártól."
+  ],
+  "ege_modsz_sha256": "5d684555c837ba75278954cb2df83a4bb1a71993c2f287e262c6c666e61d8cb3",
+  "ege_meth_sha256": "f003b97c9c1a1655f28198a9f9d75feb4080821e886d7526b465becbb30affc8",
+  "meta_ADAC_sha256": "70bd1f932963bd87a65ea8dc0d823693bc0c426ca938e2f5d09ca35960606f79"
+}

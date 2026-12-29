@@ -1,0 +1,50 @@
+{
+  "pdf_sha256": "e1becc50f50df53e082b324a7d1f12c866442bfd6ea374c3bb24a97e550ba763",
+  "page_pdf_index": 18,
+  "table": "3.4.28. Munkabalesetek* / Accidents at work*",
+  "years_header": [
+    "2000",
+    "2010",
+    "2020",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "accidents_at_work": [
+    28220,
+    20123,
+    20366,
+    20658,
+    20240,
+    21252
+  ],
+  "fatal_accidents_at_work": [
+    153,
+    96,
+    64,
+    62,
+    75,
+    65
+  ],
+  "accidents_per_100k_employees": [
+    862,
+    593,
+    502,
+    499,
+    488,
+    518
+  ],
+  "fatal_per_100k_employees": [
+    4.7,
+    2.8,
+    1.6,
+    1.5,
+    1.8,
+    1.6
+  ],
+  "footnote_a": "Based on the employee data of Labour Force Survey, from 2010 calculated according to the methodological change introduced on 1 of January 2021.",
+  "footnote_star": "Cases resulting in more than three days of incapacity for work and fatalities.",
+  "source": "Ministry for National Economy (Nemzetgazdasági Minisztérium).",
+  "raw_excerpt_sha256": "64a2753466194bd2ed86244633b954c110493ee348499fdc04308eddbe8dba4b",
+  "raw_excerpt": "3.4.28. Munkabalesetek* \n  Accidents at work* \nMegnevezés \nDenomination \n2000 \n2010 \n2020 \n2023 \n2024 \n2025 \nMunkabaleset – Accidents at work \n28 220 \n20 123 \n20 366 \n20 658 \n20 240 \n21 252 \nEbből: – Of which: \n \n \n \n \n \n \nhalálos munkabaleset – fatal accidents at work \n153 \n96 \n64 \n62 \n75 \n65 \nMunkabalesetek százezer alkalmazottraa) \nAccidents at work per hundred thousand \nemployeesa) \n862 \n593 \n502 \n499 \n488 \n518 \nEbből: – Of which: \n \n \n \n \n \n \nhalálos munkabaleset –  fatal accidents at work \n4,7 \n2,8 \n1,6 \n1,5 \n1,8 \n1,6 \n* Három napnál hosszabb keresőképtelenséggel járó és halálos esetek. – Cases resulting in more than three days of incapacity for work and fatalities. \na) A munkaerő-felmérés alkalmazotti adatai alapján, 2010-től a 2021. január 1-jén bevezetett módszertani változások szerint számolva. – Based on the \nemployee data of Labour Force Survey, from 2010 calculated according to the methodological change introduced on 1 of January 2021. \nForrás: Nemzetgazdasági Minisztérium. – Source: Ministry for National Economy. \n"
+}

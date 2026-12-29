@@ -1,0 +1,16 @@
+year,panel_A_eurostat_total,panel_A_eurostat_nonfatal,panel_A_ege0043_total,panel_B_pct_diff,panel_B_match_class,panel_C_eurostat_fatal,panel_C_ege0043_fatal
+2010,20085,19989,19989,-0.48,equals_eurostat_nonfatal_only,96,96
+2011,17384,17303,17384,0.0,exact_match_eurostat_total,81,81
+2012,20542,20477,17129,-16.61,mismatch,65,65
+2013,18954,18899,17236,-9.06,mismatch,55,55
+2014,19572,19491,19572,0.0,exact_match_eurostat_total,81,81
+2015,20932,20846,20932,0.0,exact_match_eurostat_total,86,86
+2016,27517,27434,22945,-16.62,mismatch,83,83
+2017,25550,25470,23235,-9.06,mismatch,80,80
+2018,23589,23510,23589,0.0,exact_match_eurostat_total,79,79
+2019,23886,23802,23886,0.0,exact_match_eurostat_total,84,84
+2020,24274,24210,20239,-16.62,mismatch,64,64
+2021,23600,23518,21462,-9.06,mismatch,82,82
+2022,25359,25289,21144,-16.62,mismatch,70,75
+2023,24817,24756,20691,-16.63,mismatch,61,61
+2024,26269,26190,20225,-23.01,mismatch,79,79

@@ -1,0 +1,379 @@
+{
+  "derived_by_year": {
+    "1990": {
+      "accidents_total": 88684,
+      "rate_per_1000": 35.6,
+      "fatal_work": 428,
+      "implied_denominator": 2491124
+    },
+    "1991": {
+      "accidents_total": 76325,
+      "rate_per_1000": 33.3,
+      "fatal_work": 362,
+      "implied_denominator": 2292042
+    },
+    "1992": {
+      "accidents_total": 55223,
+      "rate_per_1000": 29.6,
+      "fatal_work": 292,
+      "implied_denominator": 1865642
+    },
+    "1993": {
+      "accidents_total": 50554,
+      "rate_per_1000": 30.6,
+      "fatal_work": 243,
+      "implied_denominator": 1652092
+    },
+    "1994": {
+      "accidents_total": 35919,
+      "rate_per_1000": 11.8,
+      "fatal_work": 151,
+      "implied_denominator": 3043983
+    },
+    "1995": {
+      "accidents_total": 33471,
+      "rate_per_1000": 11.2,
+      "fatal_work": 176,
+      "implied_denominator": 2988482
+    },
+    "1996": {
+      "accidents_total": 30910,
+      "rate_per_1000": 10.4,
+      "fatal_work": 151,
+      "implied_denominator": 2972115
+    },
+    "1997": {
+      "accidents_total": 28896,
+      "rate_per_1000": 9.7,
+      "fatal_work": 149,
+      "implied_denominator": 2978969
+    },
+    "1998": {
+      "accidents_total": 28688,
+      "rate_per_1000": 9.3,
+      "fatal_work": 168,
+      "implied_denominator": 3084731
+    },
+    "1999": {
+      "accidents_total": 28116,
+      "rate_per_1000": 8.7,
+      "fatal_work": 161,
+      "implied_denominator": 3231724
+    },
+    "2000": {
+      "accidents_total": 28220,
+      "rate_per_1000": 8.6,
+      "fatal_work": 153,
+      "implied_denominator": 3281395
+    },
+    "2001": {
+      "accidents_total": 26369,
+      "rate_per_1000": 8.0,
+      "fatal_work": 128,
+      "implied_denominator": 3296125
+    },
+    "2002": {
+      "accidents_total": 26072,
+      "rate_per_1000": 7.8,
+      "fatal_work": 170,
+      "implied_denominator": 3342564
+    },
+    "2003": {
+      "accidents_total": 26392,
+      "rate_per_1000": 7.8,
+      "fatal_work": 135,
+      "implied_denominator": 3383590
+    },
+    "2004": {
+      "accidents_total": 24355,
+      "rate_per_1000": 7.3,
+      "fatal_work": 163,
+      "implied_denominator": 3336301
+    },
+    "2005": {
+      "accidents_total": 24346,
+      "rate_per_1000": 7.2,
+      "fatal_work": 130,
+      "implied_denominator": 3381389
+    },
+    "2006": {
+      "accidents_total": 23038,
+      "rate_per_1000": 6.7,
+      "fatal_work": 125,
+      "implied_denominator": 3438507
+    },
+    "2007": {
+      "accidents_total": 21154,
+      "rate_per_1000": 6.2,
+      "fatal_work": 119,
+      "implied_denominator": 3411935
+    },
+    "2008": {
+      "accidents_total": 22458,
+      "rate_per_1000": 6.7,
+      "fatal_work": 118,
+      "implied_denominator": 3351940
+    },
+    "2009": {
+      "accidents_total": 18693,
+      "rate_per_1000": 5.7,
+      "fatal_work": 100,
+      "implied_denominator": 3279474
+    },
+    "2010": {
+      "accidents_total": 20123,
+      "rate_per_1000": 6.2,
+      "fatal_work": 96,
+      "implied_denominator": 3245645
+    },
+    "2011": {
+      "accidents_total": 17448,
+      "rate_per_1000": 5.3,
+      "fatal_work": 81,
+      "implied_denominator": 3292075
+    },
+    "2012": {
+      "accidents_total": 17164,
+      "rate_per_1000": 5.1,
+      "fatal_work": 66,
+      "implied_denominator": 3365490
+    },
+    "2013": {
+      "accidents_total": 17361,
+      "rate_per_1000": 5.0,
+      "fatal_work": 76,
+      "implied_denominator": 3472200
+    },
+    "2014": {
+      "accidents_total": 19787,
+      "rate_per_1000": 5.5,
+      "fatal_work": 81,
+      "implied_denominator": 3597636
+    },
+    "2015": {
+      "accidents_total": 21165,
+      "rate_per_1000": 5.7,
+      "fatal_work": 86,
+      "implied_denominator": 3713158
+    },
+    "2016": {
+      "accidents_total": 23027,
+      "rate_per_1000": 5.9,
+      "fatal_work": 80,
+      "implied_denominator": 3902881
+    },
+    "2017": {
+      "accidents_total": 23387,
+      "rate_per_1000": 5.9,
+      "fatal_work": 79,
+      "implied_denominator": 3963898
+    },
+    "2018": {
+      "accidents_total": 23738,
+      "rate_per_1000": 5.9,
+      "fatal_work": 79,
+      "implied_denominator": 4023390
+    },
+    "2019": {
+      "accidents_total": 24055,
+      "rate_per_1000": 5.8,
+      "fatal_work": 83,
+      "implied_denominator": 4147414
+    },
+    "2020": {
+      "accidents_total": 20366,
+      "rate_per_1000": 5.0,
+      "fatal_work": 64,
+      "implied_denominator": 4073200
+    },
+    "2021": {
+      "accidents_total": 21591,
+      "rate_per_1000": 5.3,
+      "fatal_work": 84,
+      "implied_denominator": 4073774
+    },
+    "2022": {
+      "accidents_total": 21273,
+      "rate_per_1000": 5.2,
+      "fatal_work": 68,
+      "implied_denominator": 4090962
+    },
+    "2023": {
+      "accidents_total": 20658,
+      "rate_per_1000": 5.0,
+      "fatal_work": 62,
+      "implied_denominator": 4131600
+    },
+    "2024": {
+      "accidents_total": 20240,
+      "rate_per_1000": 4.9,
+      "fatal_work": 75,
+      "implied_denominator": 4130612
+    },
+    "2025": {
+      "accidents_total": 21235,
+      "rate_per_1000": 5.2,
+      "fatal_work": 70,
+      "implied_denominator": 4083654
+    }
+  },
+  "segment_changes": {
+    "1993_to_1994": {
+      "accidents_change_pct": -28.95,
+      "rate_change_pct": -61.44,
+      "fatal_change_pct": -37.86,
+      "implied_denom_change_pct": 84.25
+    },
+    "2008_to_2009": {
+      "accidents_change_pct": -16.76,
+      "rate_change_pct": -14.93,
+      "fatal_change_pct": -15.25,
+      "implied_denom_change_pct": -2.16
+    },
+    "2009_to_2010": {
+      "accidents_change_pct": 7.65,
+      "rate_change_pct": 8.77,
+      "fatal_change_pct": -4.0,
+      "implied_denom_change_pct": -1.03
+    },
+    "2013_to_2019": {
+      "accidents_change_pct": 38.56,
+      "rate_change_pct": 16.0,
+      "fatal_change_pct": 9.21,
+      "implied_denom_change_pct": 19.45
+    },
+    "2019_to_2020": {
+      "accidents_change_pct": -15.34,
+      "rate_change_pct": -13.79,
+      "fatal_change_pct": -22.89,
+      "implied_denom_change_pct": -1.79
+    },
+    "2020_to_2021": {
+      "accidents_change_pct": 6.01,
+      "rate_change_pct": 6.0,
+      "fatal_change_pct": 31.25,
+      "implied_denom_change_pct": 0.01
+    },
+    "2024_to_2025": {
+      "accidents_change_pct": 4.92,
+      "rate_change_pct": 6.12,
+      "fatal_change_pct": -6.67,
+      "implied_denom_change_pct": -1.14
+    },
+    "1990_to_2025": {
+      "accidents_change_pct": -76.06,
+      "rate_change_pct": -85.39,
+      "fatal_change_pct": -83.64,
+      "implied_denom_change_pct": 63.93
+    },
+    "1994_to_2025": {
+      "accidents_change_pct": -40.88,
+      "rate_change_pct": -55.93,
+      "fatal_change_pct": -53.64,
+      "implied_denom_change_pct": 34.15
+    }
+  },
+  "yearbook_vs_ege0042": {
+    "2000": {
+      "ege0042_accidents": 28220,
+      "yearbook_accidents": 28220,
+      "diff_acc": 0,
+      "ege0042_fatal": 153,
+      "yearbook_fatal": 153,
+      "diff_fatal": 0,
+      "ege0042_rate_per_100k": 860.0,
+      "yearbook_rate_per_100k": 862,
+      "diff_rate": -2.0
+    },
+    "2010": {
+      "ege0042_accidents": 20123,
+      "yearbook_accidents": 20123,
+      "diff_acc": 0,
+      "ege0042_fatal": 96,
+      "yearbook_fatal": 96,
+      "diff_fatal": 0,
+      "ege0042_rate_per_100k": 620.0,
+      "yearbook_rate_per_100k": 593,
+      "diff_rate": 27.0
+    },
+    "2020": {
+      "ege0042_accidents": 20366,
+      "yearbook_accidents": 20366,
+      "diff_acc": 0,
+      "ege0042_fatal": 64,
+      "yearbook_fatal": 64,
+      "diff_fatal": 0,
+      "ege0042_rate_per_100k": 500.0,
+      "yearbook_rate_per_100k": 502,
+      "diff_rate": -2.0
+    },
+    "2023": {
+      "ege0042_accidents": 20658,
+      "yearbook_accidents": 20658,
+      "diff_acc": 0,
+      "ege0042_fatal": 62,
+      "yearbook_fatal": 62,
+      "diff_fatal": 0,
+      "ege0042_rate_per_100k": 500.0,
+      "yearbook_rate_per_100k": 499,
+      "diff_rate": 1.0
+    },
+    "2024": {
+      "ege0042_accidents": 20240,
+      "yearbook_accidents": 20240,
+      "diff_acc": 0,
+      "ege0042_fatal": 75,
+      "yearbook_fatal": 75,
+      "diff_fatal": 0,
+      "ege0042_rate_per_100k": 490.0,
+      "yearbook_rate_per_100k": 488,
+      "diff_rate": 2.0
+    },
+    "2025": {
+      "ege0042_accidents": 21235,
+      "yearbook_accidents": 21252,
+      "diff_acc": -17,
+      "ege0042_fatal": 70,
+      "yearbook_fatal": 65,
+      "diff_fatal": 5,
+      "ege0042_rate_per_100k": 520.0,
+      "yearbook_rate_per_100k": 518,
+      "diff_rate": 2.0
+    }
+  },
+  "ege0042_minus_ege0043_pct": {
+    "2010": 0.67,
+    "2011": 0.37,
+    "2012": 0.2,
+    "2013": 0.73,
+    "2014": 1.1,
+    "2015": 1.11,
+    "2016": 0.36,
+    "2017": 0.65,
+    "2018": 0.63,
+    "2019": 0.71,
+    "2020": 0.63,
+    "2021": 0.6,
+    "2022": 0.61,
+    "2023": -0.16,
+    "2024": 0.07,
+    "2025": 0.0
+  },
+  "diff_2010_2024": {
+    "2010": 134,
+    "2011": 64,
+    "2012": 35,
+    "2013": 125,
+    "2014": 215,
+    "2015": 233,
+    "2016": 82,
+    "2017": 152,
+    "2018": 149,
+    "2019": 169,
+    "2020": 127,
+    "2021": 129,
+    "2022": 129,
+    "2023": -33,
+    "2024": 15
+  }
+}

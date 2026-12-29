@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-29 10:27:31",
+  "build_script": "build_stage2_hu.py",
+  "build_script_sha256": "5e4bdb9604c4a61ac25aa0b53eba776db576413d370fd79a92368191472397e3",
+  "results_sha256": "44b47bd1bd908562473be61530e932eaeef18ba0fd5fadf29f55c881cd617abb",
+  "results_bytes": 67590,
+  "manifest_sha256": "c035ab288f8b5450eb47ba6a90d8df2e511af2b65e9c885525bd3a35adf47f18",
+  "panels": {
+    "annual_ege0042_1990_2025": {
+      "file": "annual_ege0042_1990_2025.csv",
+      "rows": 36,
+      "bytes": 3029,
+      "sha256": "6b5229c55265ac024f5f4207bf4b19380124324f44453bddc185a19c505062b5"
+    },
+    "annual_ege0043_sector_long": {
+      "file": "annual_ege0043_sector_long.csv",
+      "rows": 960,
+      "bytes": 55553,
+      "sha256": "21e9ab30695fd94e66f235a7f8406871c924de4b77331d330253d5d8ea9de1df"
+    },
+    "reconciliation_ege0042_ege0043": {
+      "file": "reconciliation_ege0042_ege0043.csv",
+      "rows": 16,
+      "bytes": 1067,
+      "sha256": "cab1cfbf4540d419529afc6560284fe503254b7b5ee12898d8969ea912a5f1f3"
+    },
+    "industry_closure_residuals": {
+      "file": "industry_closure_residuals.csv",
+      "rows": 16,
+      "bytes": 576,
+      "sha256": "2c6cd7def50f4ab9a5a7c0f1595b2d10d818ed4793047d784c4adce07494fbda"
+    },
+    "yearbook_3_4_28_vs_ege0042": {
+      "file": "yearbook_3_4_28_vs_ege0042.csv",
+      "rows": 6,
+      "bytes": 470,
+      "sha256": "0f6a7f1f81a24ddfc294e477f9eb8366d164e4891769289c82691bf412cd8b7d"
+    },
+    "methodology_text_audit": {
+      "file": "methodology_text_audit.csv",
+      "rows": 13,
+      "bytes": 5906,
+      "sha256": "f7d5380e2f2d7ece2c7e8be47ba59b740020ae15337b72c9b492aa8268c9ed98"
+    },
+    "discontinuity_panel": {
+      "file": "discontinuity_panel.csv",
+      "rows": 6,
+      "bytes": 1222,
+      "sha256": "c2bf5f1cf9dd335ac62fe8745ea24cd06fbbdfadc5b3650a3c6ce977e48d4891"
+    },
+    "external_eurostat_esaw_panel": {
+      "file": "external_eurostat_esaw_panel.csv",
+      "rows": 15,
+      "bytes": 1351,
+      "sha256": "d4e9b893882ed1e5c08522bfe68d464b707ba19f13d25b173d77823534aa980a"
+    },
+    "robustness_panel": {
+      "file": "robustness_panel.csv",
+      "rows": 23,
+      "bytes": 1830,
+      "sha256": "71912c6cd454acb89388201b0a229ab0d80b7cc41e27f092cb91bea0658065c0"
+    },
+    "segment_change_panel": {
+      "file": "segment_change_panel.csv",
+      "rows": 9,
+      "bytes": 523,
+      "sha256": "e71fc1facd9f55e1acac2f90832d09185abb0bebd02ea1e58bf566c0d94a45f7"
+    }
+  },
+  "assertions": {
+    "n": 117,
+    "failed": 0,
+    "failed_names": [],
+    "all_pass": true
+  }
+}

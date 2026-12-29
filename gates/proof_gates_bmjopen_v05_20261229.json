@@ -1,0 +1,140 @@
+{
+  "task": "round-027 Hungary v0.5 BMJ Open proof set: Gate A / Gate C / writing-gate",
+  "docs": [
+    {
+      "docx": {
+        "file": "Manuscript_v0.5_BMJOpen_门A校样.docx",
+        "bytes": 1790320,
+        "sha256": "0921bf28d30aa75ed4729a0dbb0310d987a2edb54c4e419cbbe37551352c7eae"
+      },
+      "pdf": {
+        "file": "Manuscript_v0.5_BMJOpen_门A校样.pdf",
+        "bytes": 853198,
+        "sha256": "41cbdd0914c64acd36d3dd6b6e1260db3e36fee25f9a1c1decdec3427a7998aa"
+      }
+    },
+    {
+      "docx": {
+        "file": "STROBE_v4_BMJOpen_门A校样.docx",
+        "bytes": 42906,
+        "sha256": "8e93d2f6bf30f736062c0a1352f45a8b1cd88c726f52edef119fbe3a7eacdc63"
+      },
+      "pdf": {
+        "file": "STROBE_v4_BMJOpen_门A校样.pdf",
+        "bytes": 140108,
+        "sha256": "f8f8455715fab16412bedd89ddbc7d17f66e631214fb7e49914ecdd9690032b5"
+      }
+    },
+    {
+      "docx": {
+        "file": "Additional_file_1_BMJOpen_门A校样.docx",
+        "bytes": 40200,
+        "sha256": "4cb5713063ba4d9978e81f1506f62f8f5321bcce57925cdeaf1a4036ededdeee"
+      },
+      "pdf": {
+        "file": "Additional_file_1_BMJOpen_门A校样.pdf",
+        "bytes": 114633,
+        "sha256": "987bdf49993e1425811df0d411346b8ab4b69c896714704551cee9e86e12462f"
+      }
+    },
+    {
+      "docx": {
+        "file": "Additional_file_2_BMJOpen_门A校样.docx",
+        "bytes": 46095,
+        "sha256": "15d0e580afeeca49d21283a8366d1363d54173871f7af907893c895acfd0ba93"
+      },
+      "pdf": {
+        "file": "Additional_file_2_BMJOpen_门A校样.pdf",
+        "bytes": 224559,
+        "sha256": "986227a31b03d5483d27b9ac12fbdcb412a781ab882e278f26d86614ef6b319f"
+      }
+    },
+    {
+      "docx": {
+        "file": "Additional_file_3_BMJOpen_门A校样.docx",
+        "bytes": 40025,
+        "sha256": "e01c6476f627ac3824f0a0e0d74da8c838ff956cdca570bade745e0d0d677661"
+      },
+      "pdf": {
+        "file": "Additional_file_3_BMJOpen_门A校样.pdf",
+        "bytes": 120855,
+        "sha256": "f973d3823ade6339fc3cddf5e634da3c1b2acc0e6c0402418269fcdee924ca56"
+      }
+    }
+  ],
+  "gateC": [
+    {
+      "log": "gateC_proof_1_20261229.log",
+      "bytes": 249,
+      "sha256": "32f694ab15d402e5aab67d9ab4d7aa2086eac77890a358c71eaabfe56ade6e59",
+      "fail0_warn0": true
+    },
+    {
+      "log": "gateC_proof_2_20261229.log",
+      "bytes": 242,
+      "sha256": "d6f0cda3ec0aaa11daaaace94e43269cfa48b6fe38711fccfbd23182a8147e74",
+      "fail0_warn0": true
+    },
+    {
+      "log": "gateC_proof_3_20261229.log",
+      "bytes": 250,
+      "sha256": "dc38a8ebec15d6d68a55dc23c6fde3129c130bc4ac70e26f628351540c5d59ce",
+      "fail0_warn0": true
+    },
+    {
+      "log": "gateC_proof_4_20261229.log",
+      "bytes": 250,
+      "sha256": "363047e8f6eb4faef4271baeb9118b4b069645f93c2cf951555ea27723789da3",
+      "fail0_warn0": true
+    },
+    {
+      "log": "gateC_proof_5_20261229.log",
+      "bytes": 250,
+      "sha256": "3026b1839c812ed809fd30a808f73e80aa0ab031a7a2b1e83a5900afc2bb0bde",
+      "fail0_warn0": true
+    }
+  ],
+  "record": {
+    "file": {
+      "file": "阶段3_v0.5_Word校样与门A门C记录_20261229.md",
+      "bytes": 9417,
+      "sha256": "ca0e539b6569a4bd72692eaccc728f7e1f7a051983a9c070b01495b171e6ac0c"
+    },
+    "writing_check": {
+      "passed": true
+    },
+    "gate_text": {
+      "fail": 0,
+      "warn": 0
+    },
+    "writing_gate": {
+      "verdict": "PASS",
+      "ai_score": 55.4,
+      "risk": "low"
+    }
+  },
+  "all_pass": true,
+  "proof_writing_gate": {
+    "verdict": "PASS_WITH_WARN",
+    "ai_score": 44.7,
+    "risk": "low",
+    "limitation_marker": 4,
+    "long_sentence": 50,
+    "ai_under_40": false
+  },
+  "gateA_inventory": {
+    "file": "stage3_gateA_visual_check_inventory_bmjopen_v05.json",
+    "bytes": 5751,
+    "sha256": "0bc0c0bdc2812d27869addbaccdfa393e0ae8c2ba63fa9f33144141fa778e707"
+  },
+  "build_meta": {
+    "file": "build_bmjopen_v05_proof_hu_meta.json",
+    "bytes": 7080,
+    "sha256": "f9c4b4bcd90becd4b83757e5ca4c8bc14b4456e7ace614646401b410eed48460"
+  },
+  "portal_retest": {
+    "file": "portal_retest_stage3_v04_20261229.json",
+    "bytes": 1391,
+    "sha256": "c04b159d67eebae4565e8b51f49ac61df8e4569be2bf5dbea4ffedfd043230c1"
+  }
+}

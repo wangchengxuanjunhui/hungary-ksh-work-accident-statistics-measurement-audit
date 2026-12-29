@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-29 10:53:13",
+  "stage": "round-027 Hungary stage 3",
+  "stage1": "阶段1-B-匈牙利工作事故统计测量审计",
+  "stage2": "阶段2-B-匈牙利工作事故统计测量审计",
+  "files": {
+    "results_stage2.json": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\results_stage2.json",
+      "bytes": 67590,
+      "sha256": "44b47bd1bd908562473be61530e932eaeef18ba0fd5fadf29f55c881cd617abb"
+    },
+    "annual_ege0042_1990_2025.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\annual_ege0042_1990_2025.csv",
+      "bytes": 3029,
+      "sha256": "6b5229c55265ac024f5f4207bf4b19380124324f44453bddc185a19c505062b5"
+    },
+    "annual_ege0043_sector_long.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\annual_ege0043_sector_long.csv",
+      "bytes": 55553,
+      "sha256": "21e9ab30695fd94e66f235a7f8406871c924de4b77331d330253d5d8ea9de1df"
+    },
+    "reconciliation_ege0042_ege0043.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\reconciliation_ege0042_ege0043.csv",
+      "bytes": 1067,
+      "sha256": "cab1cfbf4540d419529afc6560284fe503254b7b5ee12898d8969ea912a5f1f3"
+    },
+    "industry_closure_residuals.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\industry_closure_residuals.csv",
+      "bytes": 576,
+      "sha256": "2c6cd7def50f4ab9a5a7c0f1595b2d10d818ed4793047d784c4adce07494fbda"
+    },
+    "yearbook_3_4_28_vs_ege0042.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\yearbook_3_4_28_vs_ege0042.csv",
+      "bytes": 470,
+      "sha256": "0f6a7f1f81a24ddfc294e477f9eb8366d164e4891769289c82691bf412cd8b7d"
+    },
+    "methodology_text_audit.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\methodology_text_audit.csv",
+      "bytes": 5906,
+      "sha256": "f7d5380e2f2d7ece2c7e8be47ba59b740020ae15337b72c9b492aa8268c9ed98"
+    },
+    "discontinuity_panel.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\discontinuity_panel.csv",
+      "bytes": 1222,
+      "sha256": "c2bf5f1cf9dd335ac62fe8745ea24cd06fbbdfadc5b3650a3c6ce977e48d4891"
+    },
+    "external_eurostat_esaw_panel.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\external_eurostat_esaw_panel.csv",
+      "bytes": 1351,
+      "sha256": "d4e9b893882ed1e5c08522bfe68d464b707ba19f13d25b173d77823534aa980a"
+    },
+    "robustness_panel.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\robustness_panel.csv",
+      "bytes": 1830,
+      "sha256": "71912c6cd454acb89388201b0a229ab0d80b7cc41e27f092cb91bea0658065c0"
+    },
+    "segment_change_panel.csv": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\segment_change_panel.csv",
+      "bytes": 523,
+      "sha256": "e71fc1facd9f55e1acac2f90832d09185abb0bebd02ea1e58bf566c0d94a45f7"
+    },
+    "verify_stage2_result.json": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\verify_stage2_result.json",
+      "bytes": 11190,
+      "sha256": "e1bd22fe34d1ba9548b69129f0788adeed8a6337aed222ec8f39379e5d7a72bc"
+    },
+    "stage2_numbers_reconciliation.json": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\stage2_numbers_reconciliation.json",
+      "bytes": 4345,
+      "sha256": "910786731cb2f70bc9ed586d94c75002195edfd8af45d74e1d4388c607e0f15a"
+    },
+    "stage2_gates_log.json": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\stage2_gates_log.json",
+      "bytes": 10504,
+      "sha256": "8ad5dc4c19f979eb1549654e0cb0a49a8a612b3079165f91e4cc4bffbc89a958"
+    },
+    "stage2_hu_cache_manifest.json": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\stage2_hu_cache_manifest.json",
+      "bytes": 5412,
+      "sha256": "c035ab288f8b5450eb47ba6a90d8df2e511af2b65e9c885525bd3a35adf47f18"
+    }
+  },
+  "stage1_source_manifest": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-匈牙利工作事故统计测量审计\\stage1_hu_source_manifest.json",
+    "bytes": 3692,
+    "sha256": "01061925c211f868c690be7c7f073c06bfbf35df0132287e6fb653528a1870ad"
+  },
+  "bmjopen_selfcite_meta": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_hungary\\stage3\\bmjopen_selfcite_meta.json",
+    "bytes": 3863,
+    "sha256": "b73c5cadfc02ccc586fa8ea1864a388f5d0f568817171902cb9f5f0e53972727"
+  }
+}

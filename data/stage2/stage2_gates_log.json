@@ -1,0 +1,132 @@
+{
+  "task": "round-027 Hungary stage 2",
+  "generated_at": "2026-12-29 10:28:55",
+  "docs": {
+    "分析计划.md": {
+      "bytes": 12352,
+      "sha256": "68c231b8f3a3a4f247f152a2cdb3ed9378baccbd24fa3b9f6f1c663ac02d2805",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 5841\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段2-B-匈牙利工作事故统计测量审计\\\\分析计划.md\",\n \"kind\": \"md\",\n \"chars\": 6627,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "ai_rate": 45.3,
+        "risk": "low",
+        "reason": "无阻断项、无警告项",
+        "passed": true,
+        "tail": "ne\": 29,\n        \"paragraph\": 15,\n        \"offset\": 3241\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"计算 1993 至 1994、2008 至 2009、2009 至 2010、2…\",\n        \"line\": 31,\n        \"paragraph\": 16,\n        \"offset\": 3359\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"已核实 STADAT 两份表最后更新 2026 年 11 月 10 日，2025…\",\n        \"line\": 53,\n        \"paragraph\": 27,\n        \"offset\": 5599\n      }\n    ],\n    \"suppressed\": [\n      {\n        \"rule\": \"transitions\",\n        \"label\": \"过渡词密度\",\n        \"count\": 4,\n        \"per_1000\": 0.6,\n        \"reason\": \"未达密度门控\"\n      }\n    ]\n  }\n]"
+      }
+    },
+    "数据字典.md": {
+      "bytes": 12152,
+      "sha256": "d25c0841fb90b973c7fc2de22a59be36ab03e6873b1989d4fa155112a9e108a0",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 8005\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段2-B-匈牙利工作事故统计测量审计\\\\数据字典.md\",\n \"kind\": \"md\",\n \"chars\": 8766,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "ai_rate": 49.9,
+        "risk": "low",
+        "reason": "无阻断项、无警告项",
+        "passed": true,
+        "tail": "     \"len\": 659\n        },\n        {\n          \"index\": 46,\n          \"score\": 43.6,\n          \"len\": 28\n        },\n        {\n          \"index\": 47,\n          \"score\": 19.0,\n          \"len\": 237\n        },\n        {\n          \"index\": 48,\n          \"score\": 44.7,\n          \"len\": 33\n        },\n        {\n          \"index\": 49,\n          \"score\": 20.5,\n          \"len\": 297\n        },\n        {\n          \"index\": 50,\n          \"score\": 4.3,\n          \"len\": 13\n        },\n        {\n          \"index\": 51,\n          \"score\": 6.1,\n          \"len\": 328\n        },\n        {\n          \"index\": 52,\n          \"score\": 5.0,\n          \"len\": 15\n        },\n        {\n          \"index\": 53,\n          \"score\": 12.5,\n          \"len\": 249\n        }\n      ]\n    },\n    \"findings\": [],\n    \"suppressed\": []\n  }\n]"
+      }
+    },
+    "结果.md": {
+      "bytes": 14192,
+      "sha256": "8ac89c0b6e5fdf5af1da60b0a0661e719cc9604b36bfc28e0c85ba2e44745668",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 7015\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段2-B-匈牙利工作事故统计测量审计\\\\结果.md\",\n \"kind\": \"md\",\n \"chars\": 8390,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "ai_rate": 39.1,
+        "risk": "low",
+        "reason": "无阻断项、无警告项",
+        "passed": true,
+        "tail": "e\": 66,\n        \"paragraph\": 26,\n        \"offset\": 6131\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"不匹配年份的差异在 19 个行业普遍存在，2012 与 2016 与 2020 …\",\n        \"line\": 66,\n        \"paragraph\": 26,\n        \"offset\": 6328\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"2025 年替换敏感性：使用 STADAT 21,235 时 2024 至 20…\",\n        \"line\": 74,\n        \"paragraph\": 30,\n        \"offset\": 7321\n      }\n    ],\n    \"suppressed\": [\n      {\n        \"rule\": \"transitions\",\n        \"label\": \"过渡词密度\",\n        \"count\": 3,\n        \"per_1000\": 0.36,\n        \"reason\": \"未达密度门控\"\n      }\n    ]\n  }\n]"
+      }
+    },
+    "独立复核记录.md": {
+      "bytes": 5208,
+      "sha256": "c242f0738b5eb6d0f236550be45a2a3daeafa82791890bf4d96b5a83bf00f713",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 2592\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段2-B-匈牙利工作事故统计测量审计\\\\独立复核记录.md\",\n \"kind\": \"md\",\n \"chars\": 2992,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "ai_rate": 42.7,
+        "risk": "low",
+        "reason": "无阻断项、无警告项",
+        "passed": true,
+        "tail": "line\": 11,\n        \"paragraph\": 6,\n        \"offset\": 1255\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"用 stride 与笛卡尔积独立解码三件 JSON-stat，确认解码后非空且 …\",\n        \"line\": 15,\n        \"paragraph\": 8,\n        \"offset\": 1876\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"独立确认完全一致年份为 2011、2014、2015、2018、2019，只计非…\",\n        \"line\": 15,\n        \"paragraph\": 8,\n        \"offset\": 2067\n      }\n    ],\n    \"suppressed\": [\n      {\n        \"rule\": \"transitions\",\n        \"label\": \"过渡词密度\",\n        \"count\": 1,\n        \"per_1000\": 0.33,\n        \"reason\": \"未达密度门控\"\n      }\n    ]\n  }\n]"
+      }
+    },
+    "数字对账.md": {
+      "bytes": 3359,
+      "sha256": "b291ea9a8efc78f498b7df0d503394d5ce63ccbe01c024458e7d5ae4861084cd",
+      "writing_check": {
+        "returncode": 0,
+        "tail": "字数: 1730\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+        "passed": true
+      },
+      "gate_text": {
+        "returncode": 0,
+        "fail": 0,
+        "warn": 0,
+        "passed": true,
+        "tail": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段2-B-匈牙利工作事故统计测量审计\\\\数字对账.md\",\n \"kind\": \"md\",\n \"chars\": 2016,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}"
+      },
+      "writing_gate": {
+        "returncode": 0,
+        "verdict": "PASS",
+        "ai_rate": 46.9,
+        "risk": "low",
+        "reason": "无阻断项、无警告项",
+        "passed": true,
+        "tail": ": 19.3,\n          \"len\": 158\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"主序列恒等式 5 项：1990 年反推分母 88,684 除以 35.6 乘 1…\",\n        \"line\": 7,\n        \"paragraph\": 4,\n        \"offset\": 277\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"年鉴与两表恒等式 7 项：年鉴 2025 年事故 21,252 减 STADAT…\",\n        \"line\": 9,\n        \"paragraph\": 5,\n        \"offset\": 498\n      }\n    ],\n    \"suppressed\": [\n      {\n        \"rule\": \"transitions\",\n        \"label\": \"过渡词密度\",\n        \"count\": 1,\n        \"per_1000\": 0.5,\n        \"reason\": \"未达密度门控\"\n      }\n    ]\n  }\n]"
+      }
+    }
+  },
+  "all_passed": true
+}

@@ -1,0 +1,403 @@
+{
+  "task": "round-027 Hungary stage 2 independent verification",
+  "verified_at": "2026-12-29 10:27:33",
+  "script": "verify_stage2_hu.py",
+  "script_sha256": "03dbf9f6738f2695383d9cc4a8e93d9bd994375296b15ea4fb0fe7e5273f651a",
+  "n_checks": 78,
+  "n_failed": 0,
+  "all_pass": true,
+  "elapsed_seconds": 0.17,
+  "failed_names": [],
+  "checks": [
+    {
+      "name": "manifest_ksh_count_8",
+      "ok": true,
+      "detail": 8
+    },
+    {
+      "name": "manifest_eurostat_count_3",
+      "ok": true,
+      "detail": 3
+    },
+    {
+      "name": "cache_hash_ksh_hu_ege0042.html",
+      "ok": true,
+      "detail": "{'now': '1cd737db295ea128317be74c3743a617c9baef01fa18a6d3a5758c008d2f8665', 'manifest': '1cd737db295ea128317be74c3743a617c9baef01fa18a6d3a5758c008d2f8665'}"
+    },
+    {
+      "name": "cache_hash_ksh_hu_ege0043.html",
+      "ok": true,
+      "detail": "{'now': '2d52837cd03b4b969ece7a17be6f6db4aa0f8e163a8b32d71aa0f61b96b65f42', 'manifest': '2d52837cd03b4b969ece7a17be6f6db4aa0f8e163a8b32d71aa0f61b96b65f42'}"
+    },
+    {
+      "name": "cache_hash_ksh_hu_ege0043_en.html",
+      "ok": true,
+      "detail": "{'now': '2208ea55309440a1746aaa2b29a79cb4ee0b5a9a18d00f5ee7691b7d57d4fb34', 'manifest': '2208ea55309440a1746aaa2b29a79cb4ee0b5a9a18d00f5ee7691b7d57d4fb34'}"
+    },
+    {
+      "name": "cache_hash_ksh_hu_statevk2025_3_4.pdf",
+      "ok": true,
+      "detail": "{'now': 'e1becc50f50df53e082b324a7d1f12c866442bfd6ea374c3bb24a97e550ba763', 'manifest': 'e1becc50f50df53e082b324a7d1f12c866442bfd6ea374c3bb24a97e550ba763'}"
+    },
+    {
+      "name": "cache_hash_ksh_hu_ege_modsz.html",
+      "ok": true,
+      "detail": "{'now': '5d684555c837ba75278954cb2df83a4bb1a71993c2f287e262c6c666e61d8cb3', 'manifest': '5d684555c837ba75278954cb2df83a4bb1a71993c2f287e262c6c666e61d8cb3'}"
+    },
+    {
+      "name": "cache_hash_ksh_hu_ege_meth.html",
+      "ok": true,
+      "detail": "{'now': 'f003b97c9c1a1655f28198a9f9d75feb4080821e886d7526b465becbb30affc8', 'manifest': 'f003b97c9c1a1655f28198a9f9d75feb4080821e886d7526b465becbb30affc8'}"
+    },
+    {
+      "name": "cache_hash_ksh_hu_meta_ADAC.html",
+      "ok": true,
+      "detail": "{'now': '70bd1f932963bd87a65ea8dc0d823693bc0c426ca938e2f5d09ca35960606f79', 'manifest': '70bd1f932963bd87a65ea8dc0d823693bc0c426ca938e2f5d09ca35960606f79'}"
+    },
+    {
+      "name": "cache_hash_ksh_hu_meta_0581.html",
+      "ok": true,
+      "detail": "{'now': 'd0d5a67a2410ff7b58fadee79cadfa25901c0cec4923a99bec90ddb6554d90c6', 'manifest': 'd0d5a67a2410ff7b58fadee79cadfa25901c0cec4923a99bec90ddb6554d90c6'}"
+    },
+    {
+      "name": "cache_hash_eurostat_eurostat_hsw_n2_01.json",
+      "ok": true,
+      "detail": "2370da055cc353782a2c8c6bcbeb1efe040d78fac6e7c0c9969fd5b92e539ed0"
+    },
+    {
+      "name": "cache_hash_eurostat_eurostat_hsw_n2_02.json",
+      "ok": true,
+      "detail": "37c970552faebfca17c7cd40eb887c5cbbcbad15943995aac20c1310307d42c7"
+    },
+    {
+      "name": "cache_hash_eurostat_eurostat_hsw_n2_04.json",
+      "ok": true,
+      "detail": "b05ac508cb8884c14f8461ec397b509b2eff251a2390f4f9c3e2676778b210e4"
+    },
+    {
+      "name": "stage2_stage1_ksh_identical_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_ege0042_rows_36",
+      "ok": true,
+      "detail": 36
+    },
+    {
+      "name": "verify_annual42_rows_36",
+      "ok": true,
+      "detail": 36
+    },
+    {
+      "name": "verify_annual42_all_cells",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "verify_ege0042_breaks_independent",
+      "ok": true,
+      "detail": "{1991: [5], 1994: [2], 2009: [2], 2025: [1, 2, 3]}"
+    },
+    {
+      "name": "verify_ege0042_blue_independent",
+      "ok": true,
+      "detail": "[1, 2, 3]"
+    },
+    {
+      "name": "verify_ege0042_key_values_independent",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "verify_1993_1994_independent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_1990_2025_independent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_ege0043_years",
+      "ok": true,
+      "detail": "[2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]"
+    },
+    {
+      "name": "verify_ege0043_blocks_3",
+      "ok": true,
+      "detail": "['Number of accidents', 'Of which: fatal accidents', 'Accidents per ten thousand employeesa']"
+    },
+    {
+      "name": "verify_ege0043_industries_19",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_ege0043_blue_2025_only",
+      "ok": true,
+      "detail": "{'Number of accidents': [16], 'Of which: fatal accidents': [16], 'Accidents per ten thousand employeesa': [16]}"
+    },
+    {
+      "name": "verify_long_rows_960",
+      "ok": true,
+      "detail": 960
+    },
+    {
+      "name": "verify_long_all_960_cells",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "verify_recon_panel_independent",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "verify_closure_rows_16",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_closure_gap_years_independent",
+      "ok": true,
+      "detail": "[2011, 2014, 2015, 2017, 2019, 2023, 2024]"
+    },
+    {
+      "name": "verify_closure_min_minus6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_recon_15_nonzero_independent",
+      "ok": true,
+      "detail": "[134, 64, 35, 125, 215, 233, 82, 152, 149, 169, 127, 129, 129, -33, 15]"
+    },
+    {
+      "name": "verify_recon_min_max_independent",
+      "ok": true,
+      "detail": "{'min': -33, 'max': 233}"
+    },
+    {
+      "name": "verify_fatal_nonzero_9_independent",
+      "ok": true,
+      "detail": "[0, 0, 1, 21, 0, 0, -3, -1, 0, -1, 0, 2, -7, 1, -4, 0]"
+    },
+    {
+      "name": "verify_e43_2025_equals_21235_70",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_e43_2025_equals_e42_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_segments_independent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_yearbook_rows_6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_yearbook_2025_values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_yearbook_2010_rate_593",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_pdf_page18_has_3_4_28",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_pdf_page18_has_2025_yearbook_values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_pdf_metadata_dates",
+      "ok": true,
+      "detail": "{'creationDate': \"D:20260812134341+02'00'\", 'modDate': \"D:20260904094550+02'00'\"}"
+    },
+    {
+      "name": "verify_eurostat_decoded_nonempty",
+      "ok": true,
+      "detail": "[13646, 3770, 20945]"
+    },
+    {
+      "name": "verify_eurostat_key_values_independent",
+      "ok": true,
+      "detail": "[19989, 26190, 96, 20085]"
+    },
+    {
+      "name": "verify_eurostat_panel_rows_15",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_eurostat_panel_all_rows",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "verify_euro_match_mismatch_independent",
+      "ok": true,
+      "detail": "{'match': [2011, 2014, 2015, 2018, 2019], 'mismatch': [2012, 2013, 2016, 2017, 2020, 2021, 2022, 2023, 2024]}"
+    },
+    {
+      "name": "verify_euro_mismatch_range_independent",
+      "ok": true,
+      "detail": "[-6044, -1718]"
+    },
+    {
+      "name": "verify_euro_fatal_mismatch_only_2022",
+      "ok": true,
+      "detail": "[2022]"
+    },
+    {
+      "name": "verify_ind_median_2019_near0",
+      "ok": true,
+      "detail": 0.19
+    },
+    {
+      "name": "verify_ind_median_2012_neg16",
+      "ok": true,
+      "detail": -16.47
+    },
+    {
+      "name": "verify_ind_median_2024_neg23",
+      "ok": true,
+      "detail": -22.88
+    },
+    {
+      "name": "verify_R01_independent",
+      "ok": true,
+      "detail": "(-2.704, 0.5714)"
+    },
+    {
+      "name": "verify_R07_independent",
+      "ok": true,
+      "detail": 1.212
+    },
+    {
+      "name": "verify_R08_independent",
+      "ok": true,
+      "detail": 1.24
+    },
+    {
+      "name": "verify_R09_independent",
+      "ok": true,
+      "detail": 2.422
+    },
+    {
+      "name": "verify_R13_sensitivity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_results_assertions_all_pass",
+      "ok": true,
+      "detail": "{'n': 117, 'failed': 0, 'failed_names': [], 'all_pass': True}"
+    },
+    {
+      "name": "verify_panel_hash_annual_ege0042_1990_2025",
+      "ok": true,
+      "detail": "annual_ege0042_1990_2025.csv"
+    },
+    {
+      "name": "verify_panel_hash_annual_ege0043_sector_long",
+      "ok": true,
+      "detail": "annual_ege0043_sector_long.csv"
+    },
+    {
+      "name": "verify_panel_hash_reconciliation_ege0042_ege0043",
+      "ok": true,
+      "detail": "reconciliation_ege0042_ege0043.csv"
+    },
+    {
+      "name": "verify_panel_hash_industry_closure_residuals",
+      "ok": true,
+      "detail": "industry_closure_residuals.csv"
+    },
+    {
+      "name": "verify_panel_hash_yearbook_3_4_28_vs_ege0042",
+      "ok": true,
+      "detail": "yearbook_3_4_28_vs_ege0042.csv"
+    },
+    {
+      "name": "verify_panel_hash_methodology_text_audit",
+      "ok": true,
+      "detail": "methodology_text_audit.csv"
+    },
+    {
+      "name": "verify_panel_hash_discontinuity_panel",
+      "ok": true,
+      "detail": "discontinuity_panel.csv"
+    },
+    {
+      "name": "verify_panel_hash_external_eurostat_esaw_panel",
+      "ok": true,
+      "detail": "external_eurostat_esaw_panel.csv"
+    },
+    {
+      "name": "verify_panel_hash_robustness_panel",
+      "ok": true,
+      "detail": "robustness_panel.csv"
+    },
+    {
+      "name": "verify_panel_hash_segment_change_panel",
+      "ok": true,
+      "detail": "segment_change_panel.csv"
+    },
+    {
+      "name": "verify_build_meta_results_hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_build_meta_manifest_hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_build_meta_script_hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_results_conditions_3",
+      "ok": true,
+      "detail": "['C1_methodology_text', 'C2_difference_mechanism', 'C3_2025_three_numbers']"
+    },
+    {
+      "name": "verify_results_headline_values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_results_euro_summary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "verify_methodology_rows_13_all_present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "verify_discontinuity_rows_6",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

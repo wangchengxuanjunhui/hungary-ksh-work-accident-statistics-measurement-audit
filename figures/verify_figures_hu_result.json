@@ -1,0 +1,2309 @@
+{
+  "n_checks": 363,
+  "n_failed": 0,
+  "all_pass": true,
+  "failed": [],
+  "checks": [
+    {
+      "name": "manifest_roundtrip",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "captions_exist",
+      "ok": true,
+      "detail": 1729
+    },
+    {
+      "name": "source_results_sha",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure1_png_exists",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure1_png_width_4016",
+      "ok": true,
+      "detail": 4016
+    },
+    {
+      "name": "Figure1_png_height",
+      "ok": true,
+      "detail": 5520
+    },
+    {
+      "name": "Figure1_png_dpi_600",
+      "ok": true,
+      "detail": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "name": "Figure1_png_rgb",
+      "ok": true,
+      "detail": "RGB"
+    },
+    {
+      "name": "Figure1_png_sha256",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure1_tif_exists",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure1_tif_width_4016",
+      "ok": true,
+      "detail": 4016
+    },
+    {
+      "name": "Figure1_tif_height",
+      "ok": true,
+      "detail": 5520
+    },
+    {
+      "name": "Figure1_tif_dpi_600",
+      "ok": true,
+      "detail": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "name": "Figure1_tif_rgb",
+      "ok": true,
+      "detail": "RGB"
+    },
+    {
+      "name": "Figure1_tif_sha256",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure1_png_tif_dims_equal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure1_tif_lzw",
+      "ok": true,
+      "detail": "tiff_lzw"
+    },
+    {
+      "name": "Figure1_source_csv_sha",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure2_png_exists",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure2_png_width_4016",
+      "ok": true,
+      "detail": 4016
+    },
+    {
+      "name": "Figure2_png_height",
+      "ok": true,
+      "detail": 4920
+    },
+    {
+      "name": "Figure2_png_dpi_600",
+      "ok": true,
+      "detail": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "name": "Figure2_png_rgb",
+      "ok": true,
+      "detail": "RGB"
+    },
+    {
+      "name": "Figure2_png_sha256",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure2_tif_exists",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure2_tif_width_4016",
+      "ok": true,
+      "detail": 4016
+    },
+    {
+      "name": "Figure2_tif_height",
+      "ok": true,
+      "detail": 4920
+    },
+    {
+      "name": "Figure2_tif_dpi_600",
+      "ok": true,
+      "detail": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "name": "Figure2_tif_rgb",
+      "ok": true,
+      "detail": "RGB"
+    },
+    {
+      "name": "Figure2_tif_sha256",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure2_png_tif_dims_equal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure2_tif_lzw",
+      "ok": true,
+      "detail": "tiff_lzw"
+    },
+    {
+      "name": "Figure2_source_csv_sha",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure3_png_exists",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure3_png_width_4016",
+      "ok": true,
+      "detail": 4016
+    },
+    {
+      "name": "Figure3_png_height",
+      "ok": true,
+      "detail": 5280
+    },
+    {
+      "name": "Figure3_png_dpi_600",
+      "ok": true,
+      "detail": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "name": "Figure3_png_rgb",
+      "ok": true,
+      "detail": "RGB"
+    },
+    {
+      "name": "Figure3_png_sha256",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure3_tif_exists",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure3_tif_width_4016",
+      "ok": true,
+      "detail": 4016
+    },
+    {
+      "name": "Figure3_tif_height",
+      "ok": true,
+      "detail": 5280
+    },
+    {
+      "name": "Figure3_tif_dpi_600",
+      "ok": true,
+      "detail": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "name": "Figure3_tif_rgb",
+      "ok": true,
+      "detail": "RGB"
+    },
+    {
+      "name": "Figure3_tif_sha256",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure3_png_tif_dims_equal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Figure3_tif_lzw",
+      "ok": true,
+      "detail": "tiff_lzw"
+    },
+    {
+      "name": "Figure3_source_csv_sha",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_rows",
+      "ok": true,
+      "detail": 144
+    },
+    {
+      "name": "fig1_A_1990_accidents_total",
+      "ok": true,
+      "detail": [
+        "88684",
+        "88684"
+      ]
+    },
+    {
+      "name": "fig1_B_1990_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "35.6",
+        "35.6"
+      ]
+    },
+    {
+      "name": "fig1_B_1990_implied_denominator",
+      "ok": true,
+      "detail": [
+        "2491124",
+        "2491124"
+      ]
+    },
+    {
+      "name": "fig1_C_1990_fatal_work",
+      "ok": true,
+      "detail": [
+        "428",
+        "428"
+      ]
+    },
+    {
+      "name": "fig1_A_1991_accidents_total",
+      "ok": true,
+      "detail": [
+        "76325",
+        "76325"
+      ]
+    },
+    {
+      "name": "fig1_B_1991_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "33.3",
+        "33.3"
+      ]
+    },
+    {
+      "name": "fig1_B_1991_implied_denominator",
+      "ok": true,
+      "detail": [
+        "2292042",
+        "2292042"
+      ]
+    },
+    {
+      "name": "fig1_C_1991_fatal_work",
+      "ok": true,
+      "detail": [
+        "362",
+        "362"
+      ]
+    },
+    {
+      "name": "fig1_A_1992_accidents_total",
+      "ok": true,
+      "detail": [
+        "55223",
+        "55223"
+      ]
+    },
+    {
+      "name": "fig1_B_1992_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "29.6",
+        "29.6"
+      ]
+    },
+    {
+      "name": "fig1_B_1992_implied_denominator",
+      "ok": true,
+      "detail": [
+        "1865642",
+        "1865642"
+      ]
+    },
+    {
+      "name": "fig1_C_1992_fatal_work",
+      "ok": true,
+      "detail": [
+        "292",
+        "292"
+      ]
+    },
+    {
+      "name": "fig1_A_1993_accidents_total",
+      "ok": true,
+      "detail": [
+        "50554",
+        "50554"
+      ]
+    },
+    {
+      "name": "fig1_B_1993_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "30.6",
+        "30.6"
+      ]
+    },
+    {
+      "name": "fig1_B_1993_implied_denominator",
+      "ok": true,
+      "detail": [
+        "1652092",
+        "1652092"
+      ]
+    },
+    {
+      "name": "fig1_C_1993_fatal_work",
+      "ok": true,
+      "detail": [
+        "243",
+        "243"
+      ]
+    },
+    {
+      "name": "fig1_A_1994_accidents_total",
+      "ok": true,
+      "detail": [
+        "35919",
+        "35919"
+      ]
+    },
+    {
+      "name": "fig1_B_1994_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "11.8",
+        "11.8"
+      ]
+    },
+    {
+      "name": "fig1_B_1994_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3043983",
+        "3043983"
+      ]
+    },
+    {
+      "name": "fig1_C_1994_fatal_work",
+      "ok": true,
+      "detail": [
+        "151",
+        "151"
+      ]
+    },
+    {
+      "name": "fig1_A_1995_accidents_total",
+      "ok": true,
+      "detail": [
+        "33471",
+        "33471"
+      ]
+    },
+    {
+      "name": "fig1_B_1995_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "11.2",
+        "11.2"
+      ]
+    },
+    {
+      "name": "fig1_B_1995_implied_denominator",
+      "ok": true,
+      "detail": [
+        "2988482",
+        "2988482"
+      ]
+    },
+    {
+      "name": "fig1_C_1995_fatal_work",
+      "ok": true,
+      "detail": [
+        "176",
+        "176"
+      ]
+    },
+    {
+      "name": "fig1_A_1996_accidents_total",
+      "ok": true,
+      "detail": [
+        "30910",
+        "30910"
+      ]
+    },
+    {
+      "name": "fig1_B_1996_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "10.4",
+        "10.4"
+      ]
+    },
+    {
+      "name": "fig1_B_1996_implied_denominator",
+      "ok": true,
+      "detail": [
+        "2972115",
+        "2972115"
+      ]
+    },
+    {
+      "name": "fig1_C_1996_fatal_work",
+      "ok": true,
+      "detail": [
+        "151",
+        "151"
+      ]
+    },
+    {
+      "name": "fig1_A_1997_accidents_total",
+      "ok": true,
+      "detail": [
+        "28896",
+        "28896"
+      ]
+    },
+    {
+      "name": "fig1_B_1997_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "9.7",
+        "9.7"
+      ]
+    },
+    {
+      "name": "fig1_B_1997_implied_denominator",
+      "ok": true,
+      "detail": [
+        "2978969",
+        "2978969"
+      ]
+    },
+    {
+      "name": "fig1_C_1997_fatal_work",
+      "ok": true,
+      "detail": [
+        "149",
+        "149"
+      ]
+    },
+    {
+      "name": "fig1_A_1998_accidents_total",
+      "ok": true,
+      "detail": [
+        "28688",
+        "28688"
+      ]
+    },
+    {
+      "name": "fig1_B_1998_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "9.3",
+        "9.3"
+      ]
+    },
+    {
+      "name": "fig1_B_1998_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3084731",
+        "3084731"
+      ]
+    },
+    {
+      "name": "fig1_C_1998_fatal_work",
+      "ok": true,
+      "detail": [
+        "168",
+        "168"
+      ]
+    },
+    {
+      "name": "fig1_A_1999_accidents_total",
+      "ok": true,
+      "detail": [
+        "28116",
+        "28116"
+      ]
+    },
+    {
+      "name": "fig1_B_1999_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "8.7",
+        "8.7"
+      ]
+    },
+    {
+      "name": "fig1_B_1999_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3231724",
+        "3231724"
+      ]
+    },
+    {
+      "name": "fig1_C_1999_fatal_work",
+      "ok": true,
+      "detail": [
+        "161",
+        "161"
+      ]
+    },
+    {
+      "name": "fig1_A_2000_accidents_total",
+      "ok": true,
+      "detail": [
+        "28220",
+        "28220"
+      ]
+    },
+    {
+      "name": "fig1_B_2000_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "8.6",
+        "8.6"
+      ]
+    },
+    {
+      "name": "fig1_B_2000_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3281395",
+        "3281395"
+      ]
+    },
+    {
+      "name": "fig1_C_2000_fatal_work",
+      "ok": true,
+      "detail": [
+        "153",
+        "153"
+      ]
+    },
+    {
+      "name": "fig1_A_2001_accidents_total",
+      "ok": true,
+      "detail": [
+        "26369",
+        "26369"
+      ]
+    },
+    {
+      "name": "fig1_B_2001_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "8.0",
+        "8.0"
+      ]
+    },
+    {
+      "name": "fig1_B_2001_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3296125",
+        "3296125"
+      ]
+    },
+    {
+      "name": "fig1_C_2001_fatal_work",
+      "ok": true,
+      "detail": [
+        "128",
+        "128"
+      ]
+    },
+    {
+      "name": "fig1_A_2002_accidents_total",
+      "ok": true,
+      "detail": [
+        "26072",
+        "26072"
+      ]
+    },
+    {
+      "name": "fig1_B_2002_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "7.8",
+        "7.8"
+      ]
+    },
+    {
+      "name": "fig1_B_2002_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3342564",
+        "3342564"
+      ]
+    },
+    {
+      "name": "fig1_C_2002_fatal_work",
+      "ok": true,
+      "detail": [
+        "170",
+        "170"
+      ]
+    },
+    {
+      "name": "fig1_A_2003_accidents_total",
+      "ok": true,
+      "detail": [
+        "26392",
+        "26392"
+      ]
+    },
+    {
+      "name": "fig1_B_2003_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "7.8",
+        "7.8"
+      ]
+    },
+    {
+      "name": "fig1_B_2003_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3383590",
+        "3383590"
+      ]
+    },
+    {
+      "name": "fig1_C_2003_fatal_work",
+      "ok": true,
+      "detail": [
+        "135",
+        "135"
+      ]
+    },
+    {
+      "name": "fig1_A_2004_accidents_total",
+      "ok": true,
+      "detail": [
+        "24355",
+        "24355"
+      ]
+    },
+    {
+      "name": "fig1_B_2004_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "7.3",
+        "7.3"
+      ]
+    },
+    {
+      "name": "fig1_B_2004_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3336301",
+        "3336301"
+      ]
+    },
+    {
+      "name": "fig1_C_2004_fatal_work",
+      "ok": true,
+      "detail": [
+        "163",
+        "163"
+      ]
+    },
+    {
+      "name": "fig1_A_2005_accidents_total",
+      "ok": true,
+      "detail": [
+        "24346",
+        "24346"
+      ]
+    },
+    {
+      "name": "fig1_B_2005_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "7.2",
+        "7.2"
+      ]
+    },
+    {
+      "name": "fig1_B_2005_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3381389",
+        "3381389"
+      ]
+    },
+    {
+      "name": "fig1_C_2005_fatal_work",
+      "ok": true,
+      "detail": [
+        "130",
+        "130"
+      ]
+    },
+    {
+      "name": "fig1_A_2006_accidents_total",
+      "ok": true,
+      "detail": [
+        "23038",
+        "23038"
+      ]
+    },
+    {
+      "name": "fig1_B_2006_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "6.7",
+        "6.7"
+      ]
+    },
+    {
+      "name": "fig1_B_2006_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3438507",
+        "3438507"
+      ]
+    },
+    {
+      "name": "fig1_C_2006_fatal_work",
+      "ok": true,
+      "detail": [
+        "125",
+        "125"
+      ]
+    },
+    {
+      "name": "fig1_A_2007_accidents_total",
+      "ok": true,
+      "detail": [
+        "21154",
+        "21154"
+      ]
+    },
+    {
+      "name": "fig1_B_2007_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "6.2",
+        "6.2"
+      ]
+    },
+    {
+      "name": "fig1_B_2007_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3411935",
+        "3411935"
+      ]
+    },
+    {
+      "name": "fig1_C_2007_fatal_work",
+      "ok": true,
+      "detail": [
+        "119",
+        "119"
+      ]
+    },
+    {
+      "name": "fig1_A_2008_accidents_total",
+      "ok": true,
+      "detail": [
+        "22458",
+        "22458"
+      ]
+    },
+    {
+      "name": "fig1_B_2008_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "6.7",
+        "6.7"
+      ]
+    },
+    {
+      "name": "fig1_B_2008_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3351940",
+        "3351940"
+      ]
+    },
+    {
+      "name": "fig1_C_2008_fatal_work",
+      "ok": true,
+      "detail": [
+        "118",
+        "118"
+      ]
+    },
+    {
+      "name": "fig1_A_2009_accidents_total",
+      "ok": true,
+      "detail": [
+        "18693",
+        "18693"
+      ]
+    },
+    {
+      "name": "fig1_B_2009_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.7",
+        "5.7"
+      ]
+    },
+    {
+      "name": "fig1_B_2009_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3279474",
+        "3279474"
+      ]
+    },
+    {
+      "name": "fig1_C_2009_fatal_work",
+      "ok": true,
+      "detail": [
+        "100",
+        "100"
+      ]
+    },
+    {
+      "name": "fig1_A_2010_accidents_total",
+      "ok": true,
+      "detail": [
+        "20123",
+        "20123"
+      ]
+    },
+    {
+      "name": "fig1_B_2010_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "6.2",
+        "6.2"
+      ]
+    },
+    {
+      "name": "fig1_B_2010_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3245645",
+        "3245645"
+      ]
+    },
+    {
+      "name": "fig1_C_2010_fatal_work",
+      "ok": true,
+      "detail": [
+        "96",
+        "96"
+      ]
+    },
+    {
+      "name": "fig1_A_2011_accidents_total",
+      "ok": true,
+      "detail": [
+        "17448",
+        "17448"
+      ]
+    },
+    {
+      "name": "fig1_B_2011_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.3",
+        "5.3"
+      ]
+    },
+    {
+      "name": "fig1_B_2011_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3292075",
+        "3292075"
+      ]
+    },
+    {
+      "name": "fig1_C_2011_fatal_work",
+      "ok": true,
+      "detail": [
+        "81",
+        "81"
+      ]
+    },
+    {
+      "name": "fig1_A_2012_accidents_total",
+      "ok": true,
+      "detail": [
+        "17164",
+        "17164"
+      ]
+    },
+    {
+      "name": "fig1_B_2012_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.1",
+        "5.1"
+      ]
+    },
+    {
+      "name": "fig1_B_2012_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3365490",
+        "3365490"
+      ]
+    },
+    {
+      "name": "fig1_C_2012_fatal_work",
+      "ok": true,
+      "detail": [
+        "66",
+        "66"
+      ]
+    },
+    {
+      "name": "fig1_A_2013_accidents_total",
+      "ok": true,
+      "detail": [
+        "17361",
+        "17361"
+      ]
+    },
+    {
+      "name": "fig1_B_2013_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.0",
+        "5.0"
+      ]
+    },
+    {
+      "name": "fig1_B_2013_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3472200",
+        "3472200"
+      ]
+    },
+    {
+      "name": "fig1_C_2013_fatal_work",
+      "ok": true,
+      "detail": [
+        "76",
+        "76"
+      ]
+    },
+    {
+      "name": "fig1_A_2014_accidents_total",
+      "ok": true,
+      "detail": [
+        "19787",
+        "19787"
+      ]
+    },
+    {
+      "name": "fig1_B_2014_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.5",
+        "5.5"
+      ]
+    },
+    {
+      "name": "fig1_B_2014_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3597636",
+        "3597636"
+      ]
+    },
+    {
+      "name": "fig1_C_2014_fatal_work",
+      "ok": true,
+      "detail": [
+        "81",
+        "81"
+      ]
+    },
+    {
+      "name": "fig1_A_2015_accidents_total",
+      "ok": true,
+      "detail": [
+        "21165",
+        "21165"
+      ]
+    },
+    {
+      "name": "fig1_B_2015_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.7",
+        "5.7"
+      ]
+    },
+    {
+      "name": "fig1_B_2015_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3713158",
+        "3713158"
+      ]
+    },
+    {
+      "name": "fig1_C_2015_fatal_work",
+      "ok": true,
+      "detail": [
+        "86",
+        "86"
+      ]
+    },
+    {
+      "name": "fig1_A_2016_accidents_total",
+      "ok": true,
+      "detail": [
+        "23027",
+        "23027"
+      ]
+    },
+    {
+      "name": "fig1_B_2016_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.9",
+        "5.9"
+      ]
+    },
+    {
+      "name": "fig1_B_2016_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3902881",
+        "3902881"
+      ]
+    },
+    {
+      "name": "fig1_C_2016_fatal_work",
+      "ok": true,
+      "detail": [
+        "80",
+        "80"
+      ]
+    },
+    {
+      "name": "fig1_A_2017_accidents_total",
+      "ok": true,
+      "detail": [
+        "23387",
+        "23387"
+      ]
+    },
+    {
+      "name": "fig1_B_2017_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.9",
+        "5.9"
+      ]
+    },
+    {
+      "name": "fig1_B_2017_implied_denominator",
+      "ok": true,
+      "detail": [
+        "3963898",
+        "3963898"
+      ]
+    },
+    {
+      "name": "fig1_C_2017_fatal_work",
+      "ok": true,
+      "detail": [
+        "79",
+        "79"
+      ]
+    },
+    {
+      "name": "fig1_A_2018_accidents_total",
+      "ok": true,
+      "detail": [
+        "23738",
+        "23738"
+      ]
+    },
+    {
+      "name": "fig1_B_2018_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.9",
+        "5.9"
+      ]
+    },
+    {
+      "name": "fig1_B_2018_implied_denominator",
+      "ok": true,
+      "detail": [
+        "4023390",
+        "4023390"
+      ]
+    },
+    {
+      "name": "fig1_C_2018_fatal_work",
+      "ok": true,
+      "detail": [
+        "79",
+        "79"
+      ]
+    },
+    {
+      "name": "fig1_A_2019_accidents_total",
+      "ok": true,
+      "detail": [
+        "24055",
+        "24055"
+      ]
+    },
+    {
+      "name": "fig1_B_2019_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.8",
+        "5.8"
+      ]
+    },
+    {
+      "name": "fig1_B_2019_implied_denominator",
+      "ok": true,
+      "detail": [
+        "4147414",
+        "4147414"
+      ]
+    },
+    {
+      "name": "fig1_C_2019_fatal_work",
+      "ok": true,
+      "detail": [
+        "83",
+        "83"
+      ]
+    },
+    {
+      "name": "fig1_A_2020_accidents_total",
+      "ok": true,
+      "detail": [
+        "20366",
+        "20366"
+      ]
+    },
+    {
+      "name": "fig1_B_2020_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.0",
+        "5.0"
+      ]
+    },
+    {
+      "name": "fig1_B_2020_implied_denominator",
+      "ok": true,
+      "detail": [
+        "4073200",
+        "4073200"
+      ]
+    },
+    {
+      "name": "fig1_C_2020_fatal_work",
+      "ok": true,
+      "detail": [
+        "64",
+        "64"
+      ]
+    },
+    {
+      "name": "fig1_A_2021_accidents_total",
+      "ok": true,
+      "detail": [
+        "21591",
+        "21591"
+      ]
+    },
+    {
+      "name": "fig1_B_2021_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.3",
+        "5.3"
+      ]
+    },
+    {
+      "name": "fig1_B_2021_implied_denominator",
+      "ok": true,
+      "detail": [
+        "4073774",
+        "4073774"
+      ]
+    },
+    {
+      "name": "fig1_C_2021_fatal_work",
+      "ok": true,
+      "detail": [
+        "84",
+        "84"
+      ]
+    },
+    {
+      "name": "fig1_A_2022_accidents_total",
+      "ok": true,
+      "detail": [
+        "21273",
+        "21273"
+      ]
+    },
+    {
+      "name": "fig1_B_2022_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.2",
+        "5.2"
+      ]
+    },
+    {
+      "name": "fig1_B_2022_implied_denominator",
+      "ok": true,
+      "detail": [
+        "4090962",
+        "4090962"
+      ]
+    },
+    {
+      "name": "fig1_C_2022_fatal_work",
+      "ok": true,
+      "detail": [
+        "68",
+        "68"
+      ]
+    },
+    {
+      "name": "fig1_A_2023_accidents_total",
+      "ok": true,
+      "detail": [
+        "20658",
+        "20658"
+      ]
+    },
+    {
+      "name": "fig1_B_2023_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.0",
+        "5.0"
+      ]
+    },
+    {
+      "name": "fig1_B_2023_implied_denominator",
+      "ok": true,
+      "detail": [
+        "4131600",
+        "4131600"
+      ]
+    },
+    {
+      "name": "fig1_C_2023_fatal_work",
+      "ok": true,
+      "detail": [
+        "62",
+        "62"
+      ]
+    },
+    {
+      "name": "fig1_A_2024_accidents_total",
+      "ok": true,
+      "detail": [
+        "20240",
+        "20240"
+      ]
+    },
+    {
+      "name": "fig1_B_2024_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "4.9",
+        "4.9"
+      ]
+    },
+    {
+      "name": "fig1_B_2024_implied_denominator",
+      "ok": true,
+      "detail": [
+        "4130612",
+        "4130612"
+      ]
+    },
+    {
+      "name": "fig1_C_2024_fatal_work",
+      "ok": true,
+      "detail": [
+        "75",
+        "75"
+      ]
+    },
+    {
+      "name": "fig1_A_2025_accidents_total",
+      "ok": true,
+      "detail": [
+        "21235",
+        "21235"
+      ]
+    },
+    {
+      "name": "fig1_B_2025_rate_per_1000",
+      "ok": true,
+      "detail": [
+        "5.2",
+        "5.2"
+      ]
+    },
+    {
+      "name": "fig1_B_2025_implied_denominator",
+      "ok": true,
+      "detail": [
+        "4083654",
+        "4083654"
+      ]
+    },
+    {
+      "name": "fig1_C_2025_fatal_work",
+      "ok": true,
+      "detail": [
+        "70",
+        "70"
+      ]
+    },
+    {
+      "name": "fig1_1990_acc_88684",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2025_acc_21235",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2012_acc_17164",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2019_acc_24055",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_1993_94_rate",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_1993_94_denom",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_1990_fatal_428",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2025_fatal_70",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2015_fatal_86",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2023_fatal_62",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2015_is_max_2011_2025",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2023_is_series_min",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_2025_prelim",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig1_rate_breaks",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_rows",
+      "ok": true,
+      "detail": 16
+    },
+    {
+      "name": "fig2_2010_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2010_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2010_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2011_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2011_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2011_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2012_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2012_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2012_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2013_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2013_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2013_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2014_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2014_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2014_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2015_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2015_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2015_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2016_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2016_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2016_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2017_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2017_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2017_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2018_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2018_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2018_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2019_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2019_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2019_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2020_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2020_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2020_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2021_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2021_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2021_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2022_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2022_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2022_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2023_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2023_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2023_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2024_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2024_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2024_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2025_diff",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2025_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_2025_gap",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_diff_2010_2024_all_nonzero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_diff_2025_zero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_diff_max_233_2015",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_diff_min_minus33_2023",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_diff_2024_15",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_fatal_nine_nonzero",
+      "ok": true,
+      "detail": {
+        "2012": 1,
+        "2013": 21,
+        "2016": -3,
+        "2017": -1,
+        "2019": -1,
+        "2021": 2,
+        "2022": -7,
+        "2023": 1,
+        "2024": -4
+      }
+    },
+    {
+      "name": "fig2_fatal_peak_21_2013",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_fatal_min_minus7_2022",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig2_gap_seven_nonzero",
+      "ok": true,
+      "detail": {
+        "2011": -1,
+        "2014": -2,
+        "2015": -6,
+        "2017": -4,
+        "2019": -2,
+        "2023": -2,
+        "2024": -1
+      }
+    },
+    {
+      "name": "fig2_gap_min_minus6_2015",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_rows",
+      "ok": true,
+      "detail": 15
+    },
+    {
+      "name": "fig3_2010_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2010_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2010_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2010_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2010_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2010_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2011_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2011_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2011_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2011_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2011_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2011_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2012_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2012_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2012_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2012_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2012_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2012_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2013_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2013_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2013_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2013_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2013_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2013_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2014_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2014_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2014_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2014_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2014_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2014_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2015_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2015_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2015_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2015_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2015_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2015_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2016_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2016_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2016_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2016_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2016_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2016_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2017_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2017_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2017_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2017_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2017_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2017_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2018_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2018_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2018_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2018_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2018_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2018_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2019_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2019_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2019_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2019_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2019_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2019_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2020_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2020_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2020_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2020_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2020_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2020_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2021_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2021_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2021_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2021_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2021_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2021_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2022_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2022_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2022_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2022_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2022_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2022_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2023_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2023_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2023_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2023_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2023_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2023_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2024_eu_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2024_e43_total",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2024_pct",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2024_class",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2024_eu_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_2024_e43_fatal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_match_years",
+      "ok": true,
+      "detail": [
+        2011,
+        2014,
+        2015,
+        2018,
+        2019
+      ]
+    },
+    {
+      "name": "fig3_nonfatal_only_2010",
+      "ok": true,
+      "detail": [
+        2010
+      ]
+    },
+    {
+      "name": "fig3_mismatch_years",
+      "ok": true,
+      "detail": [
+        2012,
+        2013,
+        2016,
+        2017,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "name": "fig3_min_pct_2024",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_minus906_years",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fig3_fatal_mismatch_only_2022",
+      "ok": true,
+      "detail": null
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "task": "round-027 Hungary Gate B v1 deterministic fact checks and v0.3 fixes",
+  "generated_at": "2026-12-29",
+  "n_checks": 84,
+  "n_failed": 0,
+  "all_pass": true,
+  "failed": [],
+  "checks": [
+    {
+      "label": "v02_sha256",
+      "pass": true,
+      "detail": 54833
+    },
+    {
+      "label": "v03_sha256",
+      "pass": true,
+      "detail": 59694
+    },
+    {
+      "label": "m04_says_until_1993_and_from_2009",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "m04_no_1994_2008_statement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v02_said_lfs_from_1994",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_no_lfs_from_1994",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_says_footnote_does_not_define",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "ege0043_2010_total_19989",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "ege0043_2010_fatal_96",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "eurostat_2010_nonfatal_19989",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "eurostat_2010_fatal_96",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "eurostat_2010_total_20085",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v02_omitted_wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_removed_omitted_wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_ege0043_includes_fatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "m05_excludes_nace842",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v02_claimed_cannot_explain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_removed_cannot_explain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_says_not_quantified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "dash_fatal_107",
+      "pass": true,
+      "detail": 107
+    },
+    {
+      "label": "dash_acc_0",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "ksh_legend_dash_nonoccurrence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_107_dash_mentioned",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v1_dash_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v2_dash_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "all_19_negative_in_9_mismatch_years",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_reports_ranges",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_states_median_base",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_all19_sentence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "yearbook_2025_21252_fatal_65",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_yearbook_not_preliminary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "release_dates_consistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "denom_1993_1652092",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "denom_1994_3043983",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "denom_growth_84_25",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_abstract_caveat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_conclusions_caveat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v02_selfcites_5_of_18",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "label": "v03_selfcites_3_of_16",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "label": "v03_removed_2_less_essential",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "fatal_2013_76_not_peak",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "fatal_2020_64_not_low",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "fatal_2015_86_max_2011_2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "fatal_2023_62_series_min",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v02_bad_annotations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_fixed_annotations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "fig1_tif_updated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "figure_captions_fixed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "ege0043_range_17129_23886",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v02_8001_error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_8001_fixed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "rob_23_composition",
+      "pass": true,
+      "detail": {
+        "trend": 12,
+        "sensitivity": 1,
+        "scenario_value": 10
+      }
+    },
+    {
+      "label": "strobe_v1_wrong_13_trends",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v2_correct_12_trends",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_robustness_composition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "addfile1_13_statements",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "addfile1_original_and_gloss",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_cites_addfile1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v03_hypotheses_paragraph",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v2_item20_hypotheses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "five_databases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "four_contradictions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "6_67_pp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "2022_three_fatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no_same_day",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "rule6_softened",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "garbled_sentence_fixed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "to_our_knowledge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "ai_tool_named",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "ref4_all_three_urls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "yalcin_spelling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "highest_since_2005_true",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "five_vendors_ok",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "vendor_p0_remains_no_deepseek",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "vendor_p0_none_deepseek",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "vendor_p0_remains_no_kimi",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "vendor_p0_none_kimi",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "vendor_p0_remains_no_glm",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "vendor_p0_none_glm",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "vendor_p0_remains_no_ling",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "vendor_p0_none_ling",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "vendor_p0_remains_no_qwen",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "vendor_p0_none_qwen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "all_p0_remains_no",
+      "pass": true,
+      "detail": {
+        "deepseek": "no",
+        "kimi": "no",
+        "glm": "no",
+        "ling": "no",
+        "qwen": "no"
+      }
+    }
+  ]
+}

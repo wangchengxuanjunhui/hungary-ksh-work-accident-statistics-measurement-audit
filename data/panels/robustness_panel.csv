@@ -1,0 +1,24 @@
+scenario,kind,start_year,end_year,n_years,loglin_slope_pct_per_year,loglin_r2,note
+R01_ege0042_accidents_1990_2025,trend,1990,2025,36,-2.704,0.5714,
+R02_ege0042_accidents_1994_2025,trend,1994,2025,32,-1.421,0.5248,post 1994 denominator break
+R03_ege0042_rate_1994_2025,trend,1994,2025,32,-2.508,0.8457,
+R04_ege0042_rate_2009_2025,trend,2009,2025,17,-0.648,0.1975,post 2009 rate break
+R05_ege0042_fatal_1990_2025,trend,1990,2025,36,-4.179,0.8403,
+R06_ege0042_accidents_2010_2024_excl_2020_2021,trend,2010,2024,13,1.288,0.2465,exclude pandemic years
+R07_ege0043_accidents_2010_2024,trend,2010,2024,15,1.212,0.2399,partial 2010-2024 on ege0042 (reference)
+R08_ege0043_accidents_2010_2024,trend,2010,2024,15,1.24,0.2534,ege0043 series
+R09_eurostat_total_2010_2024,trend,2010,2024,15,2.422,0.6174,Eurostat ESAW HU total
+R10_ege0043_accidents_2010_2025,trend,2010,2025,16,1.095,0.239,include preliminary 2025
+R11_ege0042_fatal_1994_2025,trend,1994,2025,32,-3.326,0.8517,
+R12_eurostat_total_2010_2024_excl_2020_2021,trend,2010,2024,13,2.524,0.6192,external series exclude pandemic years
+R13_sensitivity_2025_yearbook_replace,sensitivity,2024,2025,2,5.0,1.0,"2024 ege0042, 2025 yearbook 21252"
+ege0042_accidents_2024_to_2025_stadat,scenario_value,,,,,,4.92
+ege0042_accidents_2024_to_2025_yearbook_2025,scenario_value,,,,,,5.0
+ege0042_fatal_2024_to_2025_stadat,scenario_value,,,,,,-6.67
+ege0042_fatal_2024_to_2025_yearbook_2025,scenario_value,,,,,,-13.33
+ege0042_accidents_2010_to_2019_pct,scenario_value,,,,,,19.54
+ege0042_accidents_2019_to_2024_pct,scenario_value,,,,,,-15.86
+ege0043_accidents_2010_to_2025_pct,scenario_value,,,,,,6.23
+ege0043_fatal_2010_to_2025_pct,scenario_value,,,,,,-27.08
+eurostat_total_2010_to_2024_pct,scenario_value,,,,,,30.79
+eurostat_nonfatal_2010_to_2024_pct,scenario_value,,,,,,31.02

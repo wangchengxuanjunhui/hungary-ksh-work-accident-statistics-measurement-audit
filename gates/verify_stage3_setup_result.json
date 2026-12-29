@@ -1,0 +1,343 @@
+{
+  "generated_at": "2026-12-29 10:53:13",
+  "n_checks": 63,
+  "n_failed": 0,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "exists_results_stage2.json",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\results_stage2.json"
+    },
+    {
+      "name": "exists_annual_ege0042_1990_2025.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\annual_ege0042_1990_2025.csv"
+    },
+    {
+      "name": "exists_annual_ege0043_sector_long.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\annual_ege0043_sector_long.csv"
+    },
+    {
+      "name": "exists_reconciliation_ege0042_ege0043.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\reconciliation_ege0042_ege0043.csv"
+    },
+    {
+      "name": "exists_industry_closure_residuals.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\industry_closure_residuals.csv"
+    },
+    {
+      "name": "exists_yearbook_3_4_28_vs_ege0042.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\yearbook_3_4_28_vs_ege0042.csv"
+    },
+    {
+      "name": "exists_methodology_text_audit.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\methodology_text_audit.csv"
+    },
+    {
+      "name": "exists_discontinuity_panel.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\discontinuity_panel.csv"
+    },
+    {
+      "name": "exists_external_eurostat_esaw_panel.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\external_eurostat_esaw_panel.csv"
+    },
+    {
+      "name": "exists_robustness_panel.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\robustness_panel.csv"
+    },
+    {
+      "name": "exists_segment_change_panel.csv",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\segment_change_panel.csv"
+    },
+    {
+      "name": "exists_verify_stage2_result.json",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\verify_stage2_result.json"
+    },
+    {
+      "name": "exists_stage2_numbers_reconciliation.json",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\stage2_numbers_reconciliation.json"
+    },
+    {
+      "name": "exists_stage2_gates_log.json",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\stage2_gates_log.json"
+    },
+    {
+      "name": "exists_stage2_hu_cache_manifest.json",
+      "ok": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-匈牙利工作事故统计测量审计\\stage2_hu_cache_manifest.json"
+    },
+    {
+      "name": "exists_stage1_source_manifest",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "stage3_input_manifest_written",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "results_stage2_sha256",
+      "ok": true,
+      "detail": "44b47bd1bd908562473be61530e932eaeef18ba0fd5fadf29f55c881cd617abb"
+    },
+    {
+      "name": "gates_all_passed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gate_all_pass_创新性评估.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "hash_match_创新性评估.md",
+      "ok": true,
+      "detail": {
+        "now": "c7331e53645e82f749f7c3138d3f1629f18223a0989865e4a4df01b78be46dee",
+        "log": "c7331e53645e82f749f7c3138d3f1629f18223a0989865e4a4df01b78be46dee"
+      }
+    },
+    {
+      "name": "filesize_match_创新性评估.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gate_all_pass_目标刊推荐.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "hash_match_目标刊推荐.md",
+      "ok": true,
+      "detail": {
+        "now": "94276a04e54683ea5ae746bc766d91b5b61d45553ecc9d83f02f77e207ec9dbb",
+        "log": "94276a04e54683ea5ae746bc766d91b5b61d45553ecc9d83f02f77e207ec9dbb"
+      }
+    },
+    {
+      "name": "filesize_match_目标刊推荐.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_has_38/40",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_has_37/40",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_has_阶段 3 判定 GO",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_has_研究空白",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_has_贡献一句话",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_has_最笨合理基准",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_has_36/40",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_has_Eurostat",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_forbidden_；",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inno_forbidden_——",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "numeric_tokens_present_in_stage2",
+      "ok": true,
+      "detail": {
+        "missing": [],
+        "checked": 46
+      }
+    },
+    {
+      "name": "target_has_BMJ Open",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_has_Occupational and Environmental Medicine",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_has_Journal of Public Health",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_has_首选",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_has_备选",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_has_保底",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_has_Aims & Scope",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_has_本刊自引",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_doi_10.1136/bmjopen-2022-063384",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_doi_10.1136/bmjopen-2023-080572",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_doi_10.1136/bmjopen-2024-084621",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_doi_10.1136/bmjopen-2022-063115",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_doi_10.1136/bmjopen-2020-044633",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_forbidden_；",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "target_forbidden_——",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "lock_sha_recorded",
+      "ok": true,
+      "detail": {
+        "lock_sha": "0c380e1a7ab6fc4976e46fd35325b34de571c950660cf918d6716dfb13768af8"
+      }
+    },
+    {
+      "name": "ledger_sha_recorded",
+      "ok": true,
+      "detail": {
+        "ledger_sha": "f47479a1dd2ed96dc1d388617c5f876c58cd1493c80826c7a7df2839d8c76343"
+      }
+    },
+    {
+      "name": "selfcite_meta_at_least_5",
+      "ok": true,
+      "detail": [
+        "10.1136/bmjopen-2022-063384",
+        "10.1136/bmjopen-2023-080572",
+        "10.1136/bmjopen-2024-084621",
+        "10.1136/bmjopen-2022-063115",
+        "10.1136/bmjopen-2020-044633",
+        "10.1136/bmjopen-2024-098001"
+      ]
+    },
+    {
+      "name": "selfcite_meta_10.1136/bmjopen-2022-063384",
+      "ok": true,
+      "detail": "Impact of the macro-environment on the reporting of occupational injuries and il"
+    },
+    {
+      "name": "selfcite_meta_10.1136/bmjopen-2023-080572",
+      "ok": true,
+      "detail": "Occupational accidents in mining workers: scoping review of studies published in"
+    },
+    {
+      "name": "selfcite_meta_10.1136/bmjopen-2024-084621",
+      "ok": true,
+      "detail": "Assessing the quality of emergency department data for injury surveillance in Vi"
+    },
+    {
+      "name": "selfcite_meta_10.1136/bmjopen-2022-063115",
+      "ok": true,
+      "detail": "How representative is the Victorian Emergency Minimum Dataset (VEMD) for populat"
+    },
+    {
+      "name": "selfcite_meta_10.1136/bmjopen-2020-044633",
+      "ok": true,
+      "detail": "Incidence of occupational injuries and diseases among seafarers: a descriptive e"
+    },
+    {
+      "name": "selfcite_verification_exists",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "selfcite_verification_5",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "selfcite_verify_all_verified",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "selfcite_retraction_all_clear",
+      "ok": true,
+      "detail": null
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "task": "round-027 Hungary Gate B v2 deterministic adjudication and v0.4 fixes",
+  "generated_at": "2026-12-29",
+  "n_checks": 55,
+  "n_failed": 0,
+  "all_pass": true,
+  "failed": [],
+  "checks": [
+    {
+      "label": "v03_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v04_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v2_four_vendors_ok",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v2_p0_remains_no_deepseek",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "v2_p0_none_deepseek",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v2_p0_remains_no_glm",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "v2_p0_none_glm",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v2_p0_remains_no_seed",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "v2_p0_none_seed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v2_p0_remains_no_ling",
+      "pass": true,
+      "detail": "no"
+    },
+    {
+      "label": "v2_ling_reported_p0_wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "seed_accept",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "glm1996_arithmetic",
+      "pass": true,
+      "detail": 2972115
+    },
+    {
+      "label": "glm1996_af2_shows_2972115",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "glm1996_no_2971115",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "glm1996_panel_value",
+      "pass": true,
+      "detail": "2972115"
+    },
+    {
+      "label": "stage2_old_metric_was_nonfatal",
+      "pass": true,
+      "detail": [
+        "n_industries_with_both",
+        "median_pct_diff_vs_eurostat_nonfatal",
+        "min_pct",
+        "max_pct"
+      ]
+    },
+    {
+      "label": "v3_used_nonfatal_base",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_uses_total_base",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "comparator_all_pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_medians_match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_ranges_match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_match_median_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_2010_14_negative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "comparator_n4_consistency",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "af2_s24_heading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "af2_s24_all_23_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "af2_s24_kind_counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_cites_s24",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v3_sector_fell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_sector_rose",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_2010_phrasing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_2009_calculation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_method_page_wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "af1_language_header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "table3_note_fixed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "match_year_median_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_fire_dotdot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v3_14b_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_yalcin_diacritic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "af3_figure_363",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_exclusion_logic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_lfs_wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_fatal_source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_results_approx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_table2_approx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_abstract_le_300",
+      "pass": true,
+      "detail": 299
+    },
+    {
+      "label": "v4_abstract_299",
+      "pass": true,
+      "detail": 299
+    },
+    {
+      "label": "v4_lines_301",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_refs_16",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_selfcite_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v4_reconciliation_349_pass",
+      "pass": true,
+      "detail": [
+        349,
+        0
+      ]
+    },
+    {
+      "label": "v4_doc_gates_all_pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v3_refs_v04",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "strobe_v3_anchor_range",
+      "pass": true,
+      "detail": 270
+    }
+  ]
+}

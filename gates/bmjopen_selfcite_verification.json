@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "journal": "BMJ Open",
+  "issn": "2044-6055",
+  "source": "OpenAlex search 6 groups, 2020-01-01 onward; selected 5",
+  "reference_verify": "5 verified, 0 to check, 0 not found (of 5)",
+  "retraction_check": "5 clear",
+  "items": [
+    {
+      "doi": "10.1136/bmjopen-2022-063384",
+      "first_author": "Wellington Farai Mudenha",
+      "year": 2022,
+      "title": "Impact of the macro-environment on the reporting of occupational injuries and illnesses by low-income workers compared to middle-income workers in South Africa: a mixed-methods study protocol",
+      "venue": "BMJ Open",
+      "verify": "VERIFIED",
+      "retraction": "clear"
+    },
+    {
+      "doi": "10.1136/bmjopen-2023-080572",
+      "first_author": "Liliana Cruz-Ausejo",
+      "year": 2024,
+      "title": "Occupational accidents in mining workers: scoping review of studies published in the last 13 years",
+      "venue": "BMJ Open",
+      "verify": "VERIFIED",
+      "retraction": "clear"
+    },
+    {
+      "doi": "10.1136/bmjopen-2024-084621",
+      "first_author": "Ehsan Rezaei Darzi",
+      "year": 2024,
+      "title": "Assessing the quality of emergency department data for injury surveillance in Victoria, Australia: a comparative analysis of two Victorian hospital data sources",
+      "venue": "BMJ Open",
+      "verify": "VERIFIED",
+      "retraction": "clear"
+    },
+    {
+      "doi": "10.1136/bmjopen-2022-063115",
+      "first_author": "Ehsan Rezaei Darzi",
+      "year": 2022,
+      "title": "How representative is the Victorian Emergency Minimum Dataset (VEMD) for population-based injury surveillance in Victoria? A retrospective observational study of administrative healthcare data",
+      "venue": "BMJ Open",
+      "verify": "VERIFIED",
+      "retraction": "clear"
+    },
+    {
+      "doi": "10.1136/bmjopen-2020-044633",
+      "first_author": "Getu Gamo Sagaro",
+      "year": 2021,
+      "title": "Incidence of occupational injuries and diseases among seafarers: a descriptive epidemiological study based on contacts from onboard ships to the Italian Telemedical Maritime Assistance Service in Rome, Italy",
+      "venue": "BMJ Open",
+      "verify": "VERIFIED",
+      "retraction": "clear"
+    }
+  ]
+}
